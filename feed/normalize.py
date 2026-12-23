@@ -44,7 +44,10 @@ def level(title):
         if re.search(rx, title, re.I): return n
     return "mid"
 
-def skills(body): return [n for n, rx in _SK if rx.search(body)]
+_AL = [[a.lower() for a in s[1:]] + [s[0].lower()] for s in EX["skills"]]
+def skills(body):
+    low = body.lower()                                             # a plain text check first: it skips almost every pattern
+    return [n for (n, rx), al in zip(_SK, _AL) if any(a in low for a in al) and rx.search(body)]
 
 def musts(body):
     m = {}; low = body.lower()
