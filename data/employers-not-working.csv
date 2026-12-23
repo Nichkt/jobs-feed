@@ -1,0 +1,43 @@
+name,system,token,careers,why
+Mistral AI,lever,mistral,,The board is gone (404)
+Plaid,lever,plaid,,The board is gone (404)
+Walmart,careers_page,,https://careers.walmart.com,No jobs could be read from the site
+Amazon,careers_page,,https://www.amazon.jobs,No jobs could be read from the site
+Apple,careers_page,,https://jobs.apple.com,No jobs could be read from the site
+Berkshire Hathaway,careers_page,,https://www.berkshirehathaway.com,No jobs could be read from the site
+CVS Health,careers_page,,https://jobs.cvshealth.com,No jobs could be read from the site
+Exxon Mobil,careers_page,,https://jobs.exxonmobil.com,No jobs could be read from the site
+Alphabet,careers_page,,https://www.google.com/about/careers,No jobs could be read from the site
+Costco,careers_page,,https://www.costco.com/jobs.html,No jobs could be read from the site
+JPMorgan Chase,careers_page,,https://careers.jpmorgan.com,No jobs could be read from the site
+Microsoft,careers_page,,https://careers.microsoft.com,No jobs could be read from the site
+Cardinal Health,careers_page,,https://jobs.cardinalhealth.com,No jobs could be read from the site
+Cigna,careers_page,,https://jobs.thecignagroup.com,The site did not answer
+Bank of America,careers_page,,https://careers.bankofamerica.com,No jobs could be read from the site
+General Motors,careers_page,,https://search-careers.gm.com,The site refused the crawler (403)
+Centene,careers_page,,https://jobs.centene.com,The site refused the crawler (403)
+Kroger,careers_page,,https://www.krogerfamilycareers.com,No jobs could be read from the site
+Verizon,careers_page,,https://mycareer.verizon.com,The site refused the crawler (403)
+Fannie Mae,careers_page,,https://www.fanniemae.com/careers,The site refused the crawler (403)
+Meta,careers_page,,https://www.metacareers.com,The site refused the crawler (403)
+Wells Fargo,careers_page,,https://www.wellsfargojobs.com,The site refused the crawler (403)
+Goldman Sachs,careers_page,,https://www.goldmansachs.com/careers,No jobs could be read from the site
+State Farm,careers_page,,https://jobs.statefarm.com,The site did not answer
+Tesla,careers_page,,https://www.tesla.com/careers,The site refused the crawler (403)
+Morgan Stanley,careers_page,,https://www.morganstanley.com/careers,The site refused the crawler (403)
+Johnson & Johnson,careers_page,,https://www.careers.jnj.com,The site refused the crawler (403)
+Pepsico,careers_page,,https://www.pepsicojobs.com,The site did not answer
+UPS,careers_page,,https://www.jobs-ups.com,No jobs could be read from the site
+Walt Disney,careers_page,,https://jobs.disneycareers.com,No jobs could be read from the site
+Lowe's,careers_page,,https://talent.lowes.com,No jobs could be read from the site
+Albertsons,careers_page,,https://www.albertsonscompanies.com/careers,The site refused the crawler (403)
+Starbucks,careers_page,,https://careers.starbucks.com,No jobs could be read from the site
+HCA Healthcare,careers_page,,https://careers.hcahealthcare.com,The site refused the crawler (403)
+Providence,careers_page,,https://www.providence.jobs,No jobs could be read from the site
+IBM,careers_page,,https://www.ibm.com/careers,No jobs could be read from the site
+Intel,careers_page,,https://jobs.intel.com,The site did not answer
+Nike,careers_page,,https://jobs.nike.com,No jobs could be read from the site
+Samsung,careers_page,,https://www.samsung.com/us/careers,No jobs could be read from the site
+Nestle,careers_page,,https://www.nestle.com/jobs,The site refused the crawler (403)
+Siemens,careers_page,,https://jobs.siemens.com,No jobs could be read from the site
+Sony,careers_page,,https://www.sony.com/en/SonyInfo/Careers,The site refused the crawler (403)

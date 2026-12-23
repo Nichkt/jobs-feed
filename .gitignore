@@ -3,3 +3,4 @@ site/
 alarm.md
 __pycache__/
 .pytest_cache/
+site-wide/

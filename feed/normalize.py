@@ -90,6 +90,7 @@ def places(raw):
         if st or us:
             city = bits[0] if st and bits[0].lower() not in BYNAME and bits[0].upper() != st else ("New York" if st == "NY" and bits[0].lower() == "new york" else None)
             if city and US.fullmatch(city): city = None
+            if city and len(city) > 3 and city.isupper(): city = city.title()          # RENTON, WA
             rec = {"c": city, "r": st, "co": "US"}
         else: rec = {"c": bits[0], "r": None, "co": None}
         if rec not in out: out.append(rec)
