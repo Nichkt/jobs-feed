@@ -1,0 +1,5 @@
+site/
+*.sqlite*
+alarm.md
+__pycache__/
+.pytest_cache/

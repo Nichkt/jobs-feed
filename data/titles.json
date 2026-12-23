@@ -1,0 +1,689 @@
+[
+{
+"id": "software-engineer",
+"name": "Software Engineer",
+"group": "tech",
+"tpl": "swe",
+"alts": [
+"software developer",
+"backend engineer",
+"back end engineer",
+"frontend engineer",
+"front end engineer",
+"full stack engineer",
+"fullstack engineer",
+"full-stack developer",
+"web developer",
+"product engineer",
+"application developer",
+"mobile engineer",
+"ios engineer",
+"android engineer",
+"systems engineer",
+"member of technical staff",
+"programmer",
+"java developer",
+"python developer",
+"forward deployed engineer"
+]
+},
+{
+"id": "data-analyst",
+"name": "Data Analyst",
+"group": "tech",
+"tpl": "analyst",
+"alts": [
+"reporting analyst",
+"bi analyst",
+"business intelligence analyst",
+"insights analyst",
+"analytics analyst",
+"product analyst",
+"product data analyst",
+"data reporting analyst",
+"marketing analyst",
+"analytics engineer"
+]
+},
+{
+"id": "data-scientist",
+"name": "Data Scientist",
+"group": "tech",
+"tpl": "analyst",
+"alts": [
+"applied scientist",
+"research scientist",
+"decision scientist",
+"applied data researcher",
+"machine learning scientist"
+]
+},
+{
+"id": "ml-engineer",
+"name": "Machine Learning Engineer",
+"group": "tech",
+"tpl": "swe",
+"alts": [
+"ml engineer",
+"ai engineer",
+"applied ai engineer",
+"deep learning engineer",
+"research engineer"
+]
+},
+{
+"id": "data-engineer",
+"name": "Data Engineer",
+"group": "tech",
+"tpl": "swe",
+"alts": [
+"etl developer",
+"data platform engineer",
+"big data engineer",
+"database engineer",
+"data warehouse engineer"
+]
+},
+{
+"id": "devops-engineer",
+"name": "DevOps Engineer",
+"group": "tech",
+"tpl": "swe",
+"alts": [
+"site reliability engineer",
+"sre",
+"platform engineer",
+"infrastructure engineer",
+"cloud engineer",
+"production engineer"
+]
+},
+{
+"id": "security-engineer",
+"name": "Security Engineer",
+"group": "tech",
+"tpl": "swe",
+"alts": [
+"security analyst",
+"information security analyst",
+"application security engineer",
+"cybersecurity analyst",
+"soc analyst",
+"detection engineer",
+"cybersecurity engineer"
+]
+},
+{
+"id": "security-program-manager",
+"name": "Security Program Manager",
+"group": "tech",
+"tpl": "pm",
+"alts": [
+"security assurance program manager",
+"security compliance manager",
+"grc manager",
+"governance risk compliance",
+"security compliance program manager",
+"risk and compliance manager"
+]
+},
+{
+"id": "qa-engineer",
+"name": "QA Engineer",
+"group": "tech",
+"tpl": "swe",
+"alts": [
+"quality assurance engineer",
+"test engineer",
+"sdet",
+"software tester",
+"quality engineer"
+]
+},
+{
+"id": "it-support",
+"name": "IT Support Specialist",
+"group": "tech",
+"tpl": "analyst",
+"alts": [
+"help desk technician",
+"desktop support",
+"it technician",
+"technical support specialist",
+"it support engineer",
+"support engineer",
+"systems administrator"
+]
+},
+{
+"id": "product-manager",
+"name": "Product Manager",
+"group": "tech",
+"tpl": "pm",
+"alts": [
+"product owner",
+"group product manager",
+"technical product manager",
+"product lead"
+]
+},
+{
+"id": "program-manager",
+"name": "Program Manager",
+"group": "tech",
+"tpl": "pm",
+"alts": [
+"project manager",
+"technical program manager",
+"tpm",
+"program lead",
+"implementation manager",
+"delivery manager",
+"scrum master"
+]
+},
+{
+"id": "product-designer",
+"name": "Product Designer",
+"group": "tech",
+"tpl": "pm",
+"alts": [
+"ux designer",
+"ui designer",
+"user experience designer",
+"interaction designer",
+"visual designer",
+"ux researcher",
+"user researcher"
+]
+},
+{
+"id": "business-analyst",
+"name": "Business Analyst",
+"group": "tech",
+"tpl": "analyst",
+"alts": [
+"business systems analyst",
+"systems analyst",
+"process analyst",
+"management analyst",
+"management and program analyst",
+"operations analyst",
+"strategy analyst"
+]
+},
+{
+"id": "solutions-engineer",
+"name": "Solutions Engineer",
+"group": "tech",
+"tpl": "swe",
+"alts": [
+"sales engineer",
+"solutions architect",
+"solution consultant",
+"customer engineer",
+"field engineer"
+]
+},
+{
+"id": "registered-nurse",
+"name": "Registered Nurse",
+"group": "healthcare",
+"tpl": "nurse",
+"alts": [
+"rn",
+"staff nurse",
+"charge nurse",
+"nurse",
+"icu nurse",
+"er nurse",
+"emergency nurse",
+"travel nurse",
+"home health nurse",
+"clinic nurse",
+"nurse case manager"
+]
+},
+{
+"id": "lpn",
+"name": "Licensed Practical Nurse",
+"group": "healthcare",
+"tpl": "nurse",
+"alts": [
+"lpn",
+"lvn",
+"licensed vocational nurse"
+]
+},
+{
+"id": "nurse-practitioner",
+"name": "Nurse Practitioner",
+"group": "healthcare",
+"tpl": "nurse",
+"alts": [
+"np",
+"family nurse practitioner",
+"advanced practice nurse",
+"arnp",
+"physician assistant"
+]
+},
+{
+"id": "nursing-assistant",
+"name": "Nursing Assistant",
+"group": "healthcare",
+"tpl": "ma",
+"alts": [
+"cna",
+"certified nursing assistant",
+"nurse aide",
+"patient care technician",
+"patient care assistant",
+"caregiver",
+"home health aide"
+]
+},
+{
+"id": "medical-assistant",
+"name": "Medical Assistant",
+"group": "healthcare",
+"tpl": "ma",
+"alts": [
+"certified medical assistant",
+"cma",
+"clinical assistant",
+"clinic assistant"
+]
+},
+{
+"id": "medical-receptionist",
+"name": "Medical Receptionist",
+"group": "healthcare",
+"tpl": "ma",
+"alts": [
+"patient services representative",
+"patient access representative",
+"patient coordinator",
+"front desk medical"
+]
+},
+{
+"id": "medical-billing",
+"name": "Medical Billing Specialist",
+"group": "healthcare",
+"tpl": "admin",
+"alts": [
+"medical coder",
+"billing specialist",
+"medical biller",
+"revenue cycle specialist",
+"coding specialist"
+]
+},
+{
+"id": "pharmacy-technician",
+"name": "Pharmacy Technician",
+"group": "healthcare",
+"tpl": "ma",
+"alts": [
+"pharmacy tech",
+"certified pharmacy technician"
+]
+},
+{
+"id": "dental-assistant",
+"name": "Dental Assistant",
+"group": "healthcare",
+"tpl": "ma",
+"alts": [
+"registered dental assistant",
+"dental hygienist"
+]
+},
+{
+"id": "phlebotomist",
+"name": "Phlebotomist",
+"group": "healthcare",
+"tpl": "ma",
+"alts": [
+"phlebotomy technician",
+"lab assistant",
+"laboratory assistant"
+]
+},
+{
+"id": "therapist",
+"name": "Therapist",
+"group": "healthcare",
+"tpl": "nurse",
+"alts": [
+"physical therapist",
+"occupational therapist",
+"speech language pathologist",
+"behavioral health clinician",
+"mental health counselor",
+"licensed therapist"
+]
+},
+{
+"id": "cashier",
+"name": "Cashier",
+"group": "retail",
+"tpl": "cashier",
+"alts": [
+"front end associate",
+"checkout associate",
+"cashier associate"
+]
+},
+{
+"id": "retail-associate",
+"name": "Retail Associate",
+"group": "retail",
+"tpl": "cashier",
+"alts": [
+"sales associate",
+"store associate",
+"retail sales associate",
+"team member",
+"brand associate",
+"retail specialist",
+"key holder"
+]
+},
+{
+"id": "store-manager",
+"name": "Store Manager",
+"group": "retail",
+"tpl": "cashier",
+"alts": [
+"assistant store manager",
+"retail manager",
+"shift supervisor",
+"shift lead",
+"department manager",
+"store leader"
+]
+},
+{
+"id": "stocker",
+"name": "Stock Associate",
+"group": "retail",
+"tpl": "cashier",
+"alts": [
+"stocker",
+"overnight stocker",
+"inventory associate",
+"merchandiser",
+"replenishment associate"
+]
+},
+{
+"id": "server",
+"name": "Server",
+"group": "retail",
+"tpl": "server",
+"alts": [
+"waiter",
+"waitress",
+"food server",
+"restaurant server",
+"banquet server"
+]
+},
+{
+"id": "barista",
+"name": "Barista",
+"group": "retail",
+"tpl": "server",
+"alts": [
+"coffee barista",
+"cafe attendant"
+]
+},
+{
+"id": "bartender",
+"name": "Bartender",
+"group": "retail",
+"tpl": "server",
+"alts": [
+"barback",
+"bar staff"
+]
+},
+{
+"id": "host",
+"name": "Host",
+"group": "retail",
+"tpl": "server",
+"alts": [
+"hostess",
+"restaurant host",
+"front of house"
+]
+},
+{
+"id": "cook",
+"name": "Cook",
+"group": "retail",
+"tpl": "server",
+"alts": [
+"line cook",
+"prep cook",
+"chef",
+"sous chef",
+"kitchen staff"
+]
+},
+{
+"id": "customer-service",
+"name": "Customer Service Representative",
+"group": "retail",
+"tpl": "admin",
+"alts": [
+"customer support specialist",
+"customer support representative",
+"call center representative",
+"customer care",
+"product support specialist",
+"customer experience associate",
+"member services"
+]
+},
+{
+"id": "warehouse",
+"name": "Warehouse Associate",
+"group": "retail",
+"tpl": "cashier",
+"alts": [
+"warehouse worker",
+"picker packer",
+"fulfillment associate",
+"forklift operator",
+"material handler"
+]
+},
+{
+"id": "driver",
+"name": "Delivery Driver",
+"group": "retail",
+"tpl": "cashier",
+"alts": [
+"cdl driver",
+"truck driver",
+"route driver",
+"courier"
+]
+},
+{
+"id": "office-administrator",
+"name": "Office Administrator",
+"group": "office",
+"tpl": "admin",
+"alts": [
+"office manager",
+"office assistant",
+"administrative coordinator",
+"office coordinator",
+"workplace coordinator"
+]
+},
+{
+"id": "administrative-assistant",
+"name": "Administrative Assistant",
+"group": "office",
+"tpl": "admin",
+"alts": [
+"executive assistant",
+"admin assistant",
+"secretary",
+"receptionist",
+"personal assistant"
+]
+},
+{
+"id": "operations-manager",
+"name": "Operations Manager",
+"group": "office",
+"tpl": "pm",
+"alts": [
+"operations coordinator",
+"operations lead",
+"business operations manager",
+"operations associate",
+"business operations"
+]
+},
+{
+"id": "accountant",
+"name": "Accountant",
+"group": "office",
+"tpl": "accountant",
+"alts": [
+"staff accountant",
+"senior accountant",
+"tax accountant",
+"accounting manager",
+"controller",
+"general ledger accountant",
+"auditor"
+]
+},
+{
+"id": "bookkeeper",
+"name": "Bookkeeper",
+"group": "office",
+"tpl": "accountant",
+"alts": [
+"accounting clerk",
+"accounts payable specialist",
+"accounts receivable specialist",
+"payroll specialist",
+"accounts payable",
+"accounts receivable"
+]
+},
+{
+"id": "financial-analyst",
+"name": "Financial Analyst",
+"group": "office",
+"tpl": "accountant",
+"alts": [
+"fp&a analyst",
+"finance analyst",
+"strategic finance",
+"finance manager",
+"investment analyst"
+]
+},
+{
+"id": "hr",
+"name": "HR Specialist",
+"group": "office",
+"tpl": "hr",
+"alts": [
+"human resources generalist",
+"hr generalist",
+"hr coordinator",
+"people operations",
+"people partner",
+"hr business partner",
+"human resources manager",
+"hris"
+]
+},
+{
+"id": "recruiter",
+"name": "Recruiter",
+"group": "office",
+"tpl": "hr",
+"alts": [
+"talent acquisition",
+"technical recruiter",
+"sourcer",
+"recruiting coordinator",
+"talent partner"
+]
+},
+{
+"id": "marketing-manager",
+"name": "Marketing Manager",
+"group": "office",
+"tpl": "pm",
+"alts": [
+"marketing coordinator",
+"marketing specialist",
+"growth marketing manager",
+"product marketing manager",
+"digital marketing",
+"content strategist",
+"communications manager",
+"field marketing manager",
+"demand generation",
+"social media manager",
+"events manager"
+]
+},
+{
+"id": "account-executive",
+"name": "Account Executive",
+"group": "office",
+"tpl": "admin",
+"alts": [
+"sales executive",
+"sales manager",
+"account manager",
+"business development representative",
+"sales development representative",
+"sdr",
+"bdr",
+"sales representative"
+]
+},
+{
+"id": "customer-success",
+"name": "Customer Success Manager",
+"group": "office",
+"tpl": "pm",
+"alts": [
+"client success manager",
+"customer onboarding manager",
+"customer activation manager",
+"implementation specialist"
+]
+},
+{
+"id": "legal",
+"name": "Paralegal",
+"group": "office",
+"tpl": "admin",
+"alts": [
+"legal assistant",
+"legal counsel",
+"corporate counsel",
+"attorney",
+"contracts manager",
+"legal operations"
+]
+}
+]

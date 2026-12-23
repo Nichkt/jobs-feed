@@ -1,0 +1,922 @@
+{
+"skills": [
+[
+"SQL",
+"sql"
+],
+[
+"Python",
+"python"
+],
+[
+"Java",
+"java"
+],
+[
+"JavaScript",
+"javascript"
+],
+[
+"TypeScript",
+"typescript"
+],
+[
+"React",
+"react"
+],
+[
+"Angular",
+"angular"
+],
+[
+"Vue",
+"vue"
+],
+[
+"Node.js",
+"node.js"
+],
+[
+"C++",
+"c++"
+],
+[
+"C#",
+"c#"
+],
+[
+".NET",
+".net"
+],
+[
+"Go",
+"go",
+"golang"
+],
+[
+"Rust",
+"rust"
+],
+[
+"Ruby",
+"ruby"
+],
+[
+"Ruby on Rails",
+"ruby on rails"
+],
+[
+"PHP",
+"php"
+],
+[
+"Swift",
+"swift"
+],
+[
+"Kotlin",
+"kotlin"
+],
+[
+"Scala",
+"scala"
+],
+[
+"R",
+"r",
+"r programming",
+"rstudio"
+],
+[
+"MATLAB",
+"matlab"
+],
+[
+"HTML",
+"html"
+],
+[
+"CSS",
+"css"
+],
+[
+"GraphQL",
+"graphql"
+],
+[
+"REST APIs",
+"rest apis",
+"rest api",
+"restful"
+],
+[
+"AWS",
+"aws",
+"amazon web services"
+],
+[
+"Azure",
+"azure"
+],
+[
+"Google Cloud",
+"google cloud",
+"gcp"
+],
+[
+"Kubernetes",
+"kubernetes"
+],
+[
+"Docker",
+"docker"
+],
+[
+"Terraform",
+"terraform"
+],
+[
+"Linux",
+"linux"
+],
+[
+"Git",
+"git"
+],
+[
+"CI/CD",
+"ci/cd"
+],
+[
+"Jenkins",
+"jenkins"
+],
+[
+"Kafka",
+"kafka"
+],
+[
+"Spark",
+"spark",
+"apache spark"
+],
+[
+"Airflow",
+"airflow"
+],
+[
+"dbt",
+"dbt"
+],
+[
+"Snowflake",
+"snowflake"
+],
+[
+"BigQuery",
+"bigquery"
+],
+[
+"Redshift",
+"redshift"
+],
+[
+"Databricks",
+"databricks"
+],
+[
+"PostgreSQL",
+"postgresql",
+"postgres"
+],
+[
+"MySQL",
+"mysql"
+],
+[
+"MongoDB",
+"mongodb"
+],
+[
+"Redis",
+"redis"
+],
+[
+"Elasticsearch",
+"elasticsearch"
+],
+[
+"Tableau",
+"tableau"
+],
+[
+"Power BI",
+"power bi",
+"powerbi"
+],
+[
+"Looker",
+"looker"
+],
+[
+"Excel",
+"excel",
+"microsoft excel"
+],
+[
+"Google Sheets",
+"google sheets"
+],
+[
+"SAS",
+"sas"
+],
+[
+"SPSS",
+"spss"
+],
+[
+"Pandas",
+"pandas"
+],
+[
+"NumPy",
+"numpy"
+],
+[
+"PyTorch",
+"pytorch"
+],
+[
+"TensorFlow",
+"tensorflow"
+],
+[
+"Machine learning",
+"machine learning"
+],
+[
+"Deep learning",
+"deep learning"
+],
+[
+"NLP",
+"nlp",
+"natural language processing"
+],
+[
+"Statistics",
+"statistics",
+"statistical analysis"
+],
+[
+"A/B testing",
+"a/b testing"
+],
+[
+"ETL",
+"etl"
+],
+[
+"Data modeling",
+"data modeling"
+],
+[
+"Data visualization",
+"data visualization"
+],
+[
+"Reporting",
+"reporting"
+],
+[
+"Dashboards",
+"dashboards"
+],
+[
+"Forecasting",
+"forecasting"
+],
+[
+"Android",
+"android"
+],
+[
+"iOS",
+"ios"
+],
+[
+"Figma",
+"figma"
+],
+[
+"Sketch",
+"sketch"
+],
+[
+"Adobe Creative Suite",
+"adobe creative suite",
+"adobe creative cloud"
+],
+[
+"Photoshop",
+"photoshop"
+],
+[
+"User research",
+"user research"
+],
+[
+"Wireframing",
+"wireframing"
+],
+[
+"Prototyping",
+"prototyping"
+],
+[
+"Jira",
+"jira"
+],
+[
+"Confluence",
+"confluence"
+],
+[
+"Agile",
+"agile"
+],
+[
+"Scrum",
+"scrum"
+],
+[
+"Project management",
+"project management"
+],
+[
+"Program management",
+"program management"
+],
+[
+"Stakeholder management",
+"stakeholder management"
+],
+[
+"Roadmapping",
+"roadmapping",
+"roadmap"
+],
+[
+"Product strategy",
+"product strategy"
+],
+[
+"Requirements gathering",
+"requirements gathering"
+],
+[
+"Process improvement",
+"process improvement"
+],
+[
+"Change management",
+"change management"
+],
+[
+"Risk management",
+"risk management"
+],
+[
+"Vendor management",
+"vendor management"
+],
+[
+"Budgeting",
+"budgeting"
+],
+[
+"SOC 2",
+"soc 2",
+"soc2"
+],
+[
+"ISO 27001",
+"iso 27001"
+],
+[
+"FedRAMP",
+"fedramp"
+],
+[
+"NIST",
+"nist"
+],
+[
+"GDPR",
+"gdpr"
+],
+[
+"HIPAA",
+"hipaa"
+],
+[
+"PCI DSS",
+"pci dss",
+"pci-dss"
+],
+[
+"Penetration testing",
+"penetration testing"
+],
+[
+"Incident response",
+"incident response"
+],
+[
+"Threat modeling",
+"threat modeling"
+],
+[
+"Vulnerability management",
+"vulnerability management"
+],
+[
+"SIEM",
+"siem"
+],
+[
+"Splunk",
+"splunk"
+],
+[
+"Identity and access management",
+"identity and access management",
+"iam"
+],
+[
+"Network security",
+"network security"
+],
+[
+"Patient care",
+"patient care"
+],
+[
+"Vital signs",
+"vital signs"
+],
+[
+"Medication administration",
+"medication administration"
+],
+[
+"IV therapy",
+"iv therapy",
+"iv insertion"
+],
+[
+"Wound care",
+"wound care"
+],
+[
+"Phlebotomy",
+"phlebotomy"
+],
+[
+"EKG",
+"ekg",
+"ecg"
+],
+[
+"Triage",
+"triage"
+],
+[
+"Charting",
+"charting"
+],
+[
+"Epic",
+"epic"
+],
+[
+"Cerner",
+"cerner"
+],
+[
+"EHR",
+"ehr",
+"emr",
+"electronic health record"
+],
+[
+"Medical terminology",
+"medical terminology"
+],
+[
+"ICD-10",
+"icd-10"
+],
+[
+"CPT coding",
+"cpt coding",
+"cpt codes"
+],
+[
+"Insurance verification",
+"insurance verification"
+],
+[
+"Medical billing",
+"medical billing"
+],
+[
+"Infection control",
+"infection control"
+],
+[
+"Case management",
+"case management"
+],
+[
+"Patient education",
+"patient education"
+],
+[
+"Sterile technique",
+"sterile technique"
+],
+[
+"Cash handling",
+"cash handling"
+],
+[
+"POS systems",
+"pos systems",
+"point of sale",
+"pos system"
+],
+[
+"Customer service",
+"customer service"
+],
+[
+"Merchandising",
+"merchandising"
+],
+[
+"Inventory management",
+"inventory management",
+"inventory"
+],
+[
+"Stocking",
+"stocking"
+],
+[
+"Upselling",
+"upselling"
+],
+[
+"Loss prevention",
+"loss prevention"
+],
+[
+"Food safety",
+"food safety"
+],
+[
+"Food preparation",
+"food preparation"
+],
+[
+"Bartending",
+"bartending"
+],
+[
+"Table service",
+"table service"
+],
+[
+"Forklift",
+"forklift"
+],
+[
+"Shift scheduling",
+"shift scheduling",
+"scheduling"
+],
+[
+"Team leadership",
+"team leadership",
+"team lead"
+],
+[
+"Training",
+"training"
+],
+[
+"Microsoft Office",
+"microsoft office",
+"ms office",
+"microsoft word"
+],
+[
+"Outlook",
+"outlook"
+],
+[
+"PowerPoint",
+"powerpoint"
+],
+[
+"Google Workspace",
+"google workspace",
+"g suite"
+],
+[
+"Calendar management",
+"calendar management"
+],
+[
+"Travel arrangements",
+"travel arrangements",
+"travel booking"
+],
+[
+"Data entry",
+"data entry"
+],
+[
+"Filing",
+"filing"
+],
+[
+"Bookkeeping",
+"bookkeeping"
+],
+[
+"QuickBooks",
+"quickbooks"
+],
+[
+"NetSuite",
+"netsuite"
+],
+[
+"SAP",
+"sap"
+],
+[
+"Oracle",
+"oracle"
+],
+[
+"Workday",
+"workday"
+],
+[
+"GAAP",
+"gaap"
+],
+[
+"Accounts payable",
+"accounts payable"
+],
+[
+"Accounts receivable",
+"accounts receivable"
+],
+[
+"Payroll",
+"payroll"
+],
+[
+"General ledger",
+"general ledger"
+],
+[
+"Month-end close",
+"month-end close",
+"month end close"
+],
+[
+"Reconciliation",
+"reconciliation",
+"reconciliations"
+],
+[
+"Financial modeling",
+"financial modeling"
+],
+[
+"Financial reporting",
+"financial reporting"
+],
+[
+"Tax preparation",
+"tax preparation"
+],
+[
+"Auditing",
+"auditing",
+"internal audit"
+],
+[
+"Recruiting",
+"recruiting"
+],
+[
+"Onboarding",
+"onboarding"
+],
+[
+"Employee relations",
+"employee relations"
+],
+[
+"Benefits administration",
+"benefits administration"
+],
+[
+"HRIS",
+"hris"
+],
+[
+"Performance management",
+"performance management"
+],
+[
+"Salesforce",
+"salesforce"
+],
+[
+"HubSpot",
+"hubspot"
+],
+[
+"CRM",
+"crm"
+],
+[
+"Cold calling",
+"cold calling"
+],
+[
+"Lead generation",
+"lead generation"
+],
+[
+"Negotiation",
+"negotiation"
+],
+[
+"Account management",
+"account management"
+],
+[
+"Zendesk",
+"zendesk"
+],
+[
+"SEO",
+"seo"
+],
+[
+"Google Analytics",
+"google analytics"
+],
+[
+"Content writing",
+"content writing",
+"copywriting"
+],
+[
+"Social media",
+"social media"
+],
+[
+"Email marketing",
+"email marketing"
+],
+[
+"Event planning",
+"event planning"
+],
+[
+"Public speaking",
+"public speaking"
+],
+[
+"Spanish",
+"spanish"
+],
+[
+"Mandarin",
+"mandarin"
+],
+[
+"Contract review",
+"contract review"
+],
+[
+"Legal research",
+"legal research"
+]
+],
+"licenses": [
+[
+"RN license",
+"\\b(active|current|valid|unrestricted)?\\s*(rn|registered nurse) licen[sc]e"
+],
+[
+"LPN license",
+"\\b(lpn|lvn) licen[sc]e"
+],
+[
+"CPA",
+"\\bcpa\\b[^.]{0,30}(required|must)|(required|must have)[^.]{0,40}\\bcpa\\b"
+],
+[
+"Driver license",
+"(valid|current) driver'?s licen[sc]e"
+],
+[
+"CDL",
+"\\bcdl\\b"
+],
+[
+"Food handler card",
+"food handler'?s? (card|permit|certificat)"
+],
+[
+"BLS",
+"\\bbls\\b"
+],
+[
+"ACLS",
+"\\bacls\\b"
+],
+[
+"CNA certification",
+"\\bcna (certification|license)|certified nursing assistant (certification|license)"
+],
+[
+"PMP",
+"\\bpmp\\b[^.]{0,20}required"
+],
+[
+"Security clearance",
+"(active|current|must (have|hold|possess))[^.]{0,40}(security clearance|ts/sci|top secret)|security clearance (is )?required"
+],
+[
+"Bar admission",
+"(member of|admitted to)[^.]{0,20}\\bbar\\b"
+]
+],
+"no_sponsor": "(not|unable to|cannot|can't|won't|do(es)? not|will not)[^.]{0,40}(sponsor|provide[^.]{0,20}visa)|without[^.]{0,25}(visa )?sponsorship|no (visa )?sponsorship",
+"citizen": "(must be|requires?|only)[^.]{0,25}(u\\.?s\\.? citizen|united states citizen)",
+"degree": [
+[
+"doctorate",
+"(ph\\.?d|doctorate)[^.]{0,30}(required|is required)|(requires?|must have)[^.]{0,30}(ph\\.?d|doctorate)"
+],
+[
+"master",
+"master'?s? (degree )?[^.]{0,40}(required|is required)|(requires?|must have)[^.]{0,30}master'?s"
+],
+[
+"bachelor",
+"(bachelor'?s?|ba/bs|bs/ba|b\\.s\\.|4-year degree|four-year degree)[^.]{0,60}(required|is required)|(requires?|must have)[^.]{0,30}bachelor'?s"
+]
+],
+"years": "(\\d{1,2})\\s*(?:\\+|plus)?\\s*(?:-|to|\u2013)?\\s*(?:\\d{1,2})?\\s*\\+?\\s*years?(?:'|\u2019)?\\s*(?:of)?\\s*(?:[a-z,&/ -]{0,60})?(?:experience|exp\\b)",
+"app_limit": "up to (\\d+) applications?[^.]{0,40}?(\\d+)[- ]day",
+"levels": [
+[
+"intern",
+"\\b(intern|internship|co-?op)\\b"
+],
+[
+"director",
+"\\b(director|vp|vice president|head of|chief)\\b"
+],
+[
+"manager",
+"(?<!product )(?<!program )(?<!project )(?<!account )(?<!success )(?<!marketing )(?<!office )(?<!activation )(?<!onboarding )(?<!community )(?<!case )\\bmanager\\b|\\bsupervisor\\b"
+],
+[
+"lead",
+"\\b(lead|principal|staff)\\b"
+],
+[
+"senior",
+"\\b(senior|sr\\.?|iii|iv)\\b"
+],
+[
+"entry",
+"\\b(junior|jr\\.?|entry[- ]level|new grad|graduate|associate|i)\\b"
+]
+]
+}

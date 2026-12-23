@@ -1,0 +1,43 @@
+name: Job feed
+on:
+  schedule: [{cron: "17 */6 * * *"}]
+  workflow_dispatch:
+permissions: {contents: write, pages: write, id-token: write, issues: write}
+concurrency: {group: feed, cancel-in-progress: false}
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    environment: {name: github-pages}
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt && python -m pytest -q
+      - name: Get the last saved state
+        run: gh release download state -p state.sqlite.gz 2>/dev/null && gunzip -f state.sqlite.gz || echo "First run"
+      - name: Read sources and build the files
+        env: {USAJOBS_KEY: "${{ secrets.USAJOBS_KEY }}", USAJOBS_EMAIL: "${{ secrets.USAJOBS_EMAIL }}"}
+        run: python -m feed.crawl --db state.sqlite --out site
+      - uses: actions/configure-pages@v5
+        with: {enablement: true}
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+      - uses: actions/deploy-pages@v4
+      - name: Save the state, keeping one older copy
+        run: |
+          gh release view state >/dev/null 2>&1 || gh release create state --notes "Working data for the feed. Do not delete." --latest=false
+          gh release download state -p state.sqlite.gz -O previous.sqlite.gz 2>/dev/null && gh release upload state previous.sqlite.gz --clobber || true
+          gzip -kf state.sqlite && gh release upload state state.sqlite.gz --clobber
+      - name: Tell me when a source breaks
+        if: always()
+        run: |
+          if [ "${{ job.status }}" != "success" ]; then echo "- The feed run failed: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" >> alarm.md; fi
+          [ -s alarm.md ] || exit 0
+          n=$(gh issue list --state open --search "Job feed needs a look in:title" --json number -q '.[0].number')
+          if [ -n "$n" ]; then gh issue comment "$n" -F alarm.md; else gh issue create -t "Job feed needs a look" -F alarm.md; fi
+      - name: Record the run (this also stops GitHub pausing the schedule)
+        run: |
+          cp site/v1/status.json status.json && git config user.name "feed" && git config user.email "feed@users.noreply.github.com"
+          git add status.json && git commit -qm "Feed status" && git push -q || true

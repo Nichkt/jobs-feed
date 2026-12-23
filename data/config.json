@@ -1,0 +1,13 @@
+{
+ "v": 1,
+ "countries": [
+  "US"
+ ],
+ "min_app": 1,
+ "systems": {
+  "greenhouse": true,
+  "lever": true,
+  "ashby": true
+ },
+ "note": "Set a system to false to stop AI-Apply there for everyone at the next download."
+}
