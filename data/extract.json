@@ -823,6 +823,537 @@
 [
 "Legal research",
 "legal research"
+],
+[
+"Prospecting",
+"prospecting",
+"outbound prospecting"
+],
+[
+"Pipeline management",
+"pipeline management",
+"sales pipeline"
+],
+[
+"Quota attainment",
+"quota attainment",
+"sales quota",
+"exceed quota",
+"meet quota"
+],
+[
+"Contract renewals",
+"renewals",
+"contract renewals"
+],
+[
+"Relationship building",
+"relationship building",
+"relationship management",
+"client relationships"
+],
+[
+"Product demonstrations",
+"product demos",
+"product demonstrations",
+"sales demos"
+],
+[
+"Territory management",
+"territory management",
+"territory planning"
+],
+[
+"Gong",
+"gong.io",
+"gong"
+],
+[
+"Outreach.io",
+"outreach.io",
+"salesloft"
+],
+[
+"Gainsight",
+"gainsight"
+],
+[
+"Customer retention",
+"customer retention",
+"churn reduction"
+],
+[
+"Business development",
+"business development"
+],
+[
+"Real estate sales",
+"real estate sales"
+],
+[
+"Answering phones",
+"answering phones",
+"answer phones",
+"answer incoming calls",
+"multi-line phone",
+"multi-line phones",
+"phone etiquette"
+],
+[
+"Greeting visitors",
+"greeting visitors",
+"greet visitors",
+"greeting guests",
+"greet guests"
+],
+[
+"Appointment scheduling",
+"appointment scheduling",
+"scheduling appointments",
+"schedule appointments"
+],
+[
+"Typing",
+"typing speed",
+"wpm"
+],
+[
+"Conflict resolution",
+"conflict resolution",
+"de-escalation"
+],
+[
+"Live chat support",
+"live chat",
+"chat support"
+],
+[
+"Intercom",
+"intercom"
+],
+[
+"ServiceNow",
+"servicenow"
+],
+[
+"Active Directory",
+"active directory"
+],
+[
+"Networking",
+"tcp/ip",
+"routing and switching",
+"cisco"
+],
+[
+"Supply chain management",
+"supply chain management"
+],
+[
+"Procurement",
+"procurement"
+],
+[
+"Strategic sourcing",
+"strategic sourcing"
+],
+[
+"Demand planning",
+"demand planning"
+],
+[
+"Logistics",
+"logistics"
+],
+[
+"Shipping and receiving",
+"shipping and receiving"
+],
+[
+"Order picking",
+"order picking",
+"order fulfillment"
+],
+[
+"Pallet jack",
+"pallet jack"
+],
+[
+"RF scanner",
+"rf scanner",
+"rf scanners"
+],
+[
+"Dispatching",
+"dispatching"
+],
+[
+"Route planning",
+"route planning"
+],
+[
+"OSHA",
+"osha"
+],
+[
+"Six Sigma",
+"six sigma"
+],
+[
+"Lean manufacturing",
+"lean manufacturing",
+"lean principles"
+],
+[
+"Quality control",
+"quality control"
+],
+[
+"Quality inspection",
+"quality inspection"
+],
+[
+"Assembly",
+"assembly line",
+"mechanical assembly"
+],
+[
+"Soldering",
+"soldering"
+],
+[
+"Blueprint reading",
+"blueprint reading",
+"read blueprints",
+"reading blueprints"
+],
+[
+"Welding",
+"welding"
+],
+[
+"CNC",
+"cnc"
+],
+[
+"PLC",
+"plc",
+"plcs"
+],
+[
+"Preventive maintenance",
+"preventive maintenance",
+"preventative maintenance"
+],
+[
+"HVAC",
+"hvac"
+],
+[
+"Electrical wiring",
+"electrical wiring",
+"conduit"
+],
+[
+"Plumbing",
+"plumbing"
+],
+[
+"Carpentry",
+"carpentry"
+],
+[
+"Hand and power tools",
+"power tools"
+],
+[
+"Automotive repair",
+"automotive repair",
+"vehicle repair"
+],
+[
+"Cost estimating",
+"cost estimating",
+"cost estimation"
+],
+[
+"Procore",
+"procore"
+],
+[
+"AutoCAD",
+"autocad"
+],
+[
+"SolidWorks",
+"solidworks"
+],
+[
+"Revit",
+"revit"
+],
+[
+"CATIA",
+"catia"
+],
+[
+"Altium",
+"altium"
+],
+[
+"Verilog",
+"verilog",
+"systemverilog"
+],
+[
+"GD&T",
+"gd&t"
+],
+[
+"Finite element analysis",
+"finite element analysis",
+"ansys"
+],
+[
+"Lesson planning",
+"lesson planning",
+"lesson plans"
+],
+[
+"Classroom management",
+"classroom management"
+],
+[
+"Curriculum development",
+"curriculum development",
+"curriculum design"
+],
+[
+"IEP",
+"iep",
+"ieps",
+"individualized education"
+],
+[
+"Tutoring",
+"tutoring"
+],
+[
+"Instructional design",
+"instructional design"
+],
+[
+"Child care",
+"child care",
+"childcare"
+],
+[
+"CPR",
+"cpr"
+],
+[
+"First aid",
+"first aid"
+],
+[
+"Crisis intervention",
+"crisis intervention"
+],
+[
+"Case notes",
+"case notes",
+"progress notes"
+],
+[
+"Community outreach",
+"community outreach"
+],
+[
+"Grant writing",
+"grant writing"
+],
+[
+"Fundraising",
+"fundraising"
+],
+[
+"Applied behavior analysis",
+"applied behavior analysis",
+"aba therapy"
+],
+[
+"Dental X-rays",
+"dental x-rays",
+"dental radiographs"
+],
+[
+"Ultrasound",
+"ultrasound",
+"sonography"
+],
+[
+"Medication management",
+"medication management"
+],
+[
+"Prior authorization",
+"prior authorization",
+"prior authorizations"
+],
+[
+"Copywriting",
+"copywriting"
+],
+[
+"Copy editing",
+"copy editing",
+"copyediting",
+"proofreading"
+],
+[
+"Google Ads",
+"google ads",
+"adwords"
+],
+[
+"Paid media",
+"paid media",
+"paid social",
+"paid search"
+],
+[
+"Video editing",
+"video editing",
+"premiere pro",
+"final cut"
+],
+[
+"Illustrator",
+"adobe illustrator"
+],
+[
+"InDesign",
+"indesign"
+],
+[
+"Canva",
+"canva"
+],
+[
+"WordPress",
+"wordpress"
+],
+[
+"Public relations",
+"public relations",
+"media relations"
+],
+[
+"Brand strategy",
+"brand strategy"
+],
+[
+"Market research",
+"market research"
+],
+[
+"Mailchimp",
+"mailchimp",
+"klaviyo",
+"marketo"
+],
+[
+"Litigation",
+"litigation"
+],
+[
+"Contract drafting",
+"contract drafting",
+"drafting contracts"
+],
+[
+"eDiscovery",
+"ediscovery",
+"e-discovery"
+],
+[
+"Regulatory compliance",
+"regulatory compliance"
+],
+[
+"AML",
+"aml",
+"anti-money laundering",
+"kyc"
+],
+[
+"Underwriting",
+"underwriting"
+],
+[
+"Claims processing",
+"claims processing",
+"claims handling"
+],
+[
+"Loan origination",
+"loan origination",
+"mortgage lending"
+],
+[
+"Collections",
+"debt collection",
+"collections calls"
+],
+[
+"Housekeeping",
+"housekeeping"
+],
+[
+"Cleaning",
+"janitorial",
+"commercial cleaning"
+],
+[
+"Property management",
+"property management"
+],
+[
+"Yardi",
+"yardi",
+"appfolio"
+],
+[
+"Leasing",
+"leasing"
+],
+[
+"Landscaping",
+"landscaping"
+],
+[
+"Surveillance",
+"surveillance",
+"cctv"
+],
+[
+"Report writing",
+"report writing",
+"incident reports"
+],
+[
+"Baking",
+"baking"
+],
+[
+"Menu planning",
+"menu planning",
+"menu development"
+],
+[
+"Hotel systems",
+"opera pms",
+"property management system"
 ]
 ],
 "licenses": [
@@ -873,6 +1404,46 @@
 [
 "Bar admission",
 "(member of|admitted to)[^.]{0,20}\\bbar\\b"
+],
+[
+"Real estate license",
+"(valid|current|active) (and valid |and current )?real estate licen[sc]e|real estate licen[sc]e[^.]{0,30}(is )?(required|must)|(required|must have|must hold|must possess)[^.]{0,40}real estate licen[sc]e"
+],
+[
+"Teaching certificate",
+"(valid|current|active) (and valid |and current )?(teaching|teacher'?s?|educator) (certificate|certification|licen[sc]e)|(teaching|teacher'?s?|educator) (certificate|certification|licen[sc]e)[^.]{0,30}(is )?(required|must)|(required|must have|must hold|must possess)[^.]{0,40}(teaching|teacher'?s?|educator) (certificate|certification|licen[sc]e)"
+],
+[
+"Electrician license",
+"(valid|current|active) (and valid |and current )?(journeyman|master)? ?electrician'?s? licen[sc]e|(journeyman|master)? ?electrician'?s? licen[sc]e[^.]{0,30}(is )?(required|must)|(required|must have|must hold|must possess)[^.]{0,40}(journeyman|master)? ?electrician'?s? licen[sc]e"
+],
+[
+"EPA 608 certification",
+"(valid|current|active) (and valid |and current )?epa (section )?(608|universal)|epa (section )?(608|universal)[^.]{0,30}(is )?(required|must)|(required|must have|must hold|must possess)[^.]{0,40}epa (section )?(608|universal)"
+],
+[
+"Guard card",
+"(valid|current|active) (and valid |and current )?(guard card|security guard licen[sc]e|security licen[sc]e)|(guard card|security guard licen[sc]e|security licen[sc]e)[^.]{0,30}(is )?(required|must)|(required|must have|must hold|must possess)[^.]{0,40}(guard card|security guard licen[sc]e|security licen[sc]e)"
+],
+[
+"Cosmetology license",
+"(valid|current|active) (and valid |and current )?cosmetology licen[sc]e|cosmetology licen[sc]e[^.]{0,30}(is )?(required|must)|(required|must have|must hold|must possess)[^.]{0,40}cosmetology licen[sc]e"
+],
+[
+"Insurance license",
+"(valid|current|active) (and valid |and current )?(property (and|&) casualty|life (and|&) health|insurance) (producer )?licen[sc]e|(property (and|&) casualty|life (and|&) health|insurance) (producer )?licen[sc]e[^.]{0,30}(is )?(required|must)|(required|must have|must hold|must possess)[^.]{0,40}(property (and|&) casualty|life (and|&) health|insurance) (producer )?licen[sc]e"
+],
+[
+"Pharmacist license",
+"(valid|current|active) (and valid |and current )?pharmacist licen[sc]e|pharmacist licen[sc]e[^.]{0,30}(is )?(required|must)|(required|must have|must hold|must possess)[^.]{0,40}pharmacist licen[sc]e"
+],
+[
+"LCSW license",
+"(valid|current|active) (and valid |and current )?\\blcsw\\b|\\blcsw\\b[^.]{0,30}(is )?(required|must)|(required|must have|must hold|must possess)[^.]{0,40}\\blcsw\\b"
+],
+[
+"Dental hygiene license",
+"(valid|current|active) (and valid |and current )?dental hygien(e|ist) licen[sc]e|dental hygien(e|ist) licen[sc]e[^.]{0,30}(is )?(required|must)|(required|must have|must hold|must possess)[^.]{0,40}dental hygien(e|ist) licen[sc]e"
 ]
 ],
 "no_sponsor": "(not|unable to|cannot|can't|won't|do(es)? not|will not)[^.]{0,40}(sponsor|provide[^.]{0,20}visa)|without[^.]{0,25}(visa )?sponsorship|no (visa )?sponsorship",
@@ -891,7 +1462,7 @@
 "(bachelor'?s?|ba/bs|bs/ba|b\\.s\\.|4-year degree|four-year degree)[^.]{0,60}(required|is required)|(requires?|must have)[^.]{0,30}bachelor'?s"
 ]
 ],
-"years": "(\\d{1,2})\\s*(?:\\+|plus)?\\s*(?:-|to|\u2013)?\\s*(?:\\d{1,2})?\\s*\\+?\\s*years?(?:'|\u2019)?\\s*(?:of)?\\s*(?:[a-z,&/ -]{0,60})?(?:experience|exp\\b)",
+"years": "(\\d{1,2})\\s*(?:\\+|plus)?\\s*(?:-|to|–)?\\s*(?:\\d{1,2})?\\s*\\+?\\s*years?(?:'|’)?\\s*(?:of)?\\s*(?:[a-z,&/ -]{0,60})?(?:experience|exp\\b)",
 "app_limit": "up to (\\d+) applications?[^.]{0,40}?(\\d+)[- ]day",
 "levels": [
 [
@@ -904,7 +1475,7 @@
 ],
 [
 "manager",
-"(?<!product )(?<!program )(?<!project )(?<!account )(?<!success )(?<!marketing )(?<!office )(?<!activation )(?<!onboarding )(?<!community )(?<!case )\\bmanager\\b|\\bsupervisor\\b"
+"(?<!property )(?<!partner )(?<!partnerships )(?<!partnership )(?<!category )(?<!sourcing )(?<!development )(?<!relationship )(?<!engagement )(?<!media )(?<!product )(?<!program )(?<!project )(?<!account )(?<!success )(?<!marketing )(?<!office )(?<!activation )(?<!onboarding )(?<!community )(?<!case )\\bmanager\\b|\\bsupervisor\\b"
 ],
 [
 "lead",

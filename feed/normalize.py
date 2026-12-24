@@ -26,15 +26,22 @@ def words(t):
 LEVEL_WORDS = {"senior", "sr", "junior", "jr", "lead", "staff", "principal", "ii", "iii", "iv", "i", "intern", "associate", "entry", "level", "head", "of"}
 def _has(small, big): return any(big[i:i + len(small)] == small for i in range(len(big) - len(small) + 1))
 
+TECH_END = {"engineer", "engineering", "developer", "architect", "scientist", "programmer", "administrator"}
+_TW = [(o["id"], aw, [x for x in aw if x not in LEVEL_WORDS]) for o in TITLES for aw in (words(a) for a in [o["name"]] + o["alts"]) if aw]
+def _hits(t):
+    """The job types named in one stretch of a title. One-word names count for less in the middle of a phrase: a nurse recruiter is a recruiter."""
+    w = words(t); core = [x for x in w if x not in LEVEL_WORDS]; ends = {tuple(core)}; best = []
+    for part in re.split(r"[/&]|\band\b|\bor\b", t, flags=re.I): p = [x for x in words(part) if x not in LEVEL_WORDS]; ends.add(tuple(p[-1:]))
+    for i, aw, ac in _TW:
+        if core == aw or w == aw or (len(ac) > 1 and core == ac): best.append((100 + len(aw), i))
+        elif len(aw) > 1 and _has(aw, w): best.append((50 + len(aw) * 5, i))
+        elif len(aw) == 1 and aw[0] in w and (len(aw[0]) > 3 or len(w) <= 3):
+            if tuple(aw) in ends: best.append((55, i))
+            elif not core or core[-1] not in TECH_END: best.append((44, i))
+    return best
 def occupations(title):
-    w = words(title); core = [x for x in w if x not in LEVEL_WORDS]; best = []
-    for o in TITLES:
-        for a in [o["name"]] + o["alts"]:
-            aw = words(a)
-            if not aw: continue
-            if core == [x for x in aw if x not in LEVEL_WORDS] or w == aw: best.append((100 + len(aw), o["id"]))
-            elif _has(aw, w) and (len(aw) > 1 or len(aw[0]) > 3 or len(w) <= 3): best.append((50 + len(aw) * 5, o["id"]))
-    best.sort(reverse=True); out = []
+    head = re.split(r"\s[-–—|]\s|[,:–—|(]", title)[0]; best = _hits(head) or _hits(title)   # what comes before a comma or dash names the job; the rest is usually the team
+    best.sort(key=lambda b: -b[0]); out = []
     for s, i in best:
         if i not in out and s >= best[0][0] - 10: out.append(i)
     return out[:2]

@@ -1,689 +1,185 @@
-[
-{
-"id": "software-engineer",
-"name": "Software Engineer",
-"group": "tech",
-"tpl": "swe",
-"alts": [
-"software developer",
-"backend engineer",
-"back end engineer",
-"frontend engineer",
-"front end engineer",
-"full stack engineer",
-"fullstack engineer",
-"full-stack developer",
-"web developer",
-"product engineer",
-"application developer",
-"mobile engineer",
-"ios engineer",
-"android engineer",
-"systems engineer",
-"member of technical staff",
-"programmer",
-"java developer",
-"python developer",
-"forward deployed engineer"
-]
-},
-{
-"id": "data-analyst",
-"name": "Data Analyst",
-"group": "tech",
-"tpl": "analyst",
-"alts": [
-"reporting analyst",
-"bi analyst",
-"business intelligence analyst",
-"insights analyst",
-"analytics analyst",
-"product analyst",
-"product data analyst",
-"data reporting analyst",
-"marketing analyst",
-"analytics engineer"
-]
-},
-{
-"id": "data-scientist",
-"name": "Data Scientist",
-"group": "tech",
-"tpl": "analyst",
-"alts": [
-"applied scientist",
-"research scientist",
-"decision scientist",
-"applied data researcher",
-"machine learning scientist"
-]
-},
-{
-"id": "ml-engineer",
-"name": "Machine Learning Engineer",
-"group": "tech",
-"tpl": "swe",
-"alts": [
-"ml engineer",
-"ai engineer",
-"applied ai engineer",
-"deep learning engineer",
-"research engineer"
-]
-},
-{
-"id": "data-engineer",
-"name": "Data Engineer",
-"group": "tech",
-"tpl": "swe",
-"alts": [
-"etl developer",
-"data platform engineer",
-"big data engineer",
-"database engineer",
-"data warehouse engineer"
-]
-},
-{
-"id": "devops-engineer",
-"name": "DevOps Engineer",
-"group": "tech",
-"tpl": "swe",
-"alts": [
-"site reliability engineer",
-"sre",
-"platform engineer",
-"infrastructure engineer",
-"cloud engineer",
-"production engineer"
-]
-},
-{
-"id": "security-engineer",
-"name": "Security Engineer",
-"group": "tech",
-"tpl": "swe",
-"alts": [
-"security analyst",
-"information security analyst",
-"application security engineer",
-"cybersecurity analyst",
-"soc analyst",
-"detection engineer",
-"cybersecurity engineer"
-]
-},
-{
-"id": "security-program-manager",
-"name": "Security Program Manager",
-"group": "tech",
-"tpl": "pm",
-"alts": [
-"security assurance program manager",
-"security compliance manager",
-"grc manager",
-"governance risk compliance",
-"security compliance program manager",
-"risk and compliance manager"
-]
-},
-{
-"id": "qa-engineer",
-"name": "QA Engineer",
-"group": "tech",
-"tpl": "swe",
-"alts": [
-"quality assurance engineer",
-"test engineer",
-"sdet",
-"software tester",
-"quality engineer"
-]
-},
-{
-"id": "it-support",
-"name": "IT Support Specialist",
-"group": "tech",
-"tpl": "analyst",
-"alts": [
-"help desk technician",
-"desktop support",
-"it technician",
-"technical support specialist",
-"it support engineer",
-"support engineer",
-"systems administrator"
-]
-},
-{
-"id": "product-manager",
-"name": "Product Manager",
-"group": "tech",
-"tpl": "pm",
-"alts": [
-"product owner",
-"group product manager",
-"technical product manager",
-"product lead"
-]
-},
-{
-"id": "program-manager",
-"name": "Program Manager",
-"group": "tech",
-"tpl": "pm",
-"alts": [
-"project manager",
-"technical program manager",
-"tpm",
-"program lead",
-"implementation manager",
-"delivery manager",
-"scrum master"
-]
-},
-{
-"id": "product-designer",
-"name": "Product Designer",
-"group": "tech",
-"tpl": "pm",
-"alts": [
-"ux designer",
-"ui designer",
-"user experience designer",
-"interaction designer",
-"visual designer",
-"ux researcher",
-"user researcher"
-]
-},
-{
-"id": "business-analyst",
-"name": "Business Analyst",
-"group": "tech",
-"tpl": "analyst",
-"alts": [
-"business systems analyst",
-"systems analyst",
-"process analyst",
-"management analyst",
-"management and program analyst",
-"operations analyst",
-"strategy analyst"
-]
-},
-{
-"id": "solutions-engineer",
-"name": "Solutions Engineer",
-"group": "tech",
-"tpl": "swe",
-"alts": [
-"sales engineer",
-"solutions architect",
-"solution consultant",
-"customer engineer",
-"field engineer"
-]
-},
-{
-"id": "registered-nurse",
-"name": "Registered Nurse",
-"group": "healthcare",
-"tpl": "nurse",
-"alts": [
-"rn",
-"staff nurse",
-"charge nurse",
-"nurse",
-"icu nurse",
-"er nurse",
-"emergency nurse",
-"travel nurse",
-"home health nurse",
-"clinic nurse",
-"nurse case manager"
-]
-},
-{
-"id": "lpn",
-"name": "Licensed Practical Nurse",
-"group": "healthcare",
-"tpl": "nurse",
-"alts": [
-"lpn",
-"lvn",
-"licensed vocational nurse"
-]
-},
-{
-"id": "nurse-practitioner",
-"name": "Nurse Practitioner",
-"group": "healthcare",
-"tpl": "nurse",
-"alts": [
-"np",
-"family nurse practitioner",
-"advanced practice nurse",
-"arnp",
-"physician assistant"
-]
-},
-{
-"id": "nursing-assistant",
-"name": "Nursing Assistant",
-"group": "healthcare",
-"tpl": "ma",
-"alts": [
-"cna",
-"certified nursing assistant",
-"nurse aide",
-"patient care technician",
-"patient care assistant",
-"caregiver",
-"home health aide"
-]
-},
-{
-"id": "medical-assistant",
-"name": "Medical Assistant",
-"group": "healthcare",
-"tpl": "ma",
-"alts": [
-"certified medical assistant",
-"cma",
-"clinical assistant",
-"clinic assistant"
-]
-},
-{
-"id": "medical-receptionist",
-"name": "Medical Receptionist",
-"group": "healthcare",
-"tpl": "ma",
-"alts": [
-"patient services representative",
-"patient access representative",
-"patient coordinator",
-"front desk medical"
-]
-},
-{
-"id": "medical-billing",
-"name": "Medical Billing Specialist",
-"group": "healthcare",
-"tpl": "admin",
-"alts": [
-"medical coder",
-"billing specialist",
-"medical biller",
-"revenue cycle specialist",
-"coding specialist"
-]
-},
-{
-"id": "pharmacy-technician",
-"name": "Pharmacy Technician",
-"group": "healthcare",
-"tpl": "ma",
-"alts": [
-"pharmacy tech",
-"certified pharmacy technician"
-]
-},
-{
-"id": "dental-assistant",
-"name": "Dental Assistant",
-"group": "healthcare",
-"tpl": "ma",
-"alts": [
-"registered dental assistant",
-"dental hygienist"
-]
-},
-{
-"id": "phlebotomist",
-"name": "Phlebotomist",
-"group": "healthcare",
-"tpl": "ma",
-"alts": [
-"phlebotomy technician",
-"lab assistant",
-"laboratory assistant"
-]
-},
-{
-"id": "therapist",
-"name": "Therapist",
-"group": "healthcare",
-"tpl": "nurse",
-"alts": [
-"physical therapist",
-"occupational therapist",
-"speech language pathologist",
-"behavioral health clinician",
-"mental health counselor",
-"licensed therapist"
-]
-},
-{
-"id": "cashier",
-"name": "Cashier",
-"group": "retail",
-"tpl": "cashier",
-"alts": [
-"front end associate",
-"checkout associate",
-"cashier associate"
-]
-},
-{
-"id": "retail-associate",
-"name": "Retail Associate",
-"group": "retail",
-"tpl": "cashier",
-"alts": [
-"sales associate",
-"store associate",
-"retail sales associate",
-"team member",
-"brand associate",
-"retail specialist",
-"key holder"
-]
-},
-{
-"id": "store-manager",
-"name": "Store Manager",
-"group": "retail",
-"tpl": "cashier",
-"alts": [
-"assistant store manager",
-"retail manager",
-"shift supervisor",
-"shift lead",
-"department manager",
-"store leader"
-]
-},
-{
-"id": "stocker",
-"name": "Stock Associate",
-"group": "retail",
-"tpl": "cashier",
-"alts": [
-"stocker",
-"overnight stocker",
-"inventory associate",
-"merchandiser",
-"replenishment associate"
-]
-},
-{
-"id": "server",
-"name": "Server",
-"group": "retail",
-"tpl": "server",
-"alts": [
-"waiter",
-"waitress",
-"food server",
-"restaurant server",
-"banquet server"
-]
-},
-{
-"id": "barista",
-"name": "Barista",
-"group": "retail",
-"tpl": "server",
-"alts": [
-"coffee barista",
-"cafe attendant"
-]
-},
-{
-"id": "bartender",
-"name": "Bartender",
-"group": "retail",
-"tpl": "server",
-"alts": [
-"barback",
-"bar staff"
-]
-},
-{
-"id": "host",
-"name": "Host",
-"group": "retail",
-"tpl": "server",
-"alts": [
-"hostess",
-"restaurant host",
-"front of house"
-]
-},
-{
-"id": "cook",
-"name": "Cook",
-"group": "retail",
-"tpl": "server",
-"alts": [
-"line cook",
-"prep cook",
-"chef",
-"sous chef",
-"kitchen staff"
-]
-},
-{
-"id": "customer-service",
-"name": "Customer Service Representative",
-"group": "retail",
-"tpl": "admin",
-"alts": [
-"customer support specialist",
-"customer support representative",
-"call center representative",
-"customer care",
-"product support specialist",
-"customer experience associate",
-"member services"
-]
-},
-{
-"id": "warehouse",
-"name": "Warehouse Associate",
-"group": "retail",
-"tpl": "cashier",
-"alts": [
-"warehouse worker",
-"picker packer",
-"fulfillment associate",
-"forklift operator",
-"material handler"
-]
-},
-{
-"id": "driver",
-"name": "Delivery Driver",
-"group": "retail",
-"tpl": "cashier",
-"alts": [
-"cdl driver",
-"truck driver",
-"route driver",
-"courier"
-]
-},
-{
-"id": "office-administrator",
-"name": "Office Administrator",
-"group": "office",
-"tpl": "admin",
-"alts": [
-"office manager",
-"office assistant",
-"administrative coordinator",
-"office coordinator",
-"workplace coordinator"
-]
-},
-{
-"id": "administrative-assistant",
-"name": "Administrative Assistant",
-"group": "office",
-"tpl": "admin",
-"alts": [
-"executive assistant",
-"admin assistant",
-"secretary",
-"receptionist",
-"personal assistant"
-]
-},
-{
-"id": "operations-manager",
-"name": "Operations Manager",
-"group": "office",
-"tpl": "pm",
-"alts": [
-"operations coordinator",
-"operations lead",
-"business operations manager",
-"operations associate",
-"business operations"
-]
-},
-{
-"id": "accountant",
-"name": "Accountant",
-"group": "office",
-"tpl": "accountant",
-"alts": [
-"staff accountant",
-"senior accountant",
-"tax accountant",
-"accounting manager",
-"controller",
-"general ledger accountant",
-"auditor"
-]
-},
-{
-"id": "bookkeeper",
-"name": "Bookkeeper",
-"group": "office",
-"tpl": "accountant",
-"alts": [
-"accounting clerk",
-"accounts payable specialist",
-"accounts receivable specialist",
-"payroll specialist",
-"accounts payable",
-"accounts receivable"
-]
-},
-{
-"id": "financial-analyst",
-"name": "Financial Analyst",
-"group": "office",
-"tpl": "accountant",
-"alts": [
-"fp&a analyst",
-"finance analyst",
-"strategic finance",
-"finance manager",
-"investment analyst"
-]
-},
-{
-"id": "hr",
-"name": "HR Specialist",
-"group": "office",
-"tpl": "hr",
-"alts": [
-"human resources generalist",
-"hr generalist",
-"hr coordinator",
-"people operations",
-"people partner",
-"hr business partner",
-"human resources manager",
-"hris"
-]
-},
-{
-"id": "recruiter",
-"name": "Recruiter",
-"group": "office",
-"tpl": "hr",
-"alts": [
-"talent acquisition",
-"technical recruiter",
-"sourcer",
-"recruiting coordinator",
-"talent partner"
-]
-},
-{
-"id": "marketing-manager",
-"name": "Marketing Manager",
-"group": "office",
-"tpl": "pm",
-"alts": [
-"marketing coordinator",
-"marketing specialist",
-"growth marketing manager",
-"product marketing manager",
-"digital marketing",
-"content strategist",
-"communications manager",
-"field marketing manager",
-"demand generation",
-"social media manager",
-"events manager"
-]
-},
-{
-"id": "account-executive",
-"name": "Account Executive",
-"group": "office",
-"tpl": "admin",
-"alts": [
-"sales executive",
-"sales manager",
-"account manager",
-"business development representative",
-"sales development representative",
-"sdr",
-"bdr",
-"sales representative"
-]
-},
-{
-"id": "customer-success",
-"name": "Customer Success Manager",
-"group": "office",
-"tpl": "pm",
-"alts": [
-"client success manager",
-"customer onboarding manager",
-"customer activation manager",
-"implementation specialist"
-]
-},
-{
-"id": "legal",
-"name": "Paralegal",
-"group": "office",
-"tpl": "admin",
-"alts": [
-"legal assistant",
-"legal counsel",
-"corporate counsel",
-"attorney",
-"contracts manager",
-"legal operations"
-]
-}
-]
+[{"id":"sales-representative","name":"Sales Representative","group":"sales","tpl":"sales","alts":["sales rep","inside sales representative","inside sales","outside sales representative","outside sales","field sales representative","territory sales representative","territory manager","sales consultant","sales specialist","sales professional","sales agent","sales advisor","commission sales","route sales representative","medical sales representative","pharmaceutical sales representative","enterprise sales specialist","field sales"]},
+{"id":"sales-development-representative","name":"Sales Development Representative","group":"sales","tpl":"sales","alts":["sdr","bdr","business development representative","business development rep","account development representative","market development representative","outbound sales representative","lead generation specialist","appointment setter"]},
+{"id":"account-executive","name":"Account Executive","group":"sales","tpl":"sales","alts":["sales executive","enterprise account executive","strategic account executive","sales account executive","client partner","commercial account executive","specialist seller","enterprise seller"]},
+{"id":"account-manager","name":"Account Manager","group":"sales","tpl":"sales","alts":["key account manager","strategic account manager","national account manager","technical account manager","client account manager","account director","client manager","client relationship manager","relationship manager","renewals manager","account coordinator","account specialist","account management"]},
+{"id":"customer-success","name":"Customer Success Manager","group":"sales","tpl":"sales","alts":["client success manager","customer onboarding manager","customer activation manager","customer success","customer success associate","customer success specialist","customer success leader","client success","customer success representative","customer success engineer","engagement manager"]},
+{"id":"implementation-specialist","name":"Implementation Specialist","group":"sales","tpl":"sales","alts":["implementation consultant","onboarding specialist","customer onboarding specialist","deployment specialist","professional services consultant","technical consultant","professional services manager"]},
+{"id":"sales-manager","name":"Sales Manager","group":"sales","tpl":"sales","alts":["sales director","director of sales","director sales","regional sales manager","regional sales director","district sales manager","area sales manager","sales team lead","sales supervisor","head of sales","vp of sales","vp sales","enterprise sales director","national sales manager"]},
+{"id":"business-development-manager","name":"Business Development Manager","group":"sales","tpl":"sales","alts":["business development","business development director","business development executive","business development associate","partnerships manager","strategic partnerships manager","partner manager","channel manager","channel sales manager","partner development manager","alliances manager","partner director"]},
+{"id":"sales-operations-analyst","name":"Sales Operations Analyst","group":"sales","tpl":"analyst","alts":["sales operations","revenue operations","revenue operations analyst","revops","sales operations manager","sales enablement manager","sales enablement","sales coordinator","sales support specialist","deal desk analyst","sales analyst","gtm strategy & operations","deal strategist"]},
+{"id":"real-estate-agent","name":"Real Estate Agent","group":"sales","tpl":"sales","alts":["realtor","real estate sales agent","real estate associate","leasing agent","leasing consultant","leasing specialist","leasing manager","real estate broker"]},
+{"id":"insurance-agent","name":"Insurance Agent","group":"sales","tpl":"sales","alts":["insurance sales agent","insurance producer","insurance sales representative","insurance advisor","insurance broker"]},
+{"id":"car-salesperson","name":"Car Salesperson","group":"sales","tpl":"sales","alts":["automotive sales consultant","automotive sales associate","auto sales","vehicle sales","car sales","automotive sales"]},
+{"id":"fundraiser","name":"Fundraiser","group":"sales","tpl":"sales","alts":["development officer","major gifts officer","fundraising manager","development director","fundraising coordinator","donor relations","annual giving"]},
+{"id":"customer-service","name":"Customer Service Representative","group":"service","tpl":"admin","alts":["customer support specialist","customer support representative","call center representative","customer care","product support specialist","customer experience associate","member services","customer service","customer service associate","customer service specialist","customer support","customer support agent","customer service agent","call center agent","contact center representative","customer experience representative","customer care representative","client services representative","customer experience specialist","member services representative","customer advocate"]},
+{"id":"customer-service-manager","name":"Customer Service Manager","group":"service","tpl":"admin","alts":["customer support manager","call center manager","contact center manager","customer experience manager","customer service supervisor","call center supervisor","customer support team lead","client services manager","support operations manager"]},
+{"id":"receptionist","name":"Receptionist","group":"service","tpl":"admin","alts":["front desk receptionist","front desk","front desk associate","front desk coordinator","front desk representative","office receptionist","switchboard operator","front office assistant","front office coordinator","lobby receptionist","desk receptionist"]},
+{"id":"bank-teller","name":"Bank Teller","group":"service","tpl":"admin","alts":["teller","universal banker","personal banker","relationship banker","branch associate","client service associate","member service representative","part time teller","branch banker"]},
+{"id":"dispatcher","name":"Dispatcher","group":"service","tpl":"admin","alts":["dispatch coordinator","service dispatcher","911 dispatcher","emergency dispatcher","transportation dispatcher","truck dispatcher"]},
+{"id":"collections-specialist","name":"Collections Specialist","group":"service","tpl":"admin","alts":["collections representative","collector","credit and collections specialist","credit & collections specialist","debt collector","collections agent","collections associate"]},
+{"id":"claims-adjuster","name":"Claims Adjuster","group":"service","tpl":"analyst","alts":["claims specialist","claims examiner","claims representative","insurance adjuster","claims analyst","claims processor","claims associate"]},
+{"id":"administrative-assistant","name":"Administrative Assistant","group":"office","tpl":"admin","alts":["admin assistant","secretary","administrative specialist","administrative associate","administrative support","office clerk","admin coordinator","department assistant"]},
+{"id":"executive-assistant","name":"Executive Assistant","group":"office","tpl":"admin","alts":["personal assistant","ea to","chief of staff","assistant to the ceo","c-suite executive assistant","executive business partner","administrative business partner","executive administrative assistant"]},
+{"id":"office-administrator","name":"Office Administrator","group":"office","tpl":"admin","alts":["office manager","office assistant","administrative coordinator","office coordinator","workplace coordinator","workplace manager","workplace experience manager","office services coordinator","business office manager","office supervisor"]},
+{"id":"data-entry-clerk","name":"Data Entry Clerk","group":"office","tpl":"admin","alts":["data entry specialist","data entry operator","data entry","file clerk","records clerk","records specialist","document control specialist","document specialist","general clerk","mail clerk","mailroom associate","document controller"]},
+{"id":"operations-manager","name":"Operations Manager","group":"office","tpl":"pm","alts":["operations coordinator","operations lead","business operations manager","operations associate","business operations","operations specialist","business operations analyst","director of operations","operations supervisor","operations director","strategy & operations","strategy and operations","general manager","branch manager","district manager","regional manager","area manager"]},
+{"id":"project-manager","name":"Project Manager","group":"office","tpl":"pm","alts":["project coordinator","assistant project manager","senior project manager","project lead","it project manager","scrum master","agile coach","project administrator","project management"]},
+{"id":"program-manager","name":"Program Manager","group":"office","tpl":"pm","alts":["technical program manager","tpm","program lead","implementation manager","delivery manager","program coordinator","program director","program management","technical project manager","implementation program manager"]},
+{"id":"business-analyst","name":"Business Analyst","group":"office","tpl":"analyst","alts":["business systems analyst","systems analyst","process analyst","management analyst","management and program analyst","operations analyst","strategy analyst","business intelligence","strategy associate","strategy manager","business operations strategy"]},
+{"id":"management-consultant","name":"Management Consultant","group":"office","tpl":"pm","alts":["strategy consultant","business consultant","associate consultant","consulting manager","consultant","engagement lead","strategist"]},
+{"id":"virtual-assistant","name":"Virtual Assistant","group":"office","tpl":"admin","alts":["remote assistant","remote administrative assistant","virtual administrative assistant"]},
+{"id":"accountant","name":"Accountant","group":"finance","tpl":"accountant","alts":["staff accountant","senior accountant","general ledger accountant","fund accountant","cost accountant","revenue accountant","corporate accountant","project accountant","technical accounting manager"]},
+{"id":"accounting-manager","name":"Accounting Manager","group":"finance","tpl":"accountant","alts":["controller","assistant controller","accounting supervisor","director of accounting","corporate controller","chief accounting officer","revenue accounting manager","accounting director"]},
+{"id":"bookkeeper","name":"Bookkeeper","group":"finance","tpl":"accountant","alts":["accounting clerk","full charge bookkeeper","accounting assistant","accounting specialist","billing clerk"]},
+{"id":"accounts-payable-specialist","name":"Accounts Payable Specialist","group":"finance","tpl":"accountant","alts":["accounts payable","accounts payable clerk","accounts receivable","accounts receivable specialist","accounts receivable clerk","ap specialist","ar specialist","invoice specialist","billing coordinator","billing analyst","accounts payable coordinator"]},
+{"id":"payroll-specialist","name":"Payroll Specialist","group":"finance","tpl":"accountant","alts":["payroll","payroll administrator","payroll manager","payroll analyst","payroll coordinator","payroll clerk","payroll accountant"]},
+{"id":"financial-analyst","name":"Financial Analyst","group":"finance","tpl":"accountant","alts":["fp&a analyst","finance analyst","strategic finance","investment analyst","financial planning analyst","fp&a","fp&a manager","treasury analyst","corporate finance analyst","valuation analyst","corporate development","investor relations","pricing analyst","equity research analyst"]},
+{"id":"finance-manager","name":"Finance Manager","group":"finance","tpl":"accountant","alts":["finance director","director of finance","fp&a director","finance business partner","treasurer","treasury manager","chief financial officer","cfo","vp finance","vp of finance"]},
+{"id":"tax-accountant","name":"Tax Accountant","group":"finance","tpl":"accountant","alts":["tax analyst","tax manager","tax preparer","tax associate","tax specialist","tax director","tax senior"]},
+{"id":"auditor","name":"Auditor","group":"finance","tpl":"accountant","alts":["internal auditor","internal audit","internal audit manager","audit associate","audit manager","staff auditor","external auditor","it auditor"]},
+{"id":"loan-officer","name":"Loan Officer","group":"finance","tpl":"sales","alts":["mortgage loan officer","mortgage loan originator","loan processor","loan originator","mortgage processor","mortgage banker","commercial lender","loan specialist"]},
+{"id":"underwriter","name":"Underwriter","group":"finance","tpl":"analyst","alts":["mortgage underwriter","insurance underwriter","credit analyst","credit underwriter","credit risk analyst","commercial underwriter","loan underwriter","underwriting assistant"]},
+{"id":"financial-advisor","name":"Financial Advisor","group":"finance","tpl":"sales","alts":["wealth advisor","wealth management advisor","financial planner","financial consultant","wealth management associate","private banker","financial representative","investment advisor"]},
+{"id":"compliance-analyst","name":"Compliance Analyst","group":"finance","tpl":"analyst","alts":["compliance officer","compliance manager","compliance specialist","regulatory affairs specialist","regulatory affairs manager","risk analyst","risk manager","aml analyst","kyc analyst","fraud analyst","fraud investigator","regulatory analyst","compliance associate"]},
+{"id":"actuary","name":"Actuary","group":"finance","tpl":"analyst","alts":["actuarial analyst","actuarial associate","actuarial manager","actuarial assistant"]},
+{"id":"hr","name":"HR Specialist","group":"people","tpl":"hr","alts":["human resources generalist","hr generalist","hr coordinator","people operations","people partner","hr business partner","hris","people business partner","human resources business partner","hrbp","human resources specialist","human resources coordinator","hr administrator","hr assistant","human resources assistant","hr associate","human resources","people operations specialist"]},
+{"id":"hr-manager","name":"HR Manager","group":"people","tpl":"hr","alts":["human resources manager","human resources director","hr director","people operations manager","head of people","director of human resources","people manager","chief people officer","employee relations manager"]},
+{"id":"recruiter","name":"Recruiter","group":"people","tpl":"hr","alts":["talent acquisition","technical recruiter","sourcer","recruiting coordinator","talent partner","talent acquisition specialist","talent acquisition partner","recruitment specialist","recruiting manager","talent sourcer","staffing specialist","staffing coordinator","recruitment coordinator","corporate recruiter","talent acquisition manager"]},
+{"id":"benefits-specialist","name":"Benefits Specialist","group":"people","tpl":"hr","alts":["compensation and benefits analyst","benefits analyst","benefits administrator","benefits manager","compensation analyst","compensation manager","total rewards","benefits coordinator","total rewards manager"]},
+{"id":"training-specialist","name":"Training Specialist","group":"people","tpl":"hr","alts":["corporate trainer","learning and development specialist","learning and development manager","training coordinator","training manager","instructional designer","technical trainer","learning & development","enablement specialist","trainer","learning experience designer"]},
+{"id":"attorney","name":"Attorney","group":"people","tpl":"admin","alts":["lawyer","legal counsel","corporate counsel","counsel","general counsel","associate attorney","staff attorney","litigation attorney","commercial counsel","product counsel","privacy counsel","employment counsel","associate general counsel"]},
+{"id":"legal","name":"Paralegal","group":"people","tpl":"admin","alts":["legal assistant","contracts manager","legal operations","litigation paralegal","corporate paralegal","legal secretary","law clerk","legal specialist","contract specialist","contract administrator","legal administrative assistant","contracts administrator","contract manager","court clerk","legal analyst"]},
+{"id":"marketing-manager","name":"Marketing Manager","group":"marketing","tpl":"pm","alts":["marketing coordinator","marketing specialist","growth marketing manager","product marketing manager","digital marketing","field marketing manager","demand generation","marketing director","brand manager","marketing associate","marketing assistant","growth marketer","growth manager","product marketing","marketing operations manager","lifecycle marketing manager","performance marketing manager","partner marketing manager","director of marketing","marketing lead","campaign manager","marketing operations"]},
+{"id":"social-media-manager","name":"Social Media Manager","group":"marketing","tpl":"pm","alts":["social media specialist","social media coordinator","community manager","social media strategist","influencer marketing manager","content creator","social media associate","online community manager"]},
+{"id":"seo-ads","name":"SEO Specialist","group":"marketing","tpl":"analyst","alts":["seo manager","ppc specialist","paid media manager","paid search manager","media buyer","paid social manager","sem specialist","media planner","digital advertising specialist","digital marketing analyst","email marketing specialist","paid media specialist","technical paid media manager"]},
+{"id":"content-writer","name":"Content Writer","group":"marketing","tpl":"pm","alts":["copywriter","content strategist","content marketing manager","content manager","writer","editor","copy editor","managing editor","content designer","ux writer","content specialist","proofreader","blog writer","content editor","journalist","reporter"]},
+{"id":"technical-writer","name":"Technical Writer","group":"marketing","tpl":"pm","alts":["documentation specialist","technical editor","documentation engineer","api writer","medical writer","proposal writer","grant writer","proposal manager","technical documentation"]},
+{"id":"communications-manager","name":"Communications Manager","group":"marketing","tpl":"pm","alts":["public relations specialist","public relations manager","pr manager","communications specialist","communications coordinator","communications director","corporate communications","media relations","internal communications","communications associate","press secretary","public affairs"]},
+{"id":"event-coordinator","name":"Event Coordinator","group":"marketing","tpl":"pm","alts":["event planner","event manager","events manager","events coordinator","event specialist","meeting planner","wedding coordinator","conference coordinator","event marketing manager","catering manager","event marketing"]},
+{"id":"graphic-designer","name":"Graphic Designer","group":"marketing","tpl":"pm","alts":["visual designer","brand designer","creative designer","marketing designer","production designer","web designer","art director","creative director","illustrator","presentation designer","packaging designer","layout designer","communication designer"]},
+{"id":"video-editor","name":"Video Editor","group":"marketing","tpl":"pm","alts":["videographer","video producer","motion designer","motion graphics designer","multimedia specialist","film editor","content producer","animator","3d artist","audio engineer","post production","multimedia producer"]},
+{"id":"photographer","name":"Photographer","group":"marketing","tpl":"pm","alts":["photo editor","product photographer","photography assistant","portrait photographer","studio photographer"]},
+{"id":"market-research-analyst","name":"Market Research Analyst","group":"marketing","tpl":"analyst","alts":["market researcher","consumer insights","market insights manager","research analyst","competitive intelligence","consumer insights manager","market analyst"]},
+{"id":"software-engineer","name":"Software Engineer","group":"tech","tpl":"swe","alts":["software developer","backend engineer","back end engineer","frontend engineer","front end engineer","full stack engineer","fullstack engineer","full-stack developer","web developer","product engineer","application developer","mobile engineer","ios engineer","android engineer","systems engineer","member of technical staff","programmer","java developer","python developer","forward deployed engineer","software development engineer","software engineering","software engineering manager","embedded software engineer","game developer","firmware engineer","embedded engineer","ui engineer","golang developer","salesforce developer","wordpress developer","graphics engineer"]},
+{"id":"data-analyst","name":"Data Analyst","group":"tech","tpl":"analyst","alts":["reporting analyst","bi analyst","business intelligence analyst","insights analyst","analytics analyst","product analyst","product data analyst","data reporting analyst","marketing analyst","analytics engineer"]},
+{"id":"data-scientist","name":"Data Scientist","group":"tech","tpl":"analyst","alts":["applied scientist","research scientist","decision scientist","applied data researcher","machine learning scientist","data science manager","quantitative researcher","statistician","machine learning researcher","biostatistician"]},
+{"id":"ml-engineer","name":"Machine Learning Engineer","group":"tech","tpl":"swe","alts":["ml engineer","ai engineer","applied ai engineer","deep learning engineer","research engineer","computer vision engineer","nlp engineer","ai researcher","ai architect","applied ai architect","robotics software engineer","ml infrastructure engineer"]},
+{"id":"data-engineer","name":"Data Engineer","group":"tech","tpl":"swe","alts":["etl developer","data platform engineer","big data engineer","database engineer","data warehouse engineer","data architect","database administrator","dba","database developer"]},
+{"id":"devops-engineer","name":"DevOps Engineer","group":"tech","tpl":"swe","alts":["site reliability engineer","sre","platform engineer","infrastructure engineer","cloud engineer","production engineer","reliability engineer software","cloud architect","build engineer","release engineer","devsecops engineer","kubernetes engineer"]},
+{"id":"network-engineer","name":"Network Engineer","group":"tech","tpl":"swe","alts":["network administrator","network technician","network architect","network operations engineer","wireless network engineer","telecommunications engineer","network analyst","noc technician","noc engineer","it network engineer","data center technician","data center engineer"]},
+{"id":"systems-administrator","name":"Systems Administrator","group":"tech","tpl":"swe","alts":["system administrator","sysadmin","linux administrator","windows administrator","it administrator","it systems engineer","systems support engineer","it engineer","infrastructure administrator","salesforce administrator","it manager","it director"]},
+{"id":"security-engineer","name":"Security Engineer","group":"tech","tpl":"swe","alts":["security analyst","information security analyst","application security engineer","cybersecurity analyst","soc analyst","detection engineer","cybersecurity engineer","incident response engineer","penetration tester","grc engineer","security architect","information systems security officer","threat intelligence analyst","vulnerability analyst","detection and response engineer"]},
+{"id":"security-program-manager","name":"Security Program Manager","group":"tech","tpl":"pm","alts":["security assurance program manager","security compliance manager","grc manager","governance risk compliance","security compliance program manager","risk and compliance manager"]},
+{"id":"qa-engineer","name":"QA Engineer","group":"tech","tpl":"swe","alts":["quality assurance engineer","test engineer","sdet","software tester","quality engineer","test automation engineer","qa analyst","qa tester","automation tester","game tester","software quality assurance"]},
+{"id":"it-support","name":"IT Support Specialist","group":"tech","tpl":"analyst","alts":["help desk technician","desktop support","it technician","technical support specialist","it support engineer","support engineer","it support technician","help desk analyst","service desk analyst","service desk technician","help desk","support technician","technical support engineer","technical support representative","desktop support technician","application support analyst","it specialist","deskside support","field service technician it"]},
+{"id":"product-manager","name":"Product Manager","group":"tech","tpl":"pm","alts":["product owner","group product manager","technical product manager","product lead","product management","associate product manager","director of product","director product management","growth product manager","principal product manager"]},
+{"id":"product-designer","name":"Product Designer","group":"tech","tpl":"pm","alts":["ux designer","ui designer","user experience designer","interaction designer","product design","product design manager","ux ui designer","design lead","ui ux designer"]},
+{"id":"ux-researcher","name":"UX Researcher","group":"tech","tpl":"pm","alts":["user researcher","user experience researcher","design researcher","usability analyst","research operations"]},
+{"id":"solutions-engineer","name":"Solutions Engineer","group":"tech","tpl":"swe","alts":["sales engineer","solutions architect","solution consultant","customer engineer","field engineer","solution engineer","solutions consultant","solution architect","integration engineer","implementation engineer","technical solutions engineer","developer advocate","developer relations","presales engineer","pre-sales engineer","deployment strategist"]},
+{"id":"mechanical-engineer","name":"Mechanical Engineer","group":"engineering","tpl":"swe","alts":["mechanical design engineer","design engineer","thermal engineer","hvac engineer","product design engineer","mechanisms engineer","tooling engineer","mechanical engineering","cad designer","cad technician","drafter","mechanical designer","structural analysis engineer"]},
+{"id":"electrical-engineer","name":"Electrical Engineer","group":"engineering","tpl":"swe","alts":["electrical design engineer","hardware engineer","electronics engineer","controls engineer","power electronics engineer","rf engineer","pcb designer","fpga engineer","asic design engineer","hardware design engineer","electrical engineering","power systems engineer","signal integrity engineer","antenna engineer","design verification engineer"]},
+{"id":"civil-engineer","name":"Civil Engineer","group":"engineering","tpl":"swe","alts":["structural engineer","geotechnical engineer","transportation engineer","water resources engineer","civil engineering technician","land surveyor","surveyor","civil designer","traffic engineer","structural designer"]},
+{"id":"manufacturing-engineer","name":"Manufacturing Engineer","group":"engineering","tpl":"swe","alts":["process engineer","industrial engineer","automation engineer","manufacturing process engineer","quality engineer manufacturing","supplier quality engineer","continuous improvement manager","supplier industrialization engineer","automation & controls engineer","equipment engineer","welding engineer","packaging engineer"]},
+{"id":"aerospace-engineer","name":"Aerospace Engineer","group":"engineering","tpl":"swe","alts":["propulsion engineer","flight test engineer","avionics engineer","gnc engineer","mission operations engineer","launch engineer","aerodynamics engineer","mission engineer","stress engineer","aeronautical engineer","astronautical engineer","structures engineer"]},
+{"id":"chemical-engineer","name":"Chemical Engineer","group":"engineering","tpl":"swe","alts":["materials engineer","process safety engineer","materials scientist","petroleum engineer","battery engineer","metallurgical engineer","polymer engineer"]},
+{"id":"project-engineer","name":"Project Engineer","group":"engineering","tpl":"swe","alts":["field project engineer","construction engineer","project engineering","resident engineer","commissioning engineer","facilities engineer","assistant project engineer"]},
+{"id":"ehs-specialist","name":"EHS Specialist","group":"engineering","tpl":"analyst","alts":["environmental health and safety specialist","ehs manager","safety manager","safety coordinator","safety specialist","environmental engineer","environmental scientist","environmental specialist","industrial hygienist","environmental health & safety specialist","environmental health & safety engineer","environmental health and safety engineer","safety officer","ehs coordinator","occupational health and safety"]},
+{"id":"building-architect","name":"Architect","group":"engineering","tpl":"pm","alts":["project architect","landscape architect","architectural designer","interior designer","urban planner","city planner","architectural drafter","design architect","registered architect","bim coordinator"]},
+{"id":"engineering-technician","name":"Engineering Technician","group":"engineering","tpl":"trade","alts":["electrical engineering technician","test technician","electronics technician","lab technician engineering","mechanical technician","electromechanical technician","calibration technician","integration technician","r&d technician","propulsion technician","robotics technician"]},
+{"id":"quality-inspector","name":"Quality Inspector","group":"engineering","tpl":"trade","alts":["quality control inspector","quality control technician","quality technician","qc inspector","quality assurance inspector","quality specialist","quality manager","quality assurance specialist","quality assurance manager","quality control manager","dimensional inspector","quality auditor"]},
+{"id":"lab-scientist","name":"Scientist","group":"engineering","tpl":"analyst","alts":["research associate","biologist","chemist","microbiologist","associate scientist","laboratory scientist","research assistant","process development scientist","molecular biologist","biochemist","physicist","geologist","laboratory manager","lab manager","research technician"]},
+{"id":"registered-nurse","name":"Registered Nurse","group":"healthcare","tpl":"nurse","alts":["rn","staff nurse","charge nurse","nurse","icu nurse","er nurse","emergency nurse","travel nurse","home health nurse","clinic nurse","nurse case manager","nurse manager","or nurse","operating room nurse","labor and delivery nurse","pediatric nurse","icu rn","er rn","telehealth nurse","nurse educator","director of nursing","school nurse","dialysis nurse","triage nurse"]},
+{"id":"lpn","name":"Licensed Practical Nurse","group":"healthcare","tpl":"nurse","alts":["lpn","lvn","licensed vocational nurse"]},
+{"id":"nurse-practitioner","name":"Nurse Practitioner","group":"healthcare","tpl":"nurse","alts":["np","family nurse practitioner","advanced practice nurse","arnp","psychiatric nurse practitioner","pmhnp","certified registered nurse anesthetist","crna","nurse midwife"]},
+{"id":"physician-assistant","name":"Physician Assistant","group":"healthcare","tpl":"nurse","alts":["physician associate","surgical physician assistant","pa-c","certified physician assistant"]},
+{"id":"physician","name":"Physician","group":"healthcare","tpl":"nurse","alts":["medical doctor","hospitalist","family medicine physician","psychiatrist","medical director","surgeon","primary care physician","emergency medicine physician","anesthesiologist","pediatrician","cardiologist","dermatologist","internal medicine physician"]},
+{"id":"nursing-assistant","name":"Nursing Assistant","group":"healthcare","tpl":"ma","alts":["cna","certified nursing assistant","nurse aide","patient care technician","patient care assistant","patient care tech","cna gna","hospital aide","resident assistant","certified nurse aide","patient sitter"]},
+{"id":"caregiver","name":"Caregiver","group":"healthcare","tpl":"ma","alts":["home health aide","home care aide","personal care aide","personal care assistant","direct support professional","direct care worker","companion caregiver","in-home caregiver","hha","senior caregiver","residential counselor","direct care staff"]},
+{"id":"medical-assistant","name":"Medical Assistant","group":"healthcare","tpl":"ma","alts":["certified medical assistant","cma","clinical assistant","clinic assistant","ophthalmic technician","medical office assistant","optometric technician","chiropractic assistant","medical scribe","dialysis technician"]},
+{"id":"medical-receptionist","name":"Medical Receptionist","group":"healthcare","tpl":"ma","alts":["patient services representative","patient access representative","patient coordinator","front desk medical","medical office receptionist","dental receptionist","patient care coordinator","patient scheduler","medical secretary","scheduling coordinator","patient registration","front office medical","referral coordinator","referral specialist","patient access specialist","unit secretary"]},
+{"id":"medical-billing","name":"Medical Billing Specialist","group":"healthcare","tpl":"admin","alts":["medical coder","billing specialist","medical biller","revenue cycle specialist","coding specialist","medical billing and coding","certified professional coder","medical records technician","health information technician","insurance verification specialist","prior authorization specialist","utilization management representative","revenue cycle manager","medical claims specialist"]},
+{"id":"pharmacy-technician","name":"Pharmacy Technician","group":"healthcare","tpl":"ma","alts":["pharmacy tech","certified pharmacy technician"]},
+{"id":"pharmacist","name":"Pharmacist","group":"healthcare","tpl":"nurse","alts":["clinical pharmacist","staff pharmacist","pharmacy manager","retail pharmacist","pharmacist in charge","pharmacy director","pharmd"]},
+{"id":"dental-assistant","name":"Dental Assistant","group":"healthcare","tpl":"ma","alts":["registered dental assistant","dental technician","orthodontic assistant","expanded functions dental assistant"]},
+{"id":"dental-hygienist","name":"Dental Hygienist","group":"healthcare","tpl":"ma","alts":["registered dental hygienist","hygienist","rdh"]},
+{"id":"dentist","name":"Dentist","group":"healthcare","tpl":"nurse","alts":["associate dentist","general dentist","orthodontist","pediatric dentist","oral surgeon"]},
+{"id":"phlebotomist","name":"Phlebotomist","group":"healthcare","tpl":"ma","alts":["phlebotomy technician","lab assistant","laboratory assistant","specimen processor","laboratory technician","lab technician","histotechnician","specimen technician"]},
+{"id":"medical-laboratory-scientist","name":"Medical Laboratory Scientist","group":"healthcare","tpl":"ma","alts":["medical laboratory technician","medical technologist","clinical laboratory scientist","mlt","clinical lab scientist","cytotechnologist"]},
+{"id":"radiologic-technologist","name":"Radiologic Technologist","group":"healthcare","tpl":"ma","alts":["x-ray technician","x ray technician","radiology technician","mri technologist","ct technologist","sonographer","ultrasound technician","ultrasound technologist","mammography technologist","rad tech","nuclear medicine technologist","imaging technologist"]},
+{"id":"surgical-technologist","name":"Surgical Technologist","group":"healthcare","tpl":"ma","alts":["surgical technician","surgical tech","sterile processing technician","operating room technician","scrub tech","anesthesia technician","central sterile technician","sterile processing"]},
+{"id":"respiratory-therapist","name":"Respiratory Therapist","group":"healthcare","tpl":"nurse","alts":["registered respiratory therapist","respiratory care practitioner","rrt"]},
+{"id":"emt","name":"EMT","group":"healthcare","tpl":"ma","alts":["emergency medical technician","paramedic","ambulance driver","emt basic","flight paramedic"]},
+{"id":"therapist","name":"Therapist","group":"healthcare","tpl":"nurse","alts":["behavioral health clinician","licensed therapist","psychotherapist","marriage and family therapist","lmft","clinical therapist","massage therapist","recreation therapist","art therapist"]},
+{"id":"physical-therapist","name":"Physical Therapist","group":"healthcare","tpl":"nurse","alts":["physical therapist assistant","physical therapy aide","physical therapy assistant","rehab director","athletic trainer","rehabilitation technician","exercise physiologist"]},
+{"id":"occupational-therapist","name":"Occupational Therapist","group":"healthcare","tpl":"nurse","alts":["occupational therapy assistant","certified occupational therapy assistant","hand therapist","occupational therapy aide"]},
+{"id":"speech-language-pathologist","name":"Speech Language Pathologist","group":"healthcare","tpl":"nurse","alts":["speech therapist","speech pathologist","slp","speech-language pathologist","audiologist"]},
+{"id":"mental-health-counselor","name":"Mental Health Counselor","group":"healthcare","tpl":"nurse","alts":["licensed professional counselor","substance abuse counselor","addiction counselor","behavioral health counselor","psychologist","clinical psychologist","licensed mental health counselor","crisis counselor","school psychologist","behavioral health specialist","behavioral health technician","mental health technician"]},
+{"id":"behavior-technician","name":"Behavior Technician","group":"healthcare","tpl":"ma","alts":["registered behavior technician","rbt","aba therapist","behavior analyst","bcba","behavior therapist","board certified behavior analyst","behavioral technician","autism therapist"]},
+{"id":"dietitian","name":"Dietitian","group":"healthcare","tpl":"nurse","alts":["registered dietitian","nutritionist","clinical dietitian","dietary aide","dietary manager","registered dietitian nutritionist"]},
+{"id":"healthcare-administrator","name":"Healthcare Administrator","group":"healthcare","tpl":"pm","alts":["practice manager","clinic manager","medical office manager","healthcare manager","nursing home administrator","health services manager","practice administrator","clinical operations manager","hospital administrator","clinic administrator"]},
+{"id":"clinical-research-coordinator","name":"Clinical Research Coordinator","group":"healthcare","tpl":"analyst","alts":["clinical research associate","clinical trial manager","clinical trials coordinator","clinical project manager","clinical data manager","research coordinator","clinical research assistant","clinical research nurse"]},
+{"id":"care-coordinator","name":"Care Coordinator","group":"healthcare","tpl":"ma","alts":["community health worker","patient navigator","care manager","health coach","service coordinator","care navigator","field care coordinator","outreach care specialist","patient advocate","discharge planner","care coordination"]},
+{"id":"veterinary-technician","name":"Veterinary Technician","group":"healthcare","tpl":"ma","alts":["vet tech","veterinary assistant","veterinarian","vet assistant","animal care technician","kennel technician","dog groomer","pet groomer","veterinary receptionist","associate veterinarian","kennel assistant","animal caretaker"]},
+{"id":"cashier","name":"Cashier","group":"retail","tpl":"cashier","alts":["front end associate","checkout associate","cashier associate"]},
+{"id":"retail-associate","name":"Retail Associate","group":"retail","tpl":"cashier","alts":["sales associate","store associate","retail sales associate","team member","brand associate","retail specialist","key holder","retail sales consultant","retail sales","retail customer service","beauty advisor","sales floor associate","retail sales specialist","mobile expert","beauty sales","counter manager","retail salesperson","part time retail sales","personal shopper","retail stock associate","jewelry consultant","store clerk"]},
+{"id":"store-manager","name":"Store Manager","group":"retail","tpl":"cashier","alts":["assistant store manager","retail manager","shift supervisor","shift lead","department manager","store leader","store director","retail store manager","assistant manager","store supervisor","retail supervisor","assistant store director","retail team leader","team leader","store general manager","retail shift lead"]},
+{"id":"stocker","name":"Stock Associate","group":"retail","tpl":"cashier","alts":["stocker","overnight stocker","inventory associate","merchandiser","replenishment associate","stock clerk","visual merchandiser","grocery clerk","night stocker","merchandising associate","retail merchandiser","inventory specialist","produce clerk","deli clerk","general merchandise"]},
+{"id":"loss-prevention-specialist","name":"Loss Prevention Specialist","group":"retail","tpl":"cashier","alts":["asset protection specialist","asset protection","loss prevention officer","loss prevention associate","asset protection associate","loss prevention manager","assets protection specialist","asset protection manager","loss prevention"]},
+{"id":"buyer","name":"Buyer","group":"retail","tpl":"analyst","alts":["retail buyer","merchandise planner","category manager","assistant buyer","merchandise manager","purchasing agent","merchandising manager","allocation analyst","fulfillment buyer","merchandise buyer"]},
+{"id":"server","name":"Server","group":"food","tpl":"server","alts":["waiter","waitress","food server","restaurant server","banquet server"]},
+{"id":"barista","name":"Barista","group":"food","tpl":"server","alts":["coffee barista","cafe attendant","barista trainer","coffee shop attendant"]},
+{"id":"bartender","name":"Bartender","group":"food","tpl":"server","alts":["barback","bar staff","mixologist","bar manager"]},
+{"id":"host","name":"Host","group":"food","tpl":"server","alts":["hostess","restaurant host","front of house"]},
+{"id":"cook","name":"Cook","group":"food","tpl":"server","alts":["line cook","prep cook","kitchen staff","grill cook","fry cook","pizza cook","short order cook","breakfast cook","cafeteria cook"]},
+{"id":"chef","name":"Chef","group":"food","tpl":"server","alts":["executive chef","sous chef","head chef","pastry chef","kitchen manager","chef de partie","private chef","chef de cuisine","kitchen supervisor"]},
+{"id":"baker","name":"Baker","group":"food","tpl":"server","alts":["pastry cook","cake decorator","bakery associate","bakery clerk","bakery manager"]},
+{"id":"fast-food","name":"Fast Food Worker","group":"food","tpl":"cashier","alts":["restaurant team member","crew member","food service worker","fast food crew","drive thru","sandwich artist","cafeteria worker","food runner","food service assistant","food service associate","restaurant crew member","food services specialist"]},
+{"id":"dishwasher","name":"Dishwasher","group":"food","tpl":"server","alts":["steward","kitchen helper","busser","kitchen porter","kitchen assistant","dish washer","utility worker kitchen"]},
+{"id":"restaurant-manager","name":"Restaurant Manager","group":"food","tpl":"cashier","alts":["assistant restaurant manager","restaurant general manager","food service manager","food and beverage manager","restaurant supervisor","restaurant shift leader","food & beverage manager","front of house manager","dining room manager","cafe manager"]},
+{"id":"hotel-front-desk-agent","name":"Hotel Front Desk Agent","group":"food","tpl":"admin","alts":["guest service agent","guest services agent","front desk agent","hotel receptionist","night auditor","concierge","guest services representative","guest service representative","guest relations","front office agent","front desk clerk","hotel front desk"]},
+{"id":"hotel-manager","name":"Hotel Manager","group":"food","tpl":"pm","alts":["front office manager","hospitality manager","guest services manager","hotel general manager","housekeeping manager","housekeeping supervisor","resort manager","front desk manager","executive housekeeper"]},
+{"id":"flight-attendant","name":"Flight Attendant","group":"food","tpl":"server","alts":["cabin crew","gate agent","airline customer service agent","ramp agent","airport agent","cabin attendant","baggage handler","airport customer service agent"]},
+{"id":"warehouse","name":"Warehouse Associate","group":"logistics","tpl":"cashier","alts":["warehouse worker","picker packer","fulfillment associate","material handler","order picker","warehouse operative","package handler","warehouse clerk","warehouse team member","shipping and receiving clerk","shipping clerk","receiving clerk","shipping associate","receiving associate","order selector","handler warehouse","seasonal package handler","loader","unloader","packer","warehouse handler","shipping specialist"]},
+{"id":"forklift-operator","name":"Forklift Operator","group":"logistics","tpl":"cashier","alts":["forklift driver","reach truck operator","lift operator","forklift","cherry picker operator","material handler forklift"]},
+{"id":"warehouse-manager","name":"Warehouse Manager","group":"logistics","tpl":"cashier","alts":["warehouse supervisor","distribution center manager","warehouse lead","fulfillment manager","shipping manager","inventory manager","distribution manager","warehouse operations manager","inventory control manager","logistics supervisor","distribution supervisor"]},
+{"id":"driver","name":"Delivery Driver","group":"logistics","tpl":"cashier","alts":["route driver","courier","delivery associate","van driver","delivery associate driver","package delivery driver","food delivery driver","driver helper","shuttle driver","bus driver","school bus driver","rideshare driver","local driver"]},
+{"id":"truck-driver","name":"Truck Driver","group":"logistics","tpl":"cashier","alts":["cdl driver","cdl a driver","cdl b driver","tractor trailer driver","over the road driver","otr driver","class a driver","flatbed driver","tanker driver","box truck driver","local truck driver","owner operator"]},
+{"id":"logistics-coordinator","name":"Logistics Coordinator","group":"logistics","tpl":"analyst","alts":["logistics specialist","logistics manager","logistics analyst","freight broker","transportation coordinator","transportation manager","import export specialist","customs specialist","fleet manager","freight coordinator","shipping coordinator","global logistics","logistics","customs broker"]},
+{"id":"supply-chain-analyst","name":"Supply Chain Analyst","group":"logistics","tpl":"analyst","alts":["supply chain manager","supply chain planner","supply chain specialist","demand planner","supply planner","material planner","production planner","inventory analyst","supply chain coordinator","production scheduler","master scheduler","supply chain","supply chain planning manager","materials manager","global supply manager","inventory planner","demand & supply planner","production coordinator"]},
+{"id":"procurement-specialist","name":"Procurement Specialist","group":"logistics","tpl":"analyst","alts":["procurement manager","purchasing manager","strategic sourcing manager","sourcing manager","sourcing specialist","procurement analyst","purchasing specialist","procurement coordinator","vendor manager","strategic sourcing","global sourcing manager","purchasing coordinator","supply manager","procurement"]},
+{"id":"electrician","name":"Electrician","group":"trades","tpl":"trade","alts":["journeyman electrician","apprentice electrician","master electrician","industrial electrician","electrical technician","electrician helper","solar installer","low voltage technician","electrical apprentice","maintenance electrician","residential electrician"]},
+{"id":"plumber","name":"Plumber","group":"trades","tpl":"trade","alts":["journeyman plumber","apprentice plumber","pipefitter","plumbing technician","steamfitter","service plumber","pipe fitter","plumber helper"]},
+{"id":"hvac-technician","name":"HVAC Technician","group":"trades","tpl":"trade","alts":["hvac service technician","hvac installer","refrigeration technician","hvac mechanic","heating and cooling technician","hvac apprentice","boiler operator","building engineer","hvac","chiller technician"]},
+{"id":"welder","name":"Welder","group":"trades","tpl":"trade","alts":["tig welder","mig welder","pipe welder","structural welder","welder fabricator","fabricator","metal fabricator","fabrication technician","sheet metal worker","ironworker","welding technician","boilermaker"]},
+{"id":"machinist","name":"Machinist","group":"trades","tpl":"trade","alts":["cnc machinist","cnc operator","cnc programmer","tool and die maker","manual machinist","cnc machine operator","cnc setup operator","lathe operator","mill operator"]},
+{"id":"carpenter","name":"Carpenter","group":"trades","tpl":"trade","alts":["finish carpenter","framing carpenter","cabinet maker","framer","millworker","drywall installer","roofer","flooring installer","cabinet installer","carpenter helper","journeyman carpenter"]},
+{"id":"construction-worker","name":"Construction Worker","group":"trades","tpl":"trade","alts":["construction laborer","general laborer","laborer","heavy equipment operator","equipment operator","concrete finisher","mason","crane operator","painter","demolition worker","construction technician","landscape laborer","excavator operator","bricklayer"]},
+{"id":"construction-manager","name":"Construction Manager","group":"trades","tpl":"pm","alts":["construction project manager","construction superintendent","site superintendent","construction supervisor","foreman","construction foreman","site manager","project superintendent","construction estimator","estimator","superintendent","construction coordinator","cost estimator"]},
+{"id":"maintenance-technician","name":"Maintenance Technician","group":"trades","tpl":"trade","alts":["maintenance worker","maintenance mechanic","facilities technician","building maintenance technician","apartment maintenance technician","handyman","industrial maintenance technician","maintenance supervisor","millwright","facilities manager","facility manager","maintenance manager","equipment maintenance technician","general maintenance","maintenance engineer","machine maintenance technician","industrial mechanic","facilities coordinator","maintenance person"]},
+{"id":"auto-mechanic","name":"Auto Mechanic","group":"trades","tpl":"trade","alts":["automotive technician","auto technician","diesel mechanic","diesel technician","service technician automotive","lube technician","tire technician","auto body technician","service advisor","automotive mechanic","fleet technician","fleet mechanic","oil change technician","collision technician","aircraft mechanic","a&p mechanic","aviation technician","automotive service advisor","fleet maintenance technician","small engine mechanic"]},
+{"id":"field-service-technician","name":"Field Service Technician","group":"trades","tpl":"trade","alts":["service technician","installation technician","field technician","cable technician","telecommunications technician","field service engineer","appliance repair technician","residential installation & service technician","installer","fiber technician","elevator technician","medical equipment technician","biomedical equipment technician","wind turbine technician","broadband technician","lineman","line worker","repair technician"]},
+{"id":"production-worker","name":"Production Worker","group":"trades","tpl":"cashier","alts":["assembler","assembly worker","machine operator","manufacturing associate","production operator","factory worker","manufacturing technician","production associate","production technician","assembly technician","line operator","production assembler","packaging operator","manufacturing operator","press operator","process operator","manufacturing specialist","electronic assembler","production assistant manufacturing"]},
+{"id":"production-supervisor","name":"Production Supervisor","group":"trades","tpl":"cashier","alts":["manufacturing supervisor","production manager","plant manager","manufacturing manager","production lead","line lead","plant supervisor","operations supervisor manufacturing","assembly supervisor","shop foreman"]},
+{"id":"janitor","name":"Janitor","group":"trades","tpl":"cashier","alts":["custodian","cleaner","housekeeper","room attendant","house cleaner","commercial cleaner","housekeeping attendant","janitorial","cleaning technician","environmental services technician","evs technician","environmental services aide","porter","night cleaner","facility attendant","maid","housekeeping","laundry attendant"]},
+{"id":"landscaper","name":"Landscaper","group":"trades","tpl":"trade","alts":["groundskeeper","gardener","lawn care technician","landscape technician","arborist","tree trimmer","irrigation technician","landscape foreman","pest control technician","grounds maintenance","horticulturist","farm worker"]},
+{"id":"teacher","name":"Teacher","group":"education","tpl":"teach","alts":["elementary school teacher","high school teacher","middle school teacher","math teacher","english teacher","science teacher","classroom teacher","elementary teacher","esl teacher","spanish teacher","art teacher","music teacher","physical education teacher","online teacher","social studies teacher","lead teacher"]},
+{"id":"special-education-teacher","name":"Special Education Teacher","group":"education","tpl":"teach","alts":["special education","special ed teacher","intervention specialist","resource teacher","learning specialist","behavior interventionist","special education coordinator"]},
+{"id":"substitute-teacher","name":"Substitute Teacher","group":"education","tpl":"teach","alts":["substitute","sub teacher","long term substitute"]},
+{"id":"preschool-teacher","name":"Preschool Teacher","group":"education","tpl":"teach","alts":["early childhood teacher","daycare teacher","infant teacher","toddler teacher","childcare worker","child care provider","early childhood educator","kindergarten teacher","nanny","babysitter","childcare provider","daycare assistant","child care director","au pair","child care worker","after school program leader"]},
+{"id":"teacher-assistant","name":"Teacher Assistant","group":"education","tpl":"teach","alts":["teaching assistant","teacher aide","paraprofessional","instructional aide","paraeducator","classroom assistant","classroom aide","instructional assistant","educational assistant"]},
+{"id":"tutor","name":"Tutor","group":"education","tpl":"teach","alts":["math tutor","online tutor","academic tutor","reading tutor","sat tutor","english tutor","academic coach","test prep instructor","tutoring"]},
+{"id":"professor","name":"Professor","group":"education","tpl":"teach","alts":["adjunct professor","assistant professor","associate professor","adjunct instructor","lecturer","adjunct faculty","instructor","faculty","postdoctoral researcher","postdoctoral fellow","clinical instructor"]},
+{"id":"school-administrator","name":"School Administrator","group":"education","tpl":"teach","alts":["school principal","assistant principal","dean of students","school counselor","academic advisor","guidance counselor","admissions counselor","enrollment counselor","admissions coordinator","registrar","admissions director","student services coordinator","student success coach","enrollment advisor","financial aid counselor","career counselor","student advisor","enrollment specialist"]},
+{"id":"curriculum-developer","name":"Curriculum Developer","group":"education","tpl":"teach","alts":["curriculum specialist","curriculum designer","curriculum writer","instructional coach","curriculum coordinator","assessment specialist","curriculum manager","education specialist","education coordinator"]},
+{"id":"librarian","name":"Librarian","group":"education","tpl":"teach","alts":["library assistant","archivist","library technician","media specialist","library associate","library clerk","museum curator","curator"]},
+{"id":"social-worker","name":"Social Worker","group":"community","tpl":"nurse","alts":["licensed clinical social worker","lcsw","medical social worker","clinical social worker","msw","school social worker","child welfare specialist","child protective services","licensed social worker"]},
+{"id":"case-manager","name":"Case Manager","group":"community","tpl":"ma","alts":["case worker","caseworker","social services assistant","case management","family support specialist","social services coordinator","housing specialist","eligibility specialist","family advocate","human services specialist","victim advocate","youth counselor","peer support specialist","case aide","employment specialist"]},
+{"id":"outreach-coordinator","name":"Outreach Coordinator","group":"community","tpl":"pm","alts":["nonprofit program coordinator","community outreach coordinator","volunteer coordinator","community organizer","grants manager","outreach specialist","nonprofit program manager","executive director","community engagement manager","community engagement coordinator","youth program coordinator","grant manager","volunteer manager"]},
+{"id":"security-guard","name":"Security Guard","group":"community","tpl":"cashier","alts":["security officer","unarmed security officer","armed security officer","security supervisor","event security","patrol officer","bouncer","public safety officer","security specialist","physical security specialist","surveillance operator","armed guard","unarmed security guard","gate guard","security patrol","campus safety officer","target security specialist"]},
+{"id":"police-officer","name":"Police Officer","group":"community","tpl":"ma","alts":["correctional officer","deputy sheriff","detention officer","probation officer","parole officer","law enforcement officer","border patrol agent","park ranger","criminal investigator","special agent","corrections officer","detective"]},
+{"id":"firefighter","name":"Firefighter","group":"community","tpl":"ma","alts":["fire inspector","firefighter paramedic","wildland firefighter","fire captain","fire marshal","firefighter emt","emergency management specialist"]},
+{"id":"policy-analyst","name":"Policy Analyst","group":"community","tpl":"analyst","alts":["public policy manager","government affairs manager","government relations manager","legislative assistant","policy manager","government affairs","policy advisor","public policy","policy associate","regulatory policy","product policy manager","legislative aide","economist","state and local government affairs manager"]},
+{"id":"property-manager","name":"Property Manager","group":"community","tpl":"admin","alts":["assistant property manager","community association manager","apartment manager","property administrator","resident manager","real estate manager","property management","apartment community manager","property assistant","real estate property manager","portfolio manager real estate"]},
+{"id":"hair-stylist","name":"Hair Stylist","group":"community","tpl":"server","alts":["cosmetologist","barber","hairdresser","nail technician","esthetician","salon manager","makeup artist","salon receptionist","spa attendant","spa manager","hairstylist","salon assistant"]},
+{"id":"fitness-trainer","name":"Fitness Trainer","group":"community","tpl":"server","alts":["personal trainer","fitness instructor","group fitness instructor","yoga instructor","gym manager","fitness coach","swim instructor","lifeguard","recreation coordinator","recreation leader","camp counselor","sports coach","fitness manager","membership advisor","pilates instructor","recreation assistant","swim coach"]},
+{"id":"interpreter","name":"Interpreter","group":"community","tpl":"teach","alts":["translator","medical interpreter","sign language interpreter","court interpreter","bilingual interpreter","spanish interpreter","asl interpreter","localization specialist","spanish translator"]}]

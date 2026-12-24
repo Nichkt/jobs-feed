@@ -19,6 +19,9 @@ def test_words():
     assert occupations("Underwater Basket Weaver") == []
     assert level("Program Manager") == "mid" and level("Engineering Manager") == "manager" and level("Sr. Accountant") == "senior"
     assert skills("SQL, Go and Power BI. Go to our site") == ["SQL", "Go", "Power BI"] and "R" not in skills("Our research team")
+def test_job_types():
+    for t, want in [('Account Manager', 'account-manager'), ('Customer Success Manager', 'customer-success'), ('Front Desk Receptionist', 'receptionist'), ('Nurse Recruiter', 'recruiter'), ('Sales Development Representative', 'sales-development-representative'), ('Executive Assistant to the CEO', 'executive-assistant'), ('Data Analyst, Sales', 'data-analyst')]: assert occupations(t)[0] == want, t
+
 def test_places():
     assert [l["c"] for l in places("San Francisco, CA • New York, NY • United States")[0]] == ["San Francisco", "New York"]
     assert places("London, England")[0][0]["co"] is None and places("Tbilisi, Georgia")[0][0]["co"] is None
