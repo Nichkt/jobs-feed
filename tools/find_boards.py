@@ -1,5 +1,5 @@
 """Visits every company in data/fortune1000.csv: home page, careers page, job search page, and notes which hiring system it links to.
-python tools/find_boards.py found.jsonl [more.json]     more.json: {company: [more addresses to try]}. Reads robots.txt first, sends its own name, and stops at a site that refuses. Run again to pick up where it left off."""
+python tools/find_boards.py found.jsonl [more.json or -] [startups.csv]     more.json: {company: [more addresses to try]}. Reads robots.txt first, sends its own name, and stops at a site that refuses. Run again to pick up where it left off."""
 import asyncio, csv, html, json, re, sys, time, urllib.robotparser as rp
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
@@ -72,9 +72,9 @@ async def company(c, x, budget=9, more=()):
         if any(y[0] not in ("radancy", "phenom", "jobs2web", "jibe", "clinch", "happydance", "symphony", "attrax") for y in sys_) and len(seen) >= (6 if not more else len(more)): break
     return dict(x, systems=sys_, page=page, pages=pages[:6], notes=notes)
 
-async def main(out, more=None, minutes=9):
-    more = json.loads(Path(more).read_text()) if more else {}; out = Path(out); done = {json.loads(l)["name"] for l in out.read_text(encoding="utf8").splitlines()} if out.exists() else set()
-    rows = [r for r in csv.DictReader(open(Path(__file__).resolve().parents[1] / "data/fortune1000.csv", encoding="utf8")) if r["name"] not in done and (not more or r["name"] in more)]; q = asyncio.Queue(); [q.put_nowait(r) for r in rows]; n = 0; end = time.time() + minutes * 60
+async def main(out, more=None, names="fortune1000.csv", minutes=9):
+    more = json.loads(Path(more).read_text()) if more and more != "-" else {}; out = Path(out); done = {json.loads(l)["name"] for l in out.read_text(encoding="utf8").splitlines()} if out.exists() else set()
+    rows = [r for r in csv.DictReader(open(Path(__file__).resolve().parents[1] / "data" / names, encoding="utf8")) if r["name"] not in done and (not more or r["name"] in more)]; q = asyncio.Queue(); [q.put_nowait(r) for r in rows]; n = 0; end = time.time() + minutes * 60
     async with httpx.AsyncClient(headers={"User-Agent": UA, "Accept": "text/html,*/*"}, timeout=httpx.Timeout(12, pool=60), follow_redirects=True, limits=httpx.Limits(max_connections=120)) as c:
         with open(out, "a", encoding="utf8") as f:
             async def work():
@@ -86,4 +86,4 @@ async def main(out, more=None, minutes=9):
                     f.write(json.dumps(r, ensure_ascii=False) + "\n"); f.flush(); n += 1
             await asyncio.gather(*[work() for _ in range(70 if more else 50)])
     print(n, "done,", q.qsize(), "left")
-if __name__ == "__main__": asyncio.run(main(*sys.argv[1:3]))
+if __name__ == "__main__": asyncio.run(main(*sys.argv[1:4]))

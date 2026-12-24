@@ -1,0 +1,1357 @@
+rank,year,name,site
+1,startup,DoorDash,doordash.com
+2,startup,Stripe,stripe.com
+3,startup,Deel,deel.com
+4,startup,EquipmentShare,equipmentshare.com
+5,startup,99minutos,99minutos.com
+6,startup,Rappi,rappi.com
+7,startup,Instacart,instacart.com
+8,startup,Gusto,gusto.com
+9,startup,Flexport,flexport.com
+10,startup,Razorpay,razorpay.com
+11,startup,Rippling,rippling.com
+12,startup,Relativity Space,relativityspace.com
+13,startup,GOAT Group,goatgroup.com
+14,startup,Whatnot,whatnot.com
+15,startup,Meesho,meesho.com
+16,startup,Podium,podium.com
+17,startup,Clipboard,clipboardworks.com
+18,startup,Athelas,athelas.com
+19,startup,Legora,legora.com
+20,startup,Faire,faire.com
+21,startup,Algolia,algolia.com
+22,startup,Checkr,checkr.com
+23,startup,Apollo.io,apollo.io
+24,startup,Human Interest,humaninterest.com
+25,startup,Amplitude,amplitude.com
+26,startup,Zapier,zapier.com
+27,startup,Xendit,xendit.co
+28,startup,Vanta,vanta.com
+29,startup,Nabis,nabis.com
+30,startup,Ironclad,ironcladapp.com
+31,startup,Go1,go1.com
+32,startup,Ginkgo Bioworks,ginkgobioworks.com
+33,startup,Webflow,webflow.com
+34,startup,Helloverify,helloverify.ae
+35,startup,Corgi,corgi.com
+36,startup,Alpaca,alpaca.markets
+37,startup,Lattice,lattice.com
+38,startup,Tractian,tractian.com
+39,startup,Zip,ziphq.com
+40,startup,Scale AI,scale.com
+41,startup,Pair Team,pairteam.com
+42,startup,Leena AI,leena.ai
+43,startup,Instawork,instawork.com
+44,startup,Astranis,astranis.com
+45,startup,Aspire,aspireapp.com
+46,startup,Canary Technologies,canarytechnologies.com
+47,startup,TRM Labs,trmlabs.com
+48,startup,Nourish,nourish.com
+49,startup,Tovala,tovala.com
+50,startup,Modern Health,modernhealth.com
+51,startup,Odeko,odeko.com
+52,startup,Magic,getmagic.com
+53,startup,Stoke Space,stokespace.com
+54,startup,Tennr,tennr.com
+55,startup,Sendbird,sendbird.com
+56,startup,Retool,retool.com
+57,startup,People.ai,people.ai
+58,startup,HackerRank,hackerrank.com
+59,startup,Function of Beauty,functionofbeauty.com
+60,startup,Curri,curri.com
+61,startup,BillionToOne,billiontoone.com
+62,startup,Drip Capital,dripcapital.com
+63,startup,Deepgram,deepgram.com
+64,startup,CaptivateIQ,captivateiq.com
+65,startup,May Mobility,maymobility.com
+66,startup,Verse Medical,versemedical.com
+67,startup,Snappr,snappr.com
+68,startup,Rescale,rescale.com
+69,startup,Ophelia,ophelia.com
+70,startup,Fieldguide,fieldguide.com
+71,startup,BioRender,biorender.com
+72,startup,Circle Medical,circlemedical.com
+73,startup,Qventus,qventus.com
+74,startup,Gecko Robotics,geckorobotics.com
+75,startup,InfluxData,influxdata.com
+76,startup,Handle,handle.com
+77,startup,Spenmo,summitglobal.com
+78,startup,HiOperator,hioperator.com
+79,startup,Cashfree Payments,cashfree.com
+80,startup,Candid Health,candidhealth.com
+81,startup,Cambly,cambly.com
+82,startup,Apollo,apollographql.com
+83,startup,Cyble,cyble.com
+84,startup,Vouch,vouch.us
+85,startup,Campfire,campfire.ai
+86,startup,Prolific,prolific.com
+87,startup,Postscript,postscript.io
+88,startup,Pelago,pelagohealth.com
+89,startup,Vetcove,vetcove.com
+90,startup,Remi,remihq.com
+91,startup,Pave,pave.com
+92,startup,Riot,tryriot.com
+93,startup,RevenueCat,revenuecat.com
+94,startup,Modern Treasury,moderntreasury.com
+95,startup,Tempo,tempo.fit
+96,startup,Taktile,taktile.com
+97,startup,Standard AI,standard.ai
+98,startup,Roboflow,roboflow.com
+99,startup,PostHog,posthog.com
+100,startup,OneSignal,onesignal.com
+101,startup,Mashgin,mashgin.com
+102,startup,Lob,lob.com
+103,startup,InEvent,inevent.com
+104,startup,Gigs,gigs.com
+105,startup,Ambient.ai,ambient.ai
+106,startup,Bitmovin,bitmovin.com
+107,startup,voize,voize.de
+108,startup,Middesk,middesk.com
+109,startup,Latent,latenthealth.com
+110,startup,SafetyWing,safetywing.com
+111,startup,Numeral,numeral.com
+112,startup,Juicebox,juicebox.ai
+113,startup,GiveCampus,go.givecampus.com
+114,startup,Benepass,benepass.com
+115,startup,Within,within.ai
+116,startup,Kalshi,kalshi.com
+117,startup,Gridware,gridware.io
+118,startup,Goldbelly,goldbelly.com
+119,startup,Clinikally,clinikally.com
+120,startup,Abacum,abacum.ai
+121,startup,Zuddl,zuddl.com
+122,startup,Stepful,stepful.com
+123,startup,Short Story,shortstorybox.com
+124,startup,Recidiviz,recidiviz.org
+125,startup,RADAR,goradar.com
+126,startup,Pylon,usepylon.com
+127,startup,Outset,outset.ai
+128,startup,Freshpaint,freshpaint.io
+129,startup,Quicknode,quicknode.com
+130,startup,Ashby,ashbyhq.com
+131,startup,Collectly,collectly.co
+132,startup,Muzz,muzz.com
+133,startup,NanoNets,nanonets.com
+134,startup,Community Phone Company,communityphone.org
+135,startup,Camber,camber.health
+136,startup,Y Combinator,ycombinator.com
+137,startup,Treasury Prime,treasuryprime.com
+138,startup,Runa,runahr.com
+139,startup,Quartzy,quartzy.com
+140,startup,PicnicAI,picnic.ai
+141,startup,Nova Credit,novacredit.com
+142,startup,Nomic Bio,nomic.bio
+143,startup,Joy,withjoy.com
+144,startup,Instrumentl,instrumentl.com
+145,startup,Inito,inito.com
+146,startup,Human Archive,humanarchive.ai
+147,startup,Fleek,joinfleek.com
+148,startup,Eight Sleep,eightsleep.com
+149,startup,Eden,edenmed.com
+150,startup,Complif,complif.com
+151,startup,Codingal,codingal.com
+152,startup,ClassDojo,classdojo.com
+153,startup,Belvo,belvo.com
+154,startup,ARQ,arqfinance.com
+155,startup,AIOS,aiosmedical.notion.site
+156,startup,Prodigal,prodigaltech.com
+157,startup,Moonvalley,moonvalley.com
+158,startup,Domu Technology Inc.,domu.ai
+159,startup,Quindar,quindar.space
+160,startup,Salient,trysalient.com
+161,startup,OneChronos,onechronos.com
+162,startup,Cityfurnish,cityfurnish.com
+163,startup,Ridecell,ridecell.com
+164,startup,Nox Metals,noxmetals.com
+165,startup,Ledger Investing,ledgerinvesting.com
+166,startup,Infisical,infisical.com
+167,startup,Broccoli AI,broccoli.com
+168,startup,Avoca,avoca.ai
+169,startup,borong,borong.com
+170,startup,Weekend (fmr. Volley),weekend.com
+171,startup,Promise,promise-pay.com
+172,startup,Prembly (formerly Identitypass),prembly.com
+173,startup,PermitFlow,permitflow.com
+174,startup,HappyRobot,happyrobot.ai
+175,startup,Hadrius,hadrius.com
+176,startup,Fondo,fondo.com
+177,startup,Double,doublehq.com
+178,startup,Adalat AI,adalat.ai
+179,startup,Fours,fours.com
+180,startup,Wonderly,wonderly.com
+181,startup,Tavus,tavus.io
+182,startup,Rootly,rootly.com
+183,startup,Pump.co,pump.co
+184,startup,Pine Park Health,pineparkhealth.com
+185,startup,Oneleet,oneleet.com
+186,startup,Mintlify,mintlify.com
+187,startup,Inspectify,inspectify.com
+188,startup,AtoB,atob.com
+189,startup,Finch,tryfinch.com
+190,startup,DirectShifts,directshifts.com
+191,startup,"Veryfi, Inc.",veryfi.com
+192,startup,VergeSense,vergesense.com
+193,startup,Slash,slash.com
+194,startup,Ramani,ramani.io
+195,startup,Prospa,getprospa.com
+196,startup,Popl,popl.co
+197,startup,Letter AI,letter.ai
+198,startup,Icarus,icarus.one
+199,startup,GoLinks,golinks.io
+200,startup,GIMO,gimo.vn
+201,startup,Enode,enode.com
+202,startup,CoinTracker,cointracker.com
+203,startup,Binks,getbinks.com
+204,startup,Atomic,atomicvest.com
+205,startup,Pulley,pulley.com
+206,startup,Oxygen,getoxygen.com
+207,startup,Forage,joinforage.com
+208,startup,Replit,replit.com
+209,startup,Padlet,padlet.com
+210,startup,Mason,bymason.com
+211,startup,Confido,confidotech.com
+212,startup,Bland AI,bland.com
+213,startup,BeGo,bego.ai
+214,startup,AssemblyAI,assemblyai.com
+215,startup,AiPrise,aiprise.com
+216,startup,Craniometrix,craniometrix.com
+217,startup,SiPhox Health,siphoxhealth.com
+218,startup,Zippi,zippi.com.br
+219,startup,Vitable Health,vitablehealth.com
+220,startup,Stable,usestable.com
+221,startup,Shepherd,shepherdinsurance.com
+222,startup,Prosper,getprosper.ai
+223,startup,MedMe Health,medmehealth.com
+224,startup,Heron,herondata.io
+225,startup,Cambio,cambio.ai
+226,startup,Atomic Industries,atomic.industries
+227,startup,Stayflexi,business.stayflexi.com
+228,startup,Flagright,flagright.com
+229,startup,CircuitHub,circuithub.com
+230,startup,Ziina,ziina.com
+231,startup,GovDash,govdash.com
+232,startup,Trellis AI,runtrellis.com
+233,startup,Storylane,storylane.io
+234,startup,Novig,novig.com
+235,startup,Meru Health,meruhealth.com
+236,startup,FlutterFlow,flutterflow.io
+237,startup,Duffel,duffel.com
+238,startup,Bretton AI,bretton.com
+239,startup,BIK,bik.ai
+240,startup,Arketa,arketa.com
+241,startup,Albedo,albedo.com
+242,startup,Afriex,afriexapp.com
+243,startup,Reality Defender,realitydefender.com
+244,startup,Glimpse,tryglimpse.com
+245,startup,Astro Mechanica,astromecha.co
+246,startup,LiveFlow,liveflow.com
+247,startup,"Volta Labs, Inc.",voltalabs.com
+248,startup,Verge Genomics,vergegenomics.com
+249,startup,Vapi,vapi.ai
+250,startup,Turing College,turingcollege.com
+251,startup,Triomics,triomics.com
+252,startup,Soraban,soraban.com
+253,startup,Sendblue,sendblue.com
+254,startup,SOUNDBOKS,soundboks.com
+255,startup,Retell AI,retellai.com
+256,startup,Recurrency,recurrency.com
+257,startup,Payflow,payflow.es
+258,startup,Method Financial,methodfi.com
+259,startup,Luminai,luminai.com
+260,startup,Lugg,lugg.com
+261,startup,LineLeap,lineleap.com
+262,startup,Landed,gotlanded.com
+263,startup,Hub Labs,hub.xyz
+264,startup,Healia,healiahealth.com
+265,startup,GoGoGrandparent,gogograndparent.com
+266,startup,Flint,withflint.com
+267,startup,Firstbase.io,firstbase.io
+268,startup,Draftwise,draftwise.com
+269,startup,Craftwork,craftwork.com
+270,startup,ClaimSorted,claimsorted.com
+271,startup,Bloom Institute of Technology,bloomtech.com
+272,startup,Artisan,artisan.co
+273,startup,Agency,getagency.com
+274,startup,Agave,useagave.com
+275,startup,Prelim,prelim.com
+276,startup,Paragon,useparagon.com
+277,startup,Paces,paces.com
+278,startup,Humaans,humaans.io
+279,startup,Notabene,notabene.id
+280,startup,GrowthBook,growthbook.io
+281,startup,Firecrawl,firecrawl.dev
+282,startup,TaxGPT,taxgpt.com
+283,startup,Reach,reachpower.com
+284,startup,Peakflo,peakflo.co
+285,startup,Kodo,kodo.com
+286,startup,Hapi,hapi.trade
+287,startup,Garage,shopgarage.com
+288,startup,Ello,ello.com
+289,startup,Codes Health,codeshealth.com
+290,startup,Centaur,centaur.ai
+291,startup,Aurelian,aurelian.com
+292,startup,Sully,sully.ai
+293,startup,Pirros,pirros.com
+294,startup,Authologic,authologic.com
+295,startup,doola,doola.com
+296,startup,Unravel Carbon,unravelcarbon.com
+297,startup,Great Question,greatquestion.co
+298,startup,Vooma,vooma.ai
+299,startup,Titan,titan.com
+300,startup,Tint,tint.ai
+301,startup,Thunkable,thunkable.com
+302,startup,Tailor,tailor.tech
+303,startup,Speak,speak.com
+304,startup,Seal,seal.run
+305,startup,Resquared,re2.ai
+306,startup,Proven Group,provenskincare.com
+307,startup,Overview,overview.ai
+308,startup,Notable Labs,notablelabs.com
+309,startup,Nash,usenash.com
+310,startup,Middleware,middleware.io
+311,startup,MDalgorithms Inc.,mdalgorithms.com
+312,startup,Living Carbon,livingcarbon.com
+313,startup,Legalist,legalist.com
+314,startup,Kivo Health,kivohealth.com
+315,startup,Just Appraised,justappraised.com
+316,startup,JABU,gojabu.com
+317,startup,Gemnote,gemnote.com
+318,startup,Fortuna Health,fortunahealth.com
+319,startup,Finni Health,finnihealth.com
+320,startup,Dynamo AI,dynamo.ai
+321,startup,Casca,cascading.ai
+322,startup,Capi Money,capimoney.com
+323,startup,AlgoUniversity,algouniversity.com
+324,startup,AON3D,aon3d.com
+325,startup,Weekday,weekday.works
+326,startup,SigNoz,signoz.io
+327,startup,Multiply Labs,multiplylabs.com
+328,startup,FurtherAI,furtherai.com
+329,startup,Wefunder,wefunder.com
+330,startup,UpCodes,up.codes
+331,startup,SwiftSku,swiftsku.com
+332,startup,SureBright,surebright.com
+333,startup,Streak,streak.com
+334,startup,SimplyInsured,simplyinsured.com
+335,startup,Reframe,joinreframeapp.com
+336,startup,REVER,itsrever.com
+337,startup,PointOne,pointone.com
+338,startup,Pocket,heypocket.com
+339,startup,Mednet,themednet.org
+340,startup,Landeed,landeed.com
+341,startup,Knowtex,knowtex.ai
+342,startup,Inscribe,inscribe.ai
+343,startup,Greptile,greptile.com
+344,startup,Greenboard,greenboard.com
+345,startup,FINNY AI,finny.com
+346,startup,Dripos,dripos.com
+347,startup,Coast,trycoast.com
+348,startup,BlueCargo,bluecargo.io
+349,startup,9 Mothers,9mothers.com
+350,startup,Trayd,buildtrayd.com
+351,startup,Stacksync,stacksync.com
+352,startup,Sieve,sievedata.com
+353,startup,JuziBot,juzibot.com
+354,startup,Baraka,getbaraka.com
+355,startup,Skyways,skyways.com
+356,startup,Rally,rallyuxr.com
+357,startup,Formance,formance.com
+358,startup,Rove,rove.com
+359,startup,HockeyStack,hockeystack.com
+360,startup,Eze,ezeit.ai
+361,startup,authzed,authzed.com
+362,startup,MixRank,mixrank.com
+363,startup,digi,digitech.la
+364,startup,Zentail,zentail.com
+365,startup,VectorShift,vectorshift.ai
+366,startup,Truewind,truewind.ai
+367,startup,Swayable,swayable.com
+368,startup,Spellbrush,spellbrush.com
+369,startup,Spade,spade.com
+370,startup,Scispot,scispot.com
+371,startup,SalesPatriot,salespatriot.com
+372,startup,RocketSDR,rocketsdr.ai
+373,startup,Reducto,reducto.ai
+374,startup,Recall.ai,recall.ai
+375,startup,PocketSuite,pocketsuite.io
+376,startup,Kodex,kodexglobal.com
+377,startup,Kinter,kinter.ai
+378,startup,Hyperbound,hyperbound.ai
+379,startup,Giga,giga.ai
+380,startup,GETASAP,getasap.us
+381,startup,Ekho,ekho.com
+382,startup,Datafold,datafold.com
+383,startup,Curacel,curacel.co
+384,startup,Crustdata,crustdata.com
+385,startup,CodeAnt AI,codeant.ai
+386,startup,Cinder,cinder.ai
+387,startup,Bunkerhill Health,bunkerhillhealth.com
+388,startup,Auctor,getauctor.com
+389,startup,Array Labs,arraylabs.io
+390,startup,Ankr Health,ankr.us
+391,startup,Alex,alex.com
+392,startup,Aleph,getaleph.com
+393,startup,AfterQuery,afterquery.com
+394,startup,Acely,acely.com
+395,startup,Vori,vori.com
+396,startup,Synthio Labs,synthiolabs.com
+397,startup,Metriport,metriport.com
+398,startup,BelozFi,belozfi.com.mx
+399,startup,Vitalize,vitalize.care
+400,startup,Two Dots,twodots.com
+401,startup,Topline Pro,toplinepro.com
+402,startup,Shuttle Central,book.shuttlecentral.com
+403,startup,Cercli,cercli.com
+404,startup,Axle Health,axlehealth.com
+405,startup,222,222.place
+406,startup,Ooak Data,ooakdata.com
+407,startup,Lago,getlago.com
+408,startup,KaiPod Learning,kaipodlearning.com
+409,startup,D-ID,d-id.com
+410,startup,Blue Onion,blueonion.ai
+411,startup,Yuma AI,yuma.ai
+412,startup,Weave Robotics,weaverobotics.com
+413,startup,Uplane,uplane.com
+414,startup,Mytos,mytos.bio
+415,startup,testRigor,testrigor.com
+416,startup,mdhub,mdhub.ai
+417,startup,Women Who Code,womenwhocode.com
+418,startup,Tilt (f.k.a. Delphia),tilt.io
+419,startup,Terra API,tryterra.co
+420,startup,SyntheticFi,syntheticfi.com
+421,startup,SpruceID,spruceid.com
+422,startup,Solo,solosuit.com
+423,startup,Serif Health,serifhealth.com
+424,startup,Seam,seam.co
+425,startup,Rollstack,rollstack.com
+426,startup,RMFG,rmfg.com
+427,startup,Pulse,runpulse.com
+428,startup,Polymath Robotics,polymathrobotics.com
+429,startup,Per Diem,tryperdiem.com
+430,startup,Omnistrate,omnistrate.com
+431,startup,OffDeal,offdeal.io
+432,startup,Nimble,hirenimble.com
+433,startup,MindFi,mindfi.co
+434,startup,Mach9,mach9.ai
+435,startup,Karat Financial,trykarat.com
+436,startup,Jiga,jiga.io
+437,startup,Invert,invertbio.com
+438,startup,Infracost,infracost.io
+439,startup,IOMETE,iomete.com
+440,startup,Harper,harperinsure.com
+441,startup,GovEagle,goveagle.com
+442,startup,Explorex,explorex.co
+443,startup,Ember,embercopilot.ai
+444,startup,Coval,coval.dev
+445,startup,Charge Robotics,chargerobotics.com
+446,startup,BusinessOnBot,businessonbot.com
+447,startup,Betterhalf,betterhalf.ai
+448,startup,Atlas,atlascard.com
+449,startup,Assembly,assembly.com
+450,startup,Alpha Vantage,alphavantage.co
+451,startup,AlemHealth,alemhealth.com
+452,startup,Laylo,laylo.com
+453,startup,HUD,hud.ai
+454,startup,FamPay,fampay.in
+455,startup,Conduit,conduit.ai
+456,startup,Chariot,givechariot.com
+457,startup,Apero Health,aperohealth.com
+458,startup,SnapMagic,snapmagic.com
+459,startup,Lightdash,lightdash.com
+460,startup,IMT Care,imt.care
+461,startup,"DreamCraft Entertainment, Inc.",dreamcraft.com
+462,startup,ArchForm,archform.com
+463,startup,Aqua,investwithaqua.com
+464,startup,kapa.ai,kapa.ai
+465,startup,Tandem,tandemspace.com
+466,startup,Open,open.cx
+467,startup,Entangl,entangl.com
+468,startup,Datrics,datrics.ai
+469,startup,CollectWise,collectwise.com
+470,startup,Blissway,blissway.com
+471,startup,QFEX,qfex.com
+472,startup,Numen,numen.com
+473,startup,Kingdom,kingdomsuperculture.com
+474,startup,Bolna AI,bolna.ai
+475,startup,loopfour,loopfour.com
+476,startup,Zaymo,zaymo.com
+477,startup,Weave,weaveos.com
+478,startup,Vector,vector.co
+479,startup,Typewise,typewise.app
+480,startup,Tamarind Bio,tamarind.bio
+481,startup,Swif.ai UEM,swif.ai
+482,startup,Sauna,sauna.ai
+483,startup,Santé,santehq.com
+484,startup,Replo,replo.app
+485,startup,Readily,readily.ai
+486,startup,Pasito,pasito.ai
+487,startup,Parallel Bio,parallel.bio
+488,startup,OneSchema,oneschema.co
+489,startup,Nira Energy,niraenergy.com
+490,startup,Nextera Robotics | DIDGE.ai,nexterarobotics.com
+491,startup,New Story,newstoryhomes.org
+492,startup,Nestor,nestorup.com
+493,startup,Neodocs,neodocs.in
+494,startup,Mutiny,mutinyhq.com
+495,startup,Medplum,medplum.com
+496,startup,LiteLLM,litellm.ai
+497,startup,Handoff,handoff.ai
+498,startup,HOMLI,thehomli.com
+499,startup,Gym Class,gymclass.com
+500,startup,Flowmingo,flowmingo.ai
+501,startup,FleetWorks,fleetworks.ai
+502,startup,Finku,finku.id
+503,startup,Contrario,contrario.ai
+504,startup,Castle,castle.io
+505,startup,Casco,casco.com
+506,startup,Bolto,bolto.com
+507,startup,Axle,axle.insure
+508,startup,Axel Travel,helloaxel.com
+509,startup,Arva AI,arva.ai
+510,startup,Artie,artie.com
+511,startup,Anima,animahealth.com
+512,startup,Accord,inaccord.com
+513,startup,Volantio,volantio.com
+514,startup,Third Chair,usethirdchair.com
+515,startup,Reforged Labs,reforgedlabs.com
+516,startup,Merlin AI,merlinai.co
+517,startup,Junction,junction.com
+518,startup,Decoda Health,decodahealth.com
+519,startup,Saturn,saturnos.com
+520,startup,Porter,porter.run
+521,startup,Momentic,momentic.ai
+522,startup,Kobalt Labs,kobaltlabs.com
+523,startup,JITX,jitx.com
+524,startup,Inkeep,inkeep.com
+525,startup,Flint,flintk12.com
+526,startup,Eventual,daft.ai
+527,startup,Electric Air,electricair.io
+528,startup,Amboras,amboras.com
+529,startup,Zeit AI,zeit-ai.com
+530,startup,Vulcan Technologies,vulcan.ai
+531,startup,Topkey,topkey.io
+532,startup,Metal,metal.ai
+533,startup,Lucis,lucis.life
+534,startup,Kastle,kastle.ai
+535,startup,HeyCharge,heycharge.com
+536,startup,Cifrato,cifrato.ai
+537,startup,Arini,arini.ai
+538,startup,Strada,getstrada.com
+539,startup,Slope,slopepay.com
+540,startup,RetailReady,retailreadyai.com
+541,startup,Oway,oway.io
+542,startup,Deepnight,deepnight.com
+543,startup,Clarion,clarionhealth.com
+544,startup,dili,dili.com
+545,startup,Wardstone,wardstone.us
+546,startup,Velt,velt.dev
+547,startup,Vela,tryvela.ai
+548,startup,Usul,usul.com
+549,startup,Ubicloud,ubicloud.com
+550,startup,UNISON,in-unison.com
+551,startup,Turion Space,turionspace.com
+552,startup,Truss,trusspayments.com
+553,startup,Toothy AI,toothy.ai
+554,startup,Thera,getthera.com
+555,startup,Terrakotta,terrakotta.ai
+556,startup,Sunflower,sunflowerclinic.com
+557,startup,Stream,stream.claims
+558,startup,Spur,spurtest.com
+559,startup,Sourcify,sourcify.com
+560,startup,Reflex,reflex.dev
+561,startup,OWNY,owny.com
+562,startup,Maintouch,maintouch.com
+563,startup,Laminar,laminar.com
+564,startup,Lamar Health,lamarhealth.com
+565,startup,JustAI,getjust.ai
+566,startup,Hypotenuse AI,hypotenuse.ai
+567,startup,Haven,havenservicing.com
+568,startup,Guardian RF,guardianrf.com
+569,startup,General Proximity,generalproximity.bio
+570,startup,F2,f2.ai
+571,startup,Conduit,getconduit.ai
+572,startup,Concourse,concourse.ai
+573,startup,Cogram,cogram.com
+574,startup,Cofactr,cofactr.com
+575,startup,Cekura,cekura.ai
+576,startup,BuildBuddy,buildbuddy.io
+577,startup,Bot MD,botmd.io
+578,startup,Blee,blee.com
+579,startup,Beyond Reach Labs,beyondreachlabs.com
+580,startup,Arzana,arzana.com
+581,startup,Anthrogen,anthrogen.com
+582,startup,Activeloop,activeloop.ai
+583,startup,WarpBuild,warpbuild.com
+584,startup,Trébol,gotrebol.com
+585,startup,Tasklet,tasklet.ai
+586,startup,Semble,sembleai.com
+587,startup,ProSights,prosights.co
+588,startup,Ploy,ploy.ai
+589,startup,Parameter,parameter.ai
+590,startup,Nest Genomics,nestgenomics.com
+591,startup,Lapel,lapel.com
+592,startup,Lanesurf,lanesurf.com
+593,startup,Ditto,dittowords.com
+594,startup,Credal.ai,credal.ai
+595,startup,Calltree,calltree.ai
+596,startup,Brighterway,brighterway.ai
+597,startup,BioStack Platforms,getbiostack.com
+598,startup,Waydev,waydev.co
+599,startup,Turing Labs Inc.,turingsaas.com
+600,startup,TrueBiz,truebiz.io
+601,startup,Strive Math,strivemath.com
+602,startup,Revyl,revyl.com
+603,startup,Reform,reformhq.com
+604,startup,Pure,collectpure.com
+605,startup,Players' Lounge,playerslounge.co
+606,startup,FluxCap,fluxcap.com
+607,startup,Converge,runconverge.com
+608,startup,Complir,complir.io
+609,startup,Bemlo,bemlo.com
+610,startup,yhangry,yhangry.com
+611,startup,truthsystems,truthsystems.ai
+612,startup,inBuild,inbuild.ai
+613,startup,idler,idler.ai
+614,startup,Zensors,zensors.com
+615,startup,Westgate,westgatesupply.com
+616,startup,Vera Health,vera-health.ai
+617,startup,Variance,variance.com
+618,startup,Upsolve,upsolve.org
+619,startup,Unsloth AI,unsloth.ai
+620,startup,TrainLoop,trainloop.ai
+621,startup,Telmai,telm.ai
+622,startup,Svix,svix.com
+623,startup,Substrate,substrate.cc
+624,startup,Starcloud,starcloud.com
+625,startup,Sorting Robotics,sortingrobotics.com
+626,startup,Skypher,skypher.co
+627,startup,Sixtyfour,sixtyfour.ai
+628,startup,Reditus Space,reditus.space
+629,startup,Paradigm,paradigmai.com
+630,startup,Overlap,overlap.ai
+631,startup,Nowadays,nowadays.ai
+632,startup,Novelcare,novelcare.com
+633,startup,Naïve,usenaive.ai
+634,startup,MorphoAI,morpho.ai
+635,startup,Measured,trymeasured.com
+636,startup,Laurence,laurence.com
+637,startup,Koyal,koyal.ai
+638,startup,Intryc,intryc.com
+639,startup,HOKALI,hokali.com
+640,startup,Fuse AI,fuseai.com
+641,startup,Freebuff,freebuff.com
+642,startup,Farcast,farcast.com
+643,startup,FIRST,firstdelivery.com
+644,startup,Every,every.io
+645,startup,Epsilon3,epsilon3.io
+646,startup,Eloquent AI,eloquentai.co
+647,startup,Edgerun,edgerun.com
+648,startup,Drillbit,drillbit.com
+649,startup,Dover,dover.com
+650,startup,CrowdVolt,crowdvolt.com
+651,startup,BoldVoice,boldvoice.com
+652,startup,Atlas,atlas.kitchen
+653,startup,Assembly HOA,assemblyhoa.com
+654,startup,Andromeda Surgical,andromedasurgical.com
+655,startup,Alinea,alinea-invest.com
+656,startup,AIVideo.com,aivideo.com
+657,startup,Zenysis,zenysis.com
+658,startup,Wasmer,wasmer.io
+659,startup,Verdun,verdun.ai
+660,startup,Twenty,twenty.com
+661,startup,Structured AI,getstructured.ai
+662,startup,Skyvern,skyvern.com
+663,startup,Simple AI,usesimple.ai
+664,startup,Rebill,rebill.com
+665,startup,PrimeVault,primevault.com
+666,startup,Odys Aviation,odysaviation.com
+667,startup,Mino Games,minomonsters.com
+668,startup,Legion Health,legionhealth.com
+669,startup,Layerup,uselayerup.com
+670,startup,Jinba,jinba.io
+671,startup,Happl,happl.com
+672,startup,Fleetline,fleetline.ai
+673,startup,Etleap,etleap.com
+674,startup,Closure,closure-intel.com
+675,startup,Clicks Health,clickshealth.com
+676,startup,Clearest Health,clearesthealth.com
+677,startup,Capitol AI,capitol.ai
+678,startup,Apollo,apollofirst.xyz
+679,startup,Zep AI,getzep.com
+680,startup,YouShift,youshift.com
+681,startup,Yondu,yondu.ai
+682,startup,Voiceops,voiceops.com
+683,startup,Veritus,veritus.com
+684,startup,Vendra,vendra.io
+685,startup,TrueClaim,trytrueclaim.com
+686,startup,Thunder Compute,thundercompute.com
+687,startup,TeamOut,teamout.com
+688,startup,Swadesh,swadesh.co
+689,startup,Surface Labs,withsurface.com
+690,startup,SuperTokens,supertokens.com
+691,startup,Stardex,stardex.com
+692,startup,Sim,sim.ai
+693,startup,SafetyKit,safetykit.com
+694,startup,Rubbrband,rubbrband.com
+695,startup,Rovi Health,rovi.health
+696,startup,Revion,revion.inc
+697,startup,Reacher,reacherapp.com
+698,startup,QualGent,qualgent.ai
+699,startup,Proception Inc,proception.ai
+700,startup,Posh,poshenergy.com
+701,startup,Pivot Robotics,pivotrobotics.com
+702,startup,Piramidal,piramidal.ai
+703,startup,Phonely,phonely.ai
+704,startup,Pharos,pharos.health
+705,startup,Pax,paxai.com
+706,startup,Output Labs,outputlabs.ai
+707,startup,Orbital Operations,orbitalops.tech
+708,startup,Olympus Auto,olympus.auto
+709,startup,Offstream,useoffstream.com
+710,startup,Moritz,moritzlegal.com
+711,startup,Monumint,monumint.com
+712,startup,Maven Bio,mavenbio.com
+713,startup,Margin,usemargin.com
+714,startup,Magnetic,magnetictax.com
+715,startup,Magic Patterns,magicpatterns.com
+716,startup,Loops,loops.so
+717,startup,Loombotic,loombotic.com
+718,startup,Letterdrop,letterdrop.com
+719,startup,Lance,lance.live
+720,startup,Lab0,lab0.ai
+721,startup,Kontigo,kontigo.lat
+722,startup,Julius,julius.ai
+723,startup,Intelligence Factory,intelligence-factory.com
+724,startup,HealthKey,gethealthkey.com
+725,startup,Hamming AI,hamming.ai
+726,startup,Godela,godela.ai
+727,startup,Fractional,fractional.app
+728,startup,Forge,forgehq.com
+729,startup,Flockjay,flockjay.com
+730,startup,Flai,useflai.com
+731,startup,Event Horizon Labs,ehl.markets
+732,startup,Elevate,useelevate.dev
+733,startup,Dots 💸,usedots.com
+734,startup,Dodo,dodo.ai
+735,startup,"Diode Computers, Inc.",diode.computer
+736,startup,Diffuse Bio,diffuse.bio
+737,startup,David AI,withdavid.ai
+738,startup,Data Driven Bioscience,datadrivenbioscience.com
+739,startup,Dart,dartai.com
+740,startup,Coris,coris.ai
+741,startup,CharacterQuilt,characterquilt.com
+742,startup,Cactus,oncactus.com
+743,startup,CTGT,ctgt.ai
+744,startup,Boundary,boundaryml.com
+745,startup,Bluejay,getbluejay.ai
+746,startup,Axross Pte Ltd,axross.co
+747,startup,AviaryAI,helloaviary.ai
+748,startup,AstroForge,astroforge.io
+749,startup,Asendia AI,asendia.ai
+750,startup,Alguna,alguna.com
+751,startup,Airgoods,airgoods.com
+752,startup,AgentMail,agentmail.to
+753,startup,iSono Health,isonohealth.com
+754,startup,aSim,asim.sh
+755,startup,Vena Vitals,venavitals.com
+756,startup,Vector Legal,vectorlegal.com
+757,startup,Varos,varos.com
+758,startup,Text Blaze,blaze.today
+759,startup,Tab,tab.travel
+760,startup,Spot Health,spotdx.com
+761,startup,Splash Inc.,splash9.com
+762,startup,Shimmer,shimmer.care
+763,startup,SafeBeat,safebeat.com
+764,startup,SF Tensor,sf-tensor.com
+765,startup,RentHop,renthop.com
+766,startup,Raindrop,raindrop.ai
+767,startup,ROE,getroe.ai
+768,startup,Prequel,prequel.co
+769,startup,Pirouette Pharma,pirouettepharma.com
+770,startup,Hotplate,hotplate.com
+771,startup,GetCrux,getcrux.ai
+772,startup,GatherHQ,gatherhq.com
+773,startup,FirstWork,firstwork.com
+774,startup,Exin Therapeutics,exintherapeutics.com
+775,startup,Ergo,joinergo.com
+776,startup,Enerjazz,enerjazz.tech
+777,startup,Coba,coba.ai
+778,startup,Clara,askclara.com
+779,startup,Chasi,chasi.ai
+780,startup,Careforce,careforce.ai
+781,startup,Bild AI,bild.ai
+782,startup,Asha Health,asha.health
+783,startup,Altur,altur.io
+784,startup,Airhart Aeronautics,airhartaero.com
+785,startup,goodfin,goodfin.com
+786,startup,e2e,e2e.com
+787,startup,Verne Robotics,vernerobotics.com
+788,startup,Vendah,vendah.com.br
+789,startup,Untether Labs,untetherlabs.com
+790,startup,TransAstra Corporation,transastra.com
+791,startup,Torus,usetorus.com
+792,startup,Syntra,syntra.com
+793,startup,Strong Compute,strongcompute.com
+794,startup,Strac,strac.io
+795,startup,Speedy Labs,speedylabs.ai
+796,startup,SilkChart,silkchart.com
+797,startup,Silimate,silimate.com
+798,startup,ShortLoop,shortloop.dev
+799,startup,Scout,scoutforschools.com
+800,startup,Sava Trust Company,savatrustcompany.com
+801,startup,Samora AI,samora.ai
+802,startup,Rev Genomics,revgenomics.com
+803,startup,Quadrant Health,quadrant.health
+804,startup,Piris Labs,pirislabs.io
+805,startup,Pesto,getpesto.com
+806,startup,Origin,origin.bio
+807,startup,Orangewood Labs,orangewood.co
+808,startup,Ocular AI,useocular.com
+809,startup,Nitrode,nitrode.com
+810,startup,Manicule,manicule.com
+811,startup,Limrun,lim.run
+812,startup,Lighthouz AI,lighthouz.ai
+813,startup,Interfere,interfere.com
+814,startup,Infinite,infinite.net
+815,startup,Hyperspell,hyperspell.com
+816,startup,GroundControl,rungroundcontrol.com
+817,startup,FlexDesk,flexdesk.com
+818,startup,Flex,withflex.com
+819,startup,Epinoma,epinoma.com
+820,startup,Emerge Career,emergecareer.com
+821,startup,Elayne,elayne.com
+822,startup,Cotool,cotool.ai
+823,startup,Cosmic Robotics,cosmicrobotics.com
+824,startup,CloudCruise,cloudcruise.com
+825,startup,Circleback,circleback.ai
+826,startup,Bravi,bravi.app
+827,startup,BotBuilt,botbuilt.com
+828,startup,Biodock,biodock.ai
+829,startup,Besimple AI,besimple.ai
+830,startup,Berry,berryai.com
+831,startup,Autonomous Technologies Group,becomeautonomous.com
+832,startup,adyn,adyn.com
+833,startup,Yummy Future,yummy-future.com
+834,startup,Windmill,windmill.dev
+835,startup,Willow,willowvoice.com
+836,startup,Vinci Games,ruffnauts.com
+837,startup,Ventura,ventura.ai
+838,startup,Unsiloed AI,unsiloed.ai
+839,startup,Unbound,getunbound.ai
+840,startup,Tuesday Labs,tuesdaylabs.com
+841,startup,Theseus,theseus.us
+842,startup,The Prompting Company,promptingcompany.com
+843,startup,Standout,standout.work
+844,startup,Sphere,getsphere.com
+845,startup,Specific Labs,withspecific.com
+846,startup,Sonia,soniahealth.com
+847,startup,Solva,solvatechnology.com
+848,startup,ShapeScale,business.shapescale.com
+849,startup,Seeing Systems,seeing-systems.com
+850,startup,Sameday,gosameday.com
+851,startup,SID,sid.ai
+852,startup,Runtime,runtm.com
+853,startup,Rivet,rivet.dev
+854,startup,Relace,relace.ai
+855,startup,RamAIn,ramain.ai
+856,startup,Quickchat AI,quickchat.ai
+857,startup,Prana,pranadoc.com
+858,startup,Parametric,parametric.company
+859,startup,Ohm,ohm.ai
+860,startup,Nectar,nectarclimate.com
+861,startup,Navier AI,navier.ai
+862,startup,Nautilus,nautilus.co
+863,startup,Minicor,minicor.com
+864,startup,Matter,getmatter.app
+865,startup,Luminal,luminal.com
+866,startup,Invopop,invopop.com
+867,startup,Innate,innate.bot
+868,startup,Indemni,indemni.com
+869,startup,Hypercubic,hypercubic.ai
+870,startup,Gojiberry AI,gojiberry.ai
+871,startup,Finosu,finosu.com
+872,startup,Fernstone,fernstone.com
+873,startup,Dataleap,dataleap.ai
+874,startup,Confident AI,confident-ai.com
+875,startup,Compose.ai,compose.ai
+876,startup,Coinrule,coinrule.com
+877,startup,Clad,withclad.com
+878,startup,Chima,withchima.com
+879,startup,CatchBack Cards,catchbackcards.com
+880,startup,Cascade Space,cascadespace.com
+881,startup,Capy,capy.ai
+882,startup,Blue,heyblue.com
+883,startup,Avallon AI,avallon.ai
+884,startup,Artos,artosai.com
+885,startup,Apolink,apolink.space
+886,startup,Abundant,abundant.ai
+887,startup,item,item.app
+888,startup,Yarn,yarn.so
+889,startup,Voyager,voyager.so
+890,startup,VideoGen,videogen.io
+891,startup,Unusual,unusual.ai
+892,startup,Trata,trytrata.com
+893,startup,Taskade,taskade.com
+894,startup,Solum Health,getsolum.com
+895,startup,Solidroad,solidroad.com
+896,startup,Sira,sira.team
+897,startup,Silurian,silurian.ai
+898,startup,Serve AI,serveaiglobal.com
+899,startup,Rinse,rinse.dental
+900,startup,Raycaster,eval.raycaster.ai
+901,startup,Radical,radicalaero.com
+902,startup,"Prescience, Inc.",getprescience.com
+903,startup,Powder,powderfi.com
+904,startup,Polymath,polymathlabs.ai
+905,startup,Poka Labs,pokalabs.com
+906,startup,Photonium,photoniumoptics.com
+907,startup,Pax Historia,paxhistoria.co
+908,startup,PAX Markets,pax.markets
+909,startup,Osmosis,osmosis.ai
+910,startup,Openmart,openmart.com
+911,startup,Novoflow,novoflow.io
+912,startup,Nixo,withnixo.com
+913,startup,Nango,nango.dev
+914,startup,NOSO LABS,noso.so
+915,startup,Multifactor,multifactor.com
+916,startup,Moonset Health,moonsethealth.com
+917,startup,Mobius Materials,mobiusmaterials.com
+918,startup,MindFort,mindfort.ai
+919,startup,Mbodi AI,mbodi.ai
+920,startup,Maritime Fusion,maritimefusion.com
+921,startup,MadeThis,madethis.com
+922,startup,Luthor,luthor.ai
+923,startup,LunaJoy Health,hellolunajoy.com
+924,startup,Kinro,kinro.com
+925,startup,Kaizen,kaizenautomation.com
+926,startup,Hop Aero,hopaero.com
+927,startup,GetDot,getdot.ai
+928,startup,Flair Labs,flairlabs.ai
+929,startup,Evidence,evidence.dev
+930,startup,Dench.com,dench.com
+931,startup,Dedalus Labs,dedaluslabs.ai
+932,startup,Crew,crew.work
+933,startup,Corgea,corgea.com
+934,startup,Coperniq,coperniq.io
+935,startup,Context.dev,context.dev
+936,startup,Constellation Space,constellation.space
+937,startup,CommodityAI,commodityai.io
+938,startup,Claim Health,claimhealth.com
+939,startup,Cair Health,cairhealth.com
+940,startup,Brainbase Labs,brainbaselabs.com
+941,startup,Aviator,aviator.co
+942,startup,Autosana,autosana.ai
+943,startup,Arpari,arpari.com
+944,startup,Apten,apten.ai
+945,startup,Apprentice Health,apprenticehealth.com
+946,startup,AnswerThis,answerthis.io
+947,startup,Almond,almond.bot
+948,startup,Allus AI,allus.ai
+949,startup,Aglide,aglide.com
+950,startup,Agapé,getdailyagape.com
+951,startup,atopile,atopile.io
+952,startup,Whalesync,whalesync.com
+953,startup,Wedge,wedge.health
+954,startup,Voltic,volticshipping.com
+955,startup,Voltair,voltairlabs.com
+956,startup,Voicepanel,voicepanel.com
+957,startup,Venu AI,venu3d.com
+958,startup,Variant,variant.com
+959,startup,Upsolve AI,upsolve.ai
+960,startup,Type,type.ai
+961,startup,Tinfoil,tinfoil.sh
+962,startup,The Juggernaut,thejuggernaut.com
+963,startup,Tesora,tesora.ai
+964,startup,Taiga,taigabilling.com
+965,startup,Superunit,superunit.com
+966,startup,Steinmetz,steinmetzmotors.com
+967,startup,Sprites,sprites.ai
+968,startup,Sola,sola-solutions.com
+969,startup,Socratix AI,getsocratix.ai
+970,startup,Simbie AI,simbie.ai
+971,startup,SigmaOS,sigmaos.com
+972,startup,Shiboleth,shiboleth.ai
+973,startup,Shasta Health,shasta.health
+974,startup,Ryvn,ryvn.ai
+975,startup,Runtime,runtime.si
+976,startup,Rhem Labs,rhem.ai
+977,startup,Render,tryrender.ai
+978,startup,Quill,quill.co
+979,startup,Protex AI,protex.ai
+980,startup,Proof of Human,poh.org
+981,startup,Promptless,promptless.ai
+982,startup,ProcIndex,procindex.com
+983,startup,Pluto,talentpluto.com
+984,startup,Pillar,pillar.io
+985,startup,Parsewise,parsewise.ai
+986,startup,Pango,pango.ai
+987,startup,Orca Aerospace,orcaaerospace.com
+988,startup,OpenUnit,openunit.com
+989,startup,Nori,norirobotics.com
+990,startup,Mosaic,mosaic.so
+991,startup,Mochi,mochi.tv
+992,startup,Million,million.dev
+993,startup,Meticulate,meticulate.ai
+994,startup,Maywood,maywoodai.com
+995,startup,Manufact,manufact.com
+996,startup,Lumari,lumari.ai
+997,startup,Luca IQ,lucaiq.com
+998,startup,Liquid Compute,liquidcompute.com
+999,startup,Lightly,lightly.ai
+1000,startup,LemonLime,lemonlime.com
+1001,startup,Klavis AI,klavis.ai
+1002,startup,Jarmin,jarmin.ai
+1003,startup,Janeen,janeen.care
+1004,startup,Interfaze,interfaze.ai
+1005,startup,Helios Intelligence,myhelios.com
+1006,startup,Halluminate,halluminate.ai
+1007,startup,Gooseworks,gooseworks.ai
+1008,startup,Glen,tryglen.com
+1009,startup,Gauge,withgauge.com
+1010,startup,Foundation Industries,foundation-industries.com
+1011,startup,Flick,flick.art
+1012,startup,Finn,getfinn.us
+1013,startup,Educato,educato.com
+1014,startup,Draft The Record,drafttherecord.com
+1015,startup,DiligenceSquared,diligencesquared.com
+1016,startup,Darsel,darsel.tech
+1017,startup,Cozmo AI,hellocozmo.ai
+1018,startup,Coverage Cat,coveragecat.com
+1019,startup,Complete,complete.so
+1020,startup,CellType,celltype.com
+1021,startup,Carma,joincarma.com
+1022,startup,Cargo,getcargo.io
+1023,startup,Capix,capix.ai
+1024,startup,Browser Use,browser-use.com
+1025,startup,Booko,booko.com
+1026,startup,Blaze,blaze.money
+1027,startup,BetterBasket,betterbasket.com
+1028,startup,Beam,beam.cloud
+1029,startup,BLUUMBIO,bluumbio.com
+1030,startup,Avent,aventindustrial.com
+1031,startup,"Autoresearch, Inc.",autoresearch.inc
+1032,startup,Attain,joinattain.com
+1033,startup,Attack Capital,attack.capital
+1034,startup,Astraea,tryastraea.com
+1035,startup,Aseon Labs,aseon.com
+1036,startup,"Applied Electrodynamics, Inc.",ae-dyn.com
+1037,startup,Antigen,antigen.sh
+1038,startup,Andy AI,with-andy.com
+1039,startup,Adentris,adentris.com
+1040,startup,10x Science,10xscience.com
+1041,startup,10x Dental,10xdental.com
+1042,startup,traceroot,traceroot.ai
+1043,startup,Zudo,zudo.work
+1044,startup,Zolvo,zolvo.com
+1045,startup,Zarna,zarnaai.com
+1046,startup,Y/n,yn.app
+1047,startup,Wright Electric,weflywright.com
+1048,startup,Wayline,wayline.com
+1049,startup,Wayco,casehelp.com
+1050,startup,Verno,verno-ai.com
+1051,startup,Vendora,vendora.io
+1052,startup,Ultra,ultra.tech
+1053,startup,Theorem,theorem.dev
+1054,startup,Text.ai,text.ai
+1055,startup,Sweep,sweep.dev
+1056,startup,Super Powers Mobility (SPM),spm.us
+1057,startup,Subimage,subimage.io
+1058,startup,Streamable,streamable.run
+1059,startup,Speko,speko.com
+1060,startup,Simantic,simantic.com
+1061,startup,Silmaril,silmaril.security
+1062,startup,Safepay,getsafepay.pk
+1063,startup,Relari,relari.ai
+1064,startup,ProvenMetal,provenmetal.com
+1065,startup,Pier,pier-finance.com
+1066,startup,PgDog,pgdog.dev
+1067,startup,Peppr AI,usepeppr.ai
+1068,startup,Paradev (formerly Superset),paradev.com
+1069,startup,Outerport,outerport.com
+1070,startup,Orchid,orchid.health
+1071,startup,Openbenchmarks,openbenchmarks.com
+1072,startup,OpenWork,openworklabs.com
+1073,startup,Onlook,onlook.com
+1074,startup,Nozomio,nozomio.com
+1075,startup,Novaflow,novaflow.ai
+1076,startup,Newton,joinnewton.com
+1077,startup,NetworkOcean,networkocean.com
+1078,startup,Misprint,misprint.com
+1079,startup,Metorial,metorial.com
+1080,startup,Metalware,metalware.com
+1081,startup,Marble,joinmarble.ai
+1082,startup,Locke,locke.inc
+1083,startup,Locata,locatahealth.com
+1084,startup,Litmus,litmushiring.com
+1085,startup,Kino AI,kino.ai
+1086,startup,Juno,junocompanion.com
+1087,startup,Imprezia,imprezia.ai
+1088,startup,Imagine AI,useimagine.ai
+1089,startup,Health Harbor,healthharbor.co
+1090,startup,Glasskube,distr.sh
+1091,startup,General Astronautics,generalastro.com
+1092,startup,Floot,floot.com
+1093,startup,Epsilab,epsilab.com
+1094,startup,Elip AI,tryelip.ai
+1095,startup,Durate,durate.com
+1096,startup,Duckie,duckie.ai
+1097,startup,DryMerge,drymerge.com
+1098,startup,Dispatch,dispatch.space
+1099,startup,Discovered Materials,discoveredmaterials.com
+1100,startup,DigiBuild Resilience,digibuild.com
+1101,startup,Deeptrace,deeptrace.com
+1102,startup,DeepAware AI (Robotics Center of Silicon Valley),roboticscenter.ai
+1103,startup,Dataland,dataland.io
+1104,startup,Darwin Robotics,darwinrobotics.ai
+1105,startup,CopyCat AI,runcopycat.com
+1106,startup,Copperlane,copperlane.ai
+1107,startup,Conductor Quantum,conductorquantum.com
+1108,startup,Cardinal Gray,cardinalgray.com
+1109,startup,Bountiful,bountiful.ag
+1110,startup,Avora,getavora.ai
+1111,startup,Autumn,autumn.ai
+1112,startup,Artifact,artifact.engineer
+1113,startup,Aravolta,aravolta.com
+1114,startup,Aragorn AI,aragorn.ai
+1115,startup,Akute Health,akutehealth.com
+1116,startup,Agentcard,agentcard.com
+1117,startup,Adam,adam.new
+1118,startup,xPay,xpaycheckout.com
+1119,startup,cmux,cmux.com
+1120,startup,burnt,getburnt.ai
+1121,startup,b12 Labs,b12-labs.com
+1122,startup,attimet,attimet.com
+1123,startup,a0.dev,a0.dev
+1124,startup,Wavelength,wavelength.cx
+1125,startup,Volaren,volaren.com
+1126,startup,Visibl Semiconductors,visiblsemi.com
+1127,startup,Versable,versableai.com
+1128,startup,"Vernius Systems, Inc.",vernius.systems
+1129,startup,Turnstone,turnstone.bot
+1130,startup,Trainy,trainy.ai
+1131,startup,The Subvocal Company,subvocal.company
+1132,startup,Tenor,heytenor.com
+1133,startup,Talos,talos-us.com
+1134,startup,Stoa,stoaexchange.com
+1135,startup,Sourcebot,sourcebot.dev
+1136,startup,Soria,soriaanalytics.com
+1137,startup,Smartcuts,trysmartcuts.com
+1138,startup,Scout,thedailyscout.com
+1139,startup,Scott AI,tryscott.ai
+1140,startup,Roame,roame.travel
+1141,startup,Reviving Mind,revivingmind.com
+1142,startup,Revise Robotics,reviserobotics.com
+1143,startup,Revamp,getrevamp.ai
+1144,startup,Rebulk,rebulk.com
+1145,startup,Rebolt,rebolt.ai
+1146,startup,Rainbrand,rainbrand.com
+1147,startup,Quill Bills,quillbills.com
+1148,startup,Presti AI,presti.ai
+1149,startup,Preload,preload.ai
+1150,startup,Praxis Robotics,praxisrobotics.io
+1151,startup,Poly,poly.app
+1152,startup,Perseus Defense,perseusdefense.com
+1153,startup,"PerfectBit, Inc.",perfectbit.ai
+1154,startup,Parabolic Bio,parabolic.bio
+1155,startup,Pangolin,pangolin.net
+1156,startup,Pangea.app,pangea.app
+1157,startup,Oxus,oxus-ai.com
+1158,startup,Orthogonal,orthogonal.com
+1159,startup,Opalite Health,opalitehealth.com
+1160,startup,Nine Fives,ninefives.com
+1161,startup,Neuromorphic,neuromorphic.vision
+1162,startup,Netomi,netomi.com
+1163,startup,Multiplier,multiplier.ai
+1164,startup,Miso Labs,misolabs.ai
+1165,startup,Marengo,marengox.com
+1166,startup,Mantle Machines,mantlemachines.com
+1167,startup,MSPilot,mspilot.io
+1168,startup,Lucid,lucid.ai
+1169,startup,Lightberry,lightberry.com
+1170,startup,LightSprint,lightsprint.ai
+1171,startup,LFcarry,lfcarry.com
+1172,startup,Keye,keye.co
+1173,startup,KelAI,kelai.ai
+1174,startup,Kalpa Labs,kalpalabs.ai
+1175,startup,Kairox Systems,kairoxsys.com
+1176,startup,Jeevy Fabrication,jeevyfabrication.com
+1177,startup,Ignition Benefits,ignitionbenefits.com
+1178,startup,Hyperdesk,hyperdesk.com
+1179,startup,Hype,hype.meme
+1180,startup,Hirebolt,hirebolt.com
+1181,startup,"Hestus, Inc.",hestus.co
+1182,startup,Hemut,hemut.com
+1183,startup,Haven,usehaven.ai
+1184,startup,Gradon,heygradon.com
+1185,startup,Gale,galevisa.com
+1186,startup,Florin,florin.inc
+1187,startup,Fifth Door,fifthdoor.com
+1188,startup,Exonic,exonic.ai
+1189,startup,EffiGov,effigov.com
+1190,startup,Dyneti Technologies,dyneti.com
+1191,startup,Dualizer,dualizer.com
+1192,startup,Docura Health,docurahealth.com
+1193,startup,Dime,dimehealth.ai
+1194,startup,Digipals,digipals.app
+1195,startup,Denta,denta.com
+1196,startup,DeepGrove,deepgrove.ai
+1197,startup,Decisional AI,decisional.com
+1198,startup,Dalus,dalus.io
+1199,startup,Cua,cua.ai
+1200,startup,Corelayer,corelayer.com
+1201,startup,Conviction,convictiontrade.ai
+1202,startup,Code Four,codefour.us
+1203,startup,Candor,candor.security
+1204,startup,BootLoop,bootloop.ai
+1205,startup,BeeSafe AI,beesafe.ai
+1206,startup,Axal,axal.ai
+1207,startup,AveryIQ,averyiq.com
+1208,startup,Attune,attunehq.com
+1209,startup,Atrisa,atrisa.ai
+1210,startup,Asimov,tryasimov.ai
+1211,startup,Ardent,tryardent.com
+1212,startup,Arden,ardentech.ai
+1213,startup,ArchiLabs,archilabs.ai
+1214,startup,AquaShield,aquashieldai.com
+1215,startup,Allia Health,allia.health
+1216,startup,Alex,alexcodes.app
+1217,startup,Aemon,aemon.ai
+1218,startup,83 Sciences,83sciences.ai
+1219,startup,screenpipe,screenpipe.com
+1220,startup,flowscope,flowscope.com
+1221,startup,Zettascale Computing,zscc.ai
+1222,startup,Zatanna,zatanna.ai
+1223,startup,Workers IO,workers.io
+1224,startup,Wingman Law,wingmanlaw.com
+1225,startup,Whitespace,whitespacehq.ai
+1226,startup,Waddle Labs,waddlelabs.ai
+1227,startup,VoiceOS,voiceos.com
+1228,startup,Tsenta,tsenta.com
+1229,startup,Topos,toposlab.com
+1230,startup,Thirdlayer,thirdlayer.inc
+1231,startup,Terranox AI,terranox.ai
+1232,startup,Synthetic Society,syntheticsociety.ai
+1233,startup,Synapse Semiconductor,synapsesemi.org
+1234,startup,Streamline Systems,streamlinesystems.ltd
+1235,startup,Storyboarder,storyboarder.com
+1236,startup,Statular,statular.com
+1237,startup,Sonatoria,sonatoria.com
+1238,startup,Shiraz AI,shiraz.ai
+1239,startup,Sherpa,withsherpa.ai
+1240,startup,Sapling.ai,sapling.ai
+1241,startup,Salus,usesalus.ai
+1242,startup,SafeButler,safebutler.com
+1243,startup,Rulebricks,rulebricks.com
+1244,startup,Rudus,rudus.ai
+1245,startup,Rex,rex.inc
+1246,startup,RetroFix,retrofix.ai
+1247,startup,Rescript,rescript.ai
+1248,startup,Replicas,replicas.dev
+1249,startup,Reason,reason.bot
+1250,startup,Rational,rational.to
+1251,startup,Ralo,ralo.com
+1252,startup,Proximitty,proximitty.ai
+1253,startup,PermitPortal,permitportalapp.com
+1254,startup,Payna,payna.com
+1255,startup,Paragon,runparagon.com
+1256,startup,Orange Slice,orangeslice.ai
+1257,startup,OneStop,onestop.so
+1258,startup,One Robot,onerobot.io
+1259,startup,OctaPulse,tryoctapulse.com
+1260,startup,OS3,os3robotics.com
+1261,startup,Nessie,nessielabs.com
+1262,startup,MochaCare,mochacare.com
+1263,startup,Miyagi Labs,miyagilabs.ai
+1264,startup,Mineflow,mineflow.ai
+1265,startup,MangoDesk,mangodesk.com
+1266,startup,Macadamia,macadamialabs.com
+1267,startup,Logical,logical.io
+1268,startup,Lemma,uselemma.ai
+1269,startup,Layers,layers.bio
+1270,startup,Latted,latted.com
+1271,startup,LATO,lato.com
+1272,startup,Klaimee,klaimee.ai
+1273,startup,Infera,infera.bio
+1274,startup,IMPACT Drones,impact-drones.com
+1275,startup,Humwork,humwork.ai
+1276,startup,HillStar,hillstar.ai
+1277,startup,Hellometer,hellometer.io
+1278,startup,Helium,tryhelium.com
+1279,startup,Hedge,hedgespecialty.com
+1280,startup,HERA,manufacturingintelligence.org
+1281,startup,GUILD,guildai.co
+1282,startup,Fresco,fresco-ai.com
+1283,startup,Finta,finta.com
+1284,startup,Fenrock AI,fenrock.ai
+1285,startup,Experiential Labs,experientiallabs.ai
+1286,startup,Ellipsis,ellipsis.dev
+1287,startup,Edviro,edviroenergy.com
+1288,startup,Delfino AI,delfino.ai
+1289,startup,Deep24,deep24.com
+1290,startup,Covera,covera-agents.com
+1291,startup,Cova,cova.care
+1292,startup,Constant,useconstant.com
+1293,startup,ClickPe,clickpe.ai
+1294,startup,Chestnut,chestnutmortgage.com
+1295,startup,Cerulion,cerulion.com
+1296,startup,CareSwift,careswift.com
+1297,startup,Candle,trycandle.app
+1298,startup,Buoyant Aero,buoyant.aero
+1299,startup,Bunting Labs,buntinglabs.com
+1300,startup,Bree,trybree.com
+1301,startup,BlueHill Payments,usebluehill.com
+1302,startup,Before Health,before.co
+1303,startup,Bayworks,bayworks.app
+1304,startup,Axiom,axiom.trade
+1305,startup,Avout,avoutcapital.com
+1306,startup,Atlia,atlia.com
+1307,startup,Alkali,alkali.engineering
+1308,startup,Alder,meetalder.com
+1309,startup,Aktoria Robotics,aktoria.com
+1310,startup,Agnost AI,agnost.ai
+1311,startup,AgentPhone,agentphone.ai
+1312,startup,Star,buildwithstar.com
+1313,startup,Selfin,selfin.app
+1314,startup,Rimward,rimward.ai
+1315,startup,Phone Harness,phone-harness.com
+1316,startup,Panels,usepanels.com
+1317,startup,Haplotype Labs,haplotypelabs.com
+1318,startup,Blink,blink.new
+1319,startup,Autostep,autostep.ai
+1320,startup,Aurorin CAD,aurorincad.com
+1321,startup,Zen,lnkd.in
+1322,startup,VOYGR,voygr.tech
+1323,startup,TrueVault,truevault.com
+1324,startup,Tracecat,tracecat.com
+1325,startup,Totalis,totalis.trade
+1326,startup,Sygaldry Technologies,sygaldry.com
+1327,startup,Spine,joinspine.ai
+1328,startup,Spice Data,spicedata.com
+1329,startup,Soren,soren-ai.com
+1330,startup,Sirdab,sirdab.co
+1331,startup,Sift,sift.com
+1332,startup,Relling,relling.co
+1333,startup,Redbird,redbird.io
+1334,startup,QuestDB,questdb.com
+1335,startup,Partcl,partcl.com
+1336,startup,Operon,operonsolutions.com
+1337,startup,OpenSpec,openspec.dev
+1338,startup,Okteto,okteto.com
+1339,startup,Minimum,minimum.com
+1340,startup,LootRush,lootrush.com
+1341,startup,Lamb Labs,lamb-labs.com
+1342,startup,Juxta,juxta.com
+1343,startup,IronLedger.ai,ironledger.ai
+1344,startup,Inflection Space Systems,inflection-space.com
+1345,startup,Giveffect,giveffect.com
+1346,startup,GRU Space,gru.space
+1347,startup,Financial Datasets,financialdatasets.ai
+1348,startup,Emergent,emergent.sh
+1349,startup,Dill,usedill.com
+1350,startup,Deepnote,deepnote.com
+1351,startup,Cardinal,trycardinal.com
+1352,startup,Azalea Robotics Corporation,azalearobotics.com
+1353,startup,Automat,runautomat.com
+1354,startup,Aren,aren.com
+1355,startup,AptDeco,aptdeco.com
+1356,startup,Adaptional,adaptional.com
