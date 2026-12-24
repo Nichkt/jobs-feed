@@ -1,0 +1,1106 @@
+rank,year,name,site
+1,2024,Walmart,walmart.com
+2,2024,Amazon,amazon.com
+3,2024,Apple,apple.com
+4,2024,UnitedHealth Group,unitedhealthgroup.com
+5,2024,Berkshire Hathaway,berkshirehathaway.com
+6,2024,CVS Health,cvshealth.com
+7,2024,Exxon Mobil,exxonmobil.com
+8,2024,Alphabet,abc.xyz
+9,2024,McKesson,mckesson.com
+10,2024,Cencora,cencora.com
+11,2024,Costco Wholesale,costco.com
+12,2024,JPMorgan Chase,jpmorganchase.com
+13,2024,Microsoft,microsoft.com
+14,2024,Cardinal Health,cardinalhealth.com
+15,2024,Chevron,chevron.com
+16,2024,Cigna,thecignagroup.com
+17,2024,Ford Motor,ford.com
+18,2024,Bank of America,bankofamerica.com
+19,2024,General Motors,gm.com
+20,2024,Elevance Health,elevancehealth.com
+21,2024,Citigroup,citigroup.com
+22,2024,Centene,centene.com
+23,2024,Home Depot,homedepot.com
+24,2024,Marathon Petroleum,marathonpetroleum.com
+25,2024,Kroger,thekrogerco.com
+26,2024,Phillips 66,phillips66.com
+27,2024,Fannie Mae,fanniemae.com
+28,2024,Walgreens Boots Alliance,walgreensbootsalliance.com
+29,2024,Valero Energy,valero.com
+30,2024,Meta Platforms,fb.com
+31,2024,Verizon Communications,verizon.com
+32,2024,AT&T,att.com
+33,2024,Comcast,comcastcorporation.com
+34,2024,Wells Fargo,wellsfargo.com
+35,2024,Goldman Sachs Group,goldmansachs.com
+36,2024,Freddie Mac,freddiemac.com
+37,2024,Target,target.com
+38,2024,Humana,humana.com
+39,2024,State Farm Insurance,statefarm.com
+40,2024,Tesla,tesla.com
+41,2024,Morgan Stanley,morganstanley.com
+42,2024,Johnson & Johnson,jnj.com
+43,2024,Archer Daniels Midland,adm.com
+44,2024,PepsiCo,pepsico.com
+45,2024,United Parcel Service,ups.com
+46,2024,FedEx,fedex.com
+47,2024,Walt Disney,thewaltdisneycompany.com
+48,2024,Dell Technologies,delltechnologies.com
+49,2024,Lowe's,lowes.com
+50,2024,Procter & Gamble,pginvestor.com
+51,2024,Energy Transfer,energytransfer.com
+52,2024,Boeing,boeing.com
+53,2024,Albertsons,albertsonscompanies.com
+54,2024,Sysco,sysco.com
+55,2024,RTX,rtx.com
+56,2024,General Electric,ge.com
+57,2024,Lockheed Martin,lockheedmartin.com
+58,2024,American Express,americanexpress.com
+59,2024,Caterpillar,caterpillar.com
+60,2024,MetLife,metlife.com
+61,2024,HCA Healthcare,hcahealthcare.com
+62,2024,Progressive,progressive.com
+63,2024,IBM,ibm.com
+64,2024,Deere,deere.com
+65,2024,Nvidia,nvidia.com
+66,2024,StoneX Group,stonex.com
+67,2024,Merck,merck.com
+68,2024,ConocoPhillips,conocophillips.com
+69,2024,Pfizer,pfizer.com
+70,2024,Delta Air Lines,delta.com
+71,2024,TD Synnex,tdsynnex.com
+72,2024,Publix Super Markets,publix.com
+73,2024,Allstate,allstate.com
+74,2024,Cisco Systems,cisco.com
+75,2024,Nationwide,nationwide.com
+76,2024,Charter Communications,charter.com
+77,2024,AbbVie,abbvie.com
+78,2024,New York Life Insurance,newyorklife.com
+79,2024,Intel,intel.com
+80,2024,TJX,tjx.com
+81,2024,Prudential Financial,prudential.com
+82,2024,HP,hp.com
+83,2024,United Airlines Holdings,united.com
+84,2024,Performance Food Group,pfgc.com
+85,2024,Tyson Foods,tysonfoods.com
+86,2024,American Airlines Group,aa.com
+87,2024,Liberty Mutual Insurance Group,libertymutual.com
+88,2024,Nike,nike.com
+89,2024,Oracle,oracle.com
+90,2024,Enterprise Products Partners,enterpriseproducts.com
+91,2024,Capital One Financial,capitalone.com
+92,2024,Plains GP Holdings,plains.com
+93,2024,World Kinect,world-kinect.com
+94,2024,AIG,aig.com
+95,2024,Coca-Cola,coca-colacompany.com
+96,2024,TIAA,tiaa.org
+97,2024,CHS,chsinc.com
+98,2024,Bristol-Myers Squibb,bms.com
+99,2024,Dow,dow.com
+100,2024,Best Buy,bestbuy.com
+101,2024,Thermo Fisher Scientific,thermofisher.com
+102,2024,Massachusetts Mutual Life Insurance,massmutual.com
+103,2024,USAA,usaa.com
+104,2024,General Dynamics,gd.com
+105,2024,Travelers,travelers.com
+106,2024,Warner Bros. Discovery,wbd.com
+107,2024,U.S. Bancorp,usbank.com
+108,2024,Abbott Laboratories,abbott.com
+109,2024,Northrop Grumman,northropgrumman.com
+110,2024,Northwestern Mutual,northwesternmutual.com
+111,2024,Dollar General,dollargeneral.com
+112,2024,PBF Energy,pbfenergy.com
+113,2024,Uber Technologies,uber.com
+114,2024,Honeywell International,honeywell.com
+115,2024,Mondelez International,mondelezinternational.com
+116,2024,Starbucks,starbucks.com
+117,2024,Qualcomm,qualcomm.com
+118,2024,Broadcom,broadcom.com
+119,2024,US Foods Holding,usfoods.com
+120,2024,D.R. Horton,drhorton.com
+121,2024,Philip Morris International,pmi.com
+122,2024,Paccar,paccar.com
+123,2024,Salesforce,salesforce.com
+124,2024,Nucor,nucor.com
+125,2024,Jabil,jabil.com
+126,2024,Lennar,lennar.com
+127,2024,Eli Lilly,lilly.com
+128,2024,Molina Healthcare,molinahealthcare.com
+129,2024,Cummins,cummins.com
+130,2024,Bank of New York Mellon,bnymellon.com
+131,2024,Netflix,netflix.com
+132,2024,Truist Financial,truist.com
+133,2024,Arrow Electronics,arrow.com
+134,2024,3M,3m.com
+135,2024,Visa,visa.com
+136,2024,Apollo Global Management,apollo.com
+137,2024,HF Sinclair,hfsinclair.com
+138,2024,CBRE Group,cbre.com
+139,2024,PNC Financial Services Group,pnc.com
+140,2024,Lithia Motors,lithiadriveway.com
+141,2024,CarMax,carmax.com
+142,2024,Paramount Global,paramount.com
+143,2024,Dollar Tree,dollartree.com
+144,2024,United Natural Foods,unfi.com
+145,2024,PayPal Holdings,paypal.com
+146,2024,Penske Automotive Group,penskeautomotive.com
+147,2024,Hewlett Packard Enterprise,hpe.com
+148,2024,Duke Energy,duke-energy.com
+149,2024,Occidental Petroleum,oxy.com
+150,2024,NRG Energy,nrg.com
+151,2024,Amgen,amgen.com
+152,2024,NextEra Energy,nexteraenergy.com
+153,2024,Danaher,danaher.com
+154,2024,Gilead Sciences,gilead.com
+155,2024,AutoNation,autonation.com
+156,2024,Kraft Heinz,kraftheinzcompany.com
+157,2024,Avnet,avnet.com
+158,2024,Applied Materials,appliedmaterials.com
+159,2024,Southwest Airlines,southwest.com
+160,2024,Charles Schwab,aboutschwab.com
+161,2024,Baker Hughes,bakerhughes.com
+162,2024,McDonald's,mcdonalds.com
+163,2024,Southern Company,southerncompany.com
+164,2024,Mastercard,mastercard.com
+165,2024,Constellation Energy,constellationenergy.com
+166,2024,Hartford Financial Services Group,thehartford.com
+167,2024,PG&E,pgecorp.com
+168,2024,Coupang,aboutcoupang.com
+169,2024,EOG Resources,eogresources.com
+170,2024,Union Pacific,up.com
+171,2024,Rite Aid,riteaid.com
+172,2024,Macy's,macysinc.com
+173,2024,Marriott International,marriott.com
+174,2024,Lear,lear.com
+175,2024,Genuine Parts,genpt.com
+176,2024,Sherwin-Williams,sherwin.com
+177,2024,Halliburton,halliburton.com
+178,2024,Freeport-McMoRan,fcx.com
+179,2024,Live Nation Entertainment,livenationentertainment.com
+180,2024,Marsh & McLennan,marshmclennan.com
+181,2024,Advanced Micro Devices,amd.com
+182,2024,First Citizens BancShares,firstcitizens.com
+183,2024,WESCO International,wesco.com
+184,2024,Carrier Global,carrier.com
+185,2024,Cleveland-Cliffs,clevelandcliffs.com
+186,2024,Block,block.xyz
+187,2024,Exelon,exeloncorp.com
+188,2024,KKR,kkr.com
+189,2024,CDW,cdw.com
+190,2024,Booking Holdings,bookingholdings.com
+191,2024,Synchrony,synchrony.com
+192,2024,Quanta Services,quantaservices.com
+193,2024,Jones Lang LaSalle,jll.com
+194,2024,Discover Financial Services,discover.com
+195,2024,Tenet Healthcare,tenethealth.com
+196,2024,Altria Group,altria.com
+197,2024,Stryker,stryker.com
+198,2024,Kimberly-Clark,kimberly-clark.com
+199,2024,Waste Management,wm.com
+200,2024,Cheniere Energy,cheniere.com
+201,2024,Ross Stores,rossstores.com
+202,2024,WestRock,westrock.com
+203,2024,General Mills,generalmills.com
+204,2024,Goodyear Tire & Rubber,goodyear.com
+205,2024,BJ's Wholesale Club,bjs.com
+206,2024,GE HealthCare Technologies,gehealthcare.com
+207,2024,Colgate-Palmolive,colgatepalmolive.com
+208,2024,Whirlpool,whirlpoolcorp.com
+209,2024,L3Harris Technologies,l3harris.com
+210,2024,Adobe,adobe.com
+211,2024,Becton Dickinson,bd.com
+212,2024,Pioneer Natural Resources,pxd.com
+213,2024,Cognizant Technology Solutions,cognizant.com
+214,2024,Murphy USA,murphyusa.com
+215,2024,Fiserv,fiserv.com
+216,2024,Parker-Hannifin,phstock.com
+217,2024,American Electric Power,aep.com
+218,2024,International Paper,internationalpaper.com
+219,2024,ManpowerGroup,manpowergroup.com
+220,2024,Aramark,aramark.com
+221,2024,Steel Dynamics,steeldynamics.com
+222,2024,Aflac,aflac.com
+223,2024,Reinsurance Group of America,rgare.com
+224,2024,Emerson Electric,emerson.com
+225,2024,State Street,statestreet.com
+226,2024,PPG Industries,ppg.com
+227,2024,United States Steel,ussteel.com
+228,2024,Automatic Data Processing,adp.com
+229,2024,Group 1 Automotive,group1auto.com
+230,2024,Dominion Energy,dominionenergy.com
+231,2024,BlackRock,blackrock.com
+232,2024,Oneok,oneok.com
+233,2024,C.H. Robinson Worldwide,chrobinson.com
+234,2024,Texas Instruments,ti.com
+235,2024,Kohl's,kohls.com
+236,2024,AutoZone,autozone.com
+237,2024,Lam Research,lamresearch.com
+238,2024,Corteva,corteva.com
+239,2024,Peter Kiewit Sons',kiewit.com
+240,2024,Builders FirstSource,bldr.com
+241,2024,Kyndryl Holdings,kyndryl.com
+242,2024,EchoStar,echostar.com
+243,2024,American Family Insurance Group,amfam.com
+244,2024,Delek US Holdings,delekus.com
+245,2024,Land O'Lakes,landolakesinc.com
+246,2024,Sempra,sempra.com
+247,2024,Global Partners,globalp.com
+248,2024,Grainger,grainger.com
+249,2024,Jacobs Solutions,jacobs.com
+250,2024,Edison International,edisoninvestor.com
+251,2024,MGM Resorts International,mgmresorts.com
+252,2024,Guardian Life Ins. Co. of America,guardianlife.com
+253,2024,Illinois Tool Works,itw.com
+254,2024,Ameriprise Financial,ameriprise.com
+255,2024,PulteGroup,pultegroupinc.com
+256,2024,Targa Resources,targaresources.com
+257,2024,Ally Financial,ally.com
+258,2024,BorgWarner,borgwarner.com
+259,2024,Estée Lauder,elcompanies.com
+260,2024,Loews,loews.com
+261,2024,O'Reilly Automotive,oreillyauto.com
+262,2024,Markel Group,mklgroup.com
+263,2024,Stanley Black & Decker,stanleyblackanddecker.com
+264,2024,Micron Technology,micron.com
+265,2024,Fluor,fluor.com
+266,2024,Leidos Holdings,leidos.com
+267,2024,Viatris,viatris.com
+268,2024,Kinder Morgan,kindermorgan.com
+269,2024,Ecolab,ecolab.com
+270,2024,Baxter International,baxter.com
+271,2024,Devon Energy,devonenergy.com
+272,2024,Kellanova,kellanova.com
+273,2024,Farmers Insurance Exchange,farmers.com
+274,2024,Casey's General Stores,caseys.com
+275,2024,IQVIA Holdings,iqvia.com
+276,2024,Republic Services,republicservices.com
+277,2024,Fox,foxcorporation.com
+278,2024,Gap,gapinc.com
+279,2024,Keurig Dr Pepper,keurig.com
+280,2024,Reliance,reliance.com
+281,2024,Asbury Automotive Group,asburyauto.com
+282,2024,Pacific Life,pacificlife.com
+283,2024,Vistra,vistracorp.com
+284,2024,Western & Southern Financial Group,westernsouthern.com
+285,2024,Andersons,andersonsinc.com
+286,2024,Nordstrom,nordstrom.com
+287,2024,Omnicom Group,omnicomgroup.com
+288,2024,Fidelity National Information Services,fisglobal.com
+289,2024,Consolidated Edison,conedison.com
+290,2024,CSX,csx.com
+291,2024,AECOM,aecom.com
+292,2024,Lumen Technologies,lumen.com
+293,2024,Tractor Supply,tractorsupply.com
+294,2024,DXC Technology,dxc.technology
+295,2024,AGCO,agcocorp.com
+296,2024,Sonic Automotive,sonicautomotive.com
+297,2024,Intuit,intuit.com
+298,2024,United Rentals,unitedrentals.com
+299,2024,Universal Health Services,uhs.com
+300,2024,Boston Scientific,bostonscientific.com
+301,2024,Otis Worldwide,otis.com
+302,2024,Xcel Energy,xcelenergy.com
+303,2024,Edward Jones,edwardjones.com
+304,2024,Ball,ball.com
+305,2024,LKQ,lkqcorp.com
+306,2024,Mutual of Omaha,mutualofomaha.com
+307,2024,Mosaic,mosaicco.com
+308,2024,Textron,textron.com
+309,2024,Labcorp Holdings,labcorp.com
+310,2024,Principal Financial,principal.com
+311,2024,Regeneron Pharmaceuticals,regeneron.com
+312,2024,Raymond James Financial,raymondjames.com
+313,2024,Dick's Sporting Goods,dickssportinggoods.com
+314,2024,Auto-Owners Insurance,auto-owners.com
+315,2024,Expedia Group,expediagroup.com
+316,2024,J.B. Hunt Transport Services,jbhunt.com
+317,2024,M&T Bank,mtb.com
+318,2024,DTE Energy,dteenergy.com
+319,2024,AES,aes.com
+320,2024,Berry Global Group,berryglobal.com
+321,2024,Fifth Third Bancorp,53.com
+322,2024,Air Products & Chemicals,airproducts.com
+323,2024,Corning,corning.com
+324,2024,EMCOR Group,emcorgroup.com
+325,2024,Amphenol,amphenol.com
+326,2024,Westlake,westlake.com
+327,2024,DuPont,dupont.com
+328,2024,Liberty Media,libertymedia.com
+329,2024,S&P Global,spglobal.com
+330,2024,Community Health Systems,chs.net
+331,2024,FirstEnergy,firstenergycorp.com
+332,2024,Unum Group,unum.com
+333,2024,Henry Schein,henryschein.com
+334,2024,Western Digital,westerndigital.com
+335,2024,Analog Devices,analog.com
+336,2024,Conagra Brands,conagrabrands.com
+337,2024,Citizens Financial Group,citizensbank.com
+338,2024,Norfolk Southern,norfolksouthern.com
+339,2024,Entergy,entergy.com
+340,2024,W.R. Berkley,berkley.com
+341,2024,DaVita,davita.com
+342,2024,Northern Trust,northerntrust.com
+343,2024,Hormel Foods,hormelfoods.com
+344,2024,Crown Holdings,crowncork.com
+345,2024,Avis Budget Group,avisbudgetgroup.com
+346,2024,Wayfair,wayfair.com
+347,2024,MasTec,mastec.com
+348,2024,Eversource Energy,eversource.com
+349,2024,Newmont,newmont.com
+350,2024,Ryder System,ryder.com
+351,2024,Fidelity National Financial,fnf.com
+352,2024,Molson Coors Beverage,molsoncoors.com
+353,2024,Caesars Entertainment,caesars.com
+354,2024,Lincoln National,lincolnfinancial.com
+355,2024,VF,vfc.com
+356,2024,International Flavors & Fragrances,iff.com
+357,2024,Huntington Ingalls Industries,hii.com
+358,2024,Advance Auto Parts,advanceautoparts.com
+359,2024,Public Service Enterprise Group,pseg.com
+360,2024,Ulta Beauty,ulta.com
+361,2024,Hershey,thehersheycompany.com
+362,2024,Chewy,chewy.com
+363,2024,American Tower,americantower.com
+364,2024,Mohawk Industries,mohawkind.com
+365,2024,Assurant,assurant.com
+366,2024,Thor Industries,thorindustries.com
+367,2024,Graybar Electric,graybar.com
+368,2024,Yum China Holdings,yumchina.com
+369,2024,Celanese,celanese.com
+370,2024,Qurate Retail,qurateretail.com
+371,2024,Williams,williams.com
+372,2024,Interpublic Group,interpublic.com
+373,2024,Ovintiv,ovintiv.com
+374,2024,Icahn Enterprises,ielp.com
+375,2024,Huntington Bancshares,huntington.com
+376,2024,Erie Insurance Group,erieinsurance.com
+377,2024,Carvana,carvana.com
+378,2024,Hess,hess.com
+379,2024,Dana,dana.com
+380,2024,Alcoa,alcoa.com
+381,2024,Equitable Holdings,equitableholdings.com
+382,2024,KLA,kla.com
+383,2024,Darden Restaurants,darden.com
+384,2024,Autoliv,autoliv.com
+385,2024,Alaska Air Group,alaskaair.com
+386,2024,KeyCorp,key.com
+387,2024,Las Vegas Sands,sands.com
+388,2024,Owens & Minor,owens-minor.com
+389,2024,Hilton Worldwide Holdings,hilton.com
+390,2024,Ebay,ebay.com
+391,2024,Arthur J. Gallagher,ajg.com
+392,2024,LPL Financial Holdings,lpl.com
+393,2024,Cincinnati Financial,cinfin.com
+394,2024,Toll Brothers,tollbrothers.com
+395,2024,Motorola Solutions,motorolasolutions.com
+396,2024,Airbnb,airbnb.com
+397,2024,Intercontinental Exchange,ice.com
+398,2024,News Corp.,newscorp.com
+399,2024,Chipotle Mexican Grill,chipotle.com
+400,2024,Vertex Pharmaceuticals,vrtx.com
+401,2024,Biogen,biogen.com
+402,2024,GXO Logistics,gxo.com
+403,2024,SpartanNash,spartannash.com
+404,2024,Burlington Stores,burlingtoninvestors.com
+405,2024,Thrivent Financial for Lutherans,thrivent.com
+406,2024,NVR,nvrinc.com
+407,2024,Owens Corning,owenscorning.com
+407,2024,Westinghouse Air Brake Technologies,wabteccorp.com
+409,2024,Oshkosh,oshkoshcorp.com
+410,2024,Global Payments,globalpaymentsinc.com
+411,2024,Lululemon athletica,lululemon.com
+412,2024,Albemarle,albemarle.com
+413,2024,JetBlue Airways,jetblue.com
+414,2024,Seaboard,seaboardcorp.com
+415,2024,Constellation Brands,cbrands.com
+416,2024,Graphic Packaging Holding,graphicpkg.com
+417,2024,Hertz Global Holdings,hertz.com
+418,2024,FM Global,fmglobal.com
+419,2024,Campbell Soup,campbellsoupcompany.com
+420,2024,Expeditors Intl. of Washington,expeditors.com
+421,2024,A-Mark Precious Metals,amark.com
+422,2024,Booz Allen Hamilton Holding,boozallen.com
+423,2024,Quest Diagnostics,questdiagnostics.com
+424,2024,Altice USA,alticeusa.com
+425,2024,PVH,pvh.com
+426,2024,Eastman Chemical,eastman.com
+427,2024,Insight Enterprises,insight.com
+428,2024,Regions Financial,regions.com
+429,2024,Beacon Roofing Supply,becn.com
+430,2024,Rockwell Automation,rockwellautomation.com
+431,2024,Polaris,polaris.com
+432,2024,ServiceNow,servicenow.com
+433,2024,Sanmina,sanmina.com
+434,2024,UGI,ugicorp.com
+435,2024,WEC Energy Group,wecenergygroup.com
+436,2024,BrightSpring Health Services,brightspringhealth.com
+437,2024,Cintas,cintas.com
+438,2024,Commercial Metals,cmc.com
+439,2024,Continental Resources,clr.com
+440,2024,Chesapeake Energy,chk.com
+441,2024,CenterPoint Energy,centerpointenergy.com
+442,2024,NGL Energy Partners,nglenergypartners.com
+443,2024,DoorDash,doordash.com
+444,2024,NOV,nov.com
+445,2024,Zoetis,zoetis.com
+446,2024,J.M. Smucker,jmsmucker.com
+447,2024,Microchip Technology,microchip.com
+448,2024,Dover,dovercorporation.com
+449,2024,Diamondback Energy,diamondbackenergy.com
+450,2024,Avery Dennison,averydennison.com
+451,2024,PPL,pplweb.com
+452,2024,ON Semiconductor,onsemi.com
+453,2024,ARKO,arkocorp.com
+454,2024,Par Pacific Holdings,parpacific.com
+455,2024,APA,apacorp.com
+456,2024,Equinix,equinix.com
+457,2024,New York Community Bancorp,mynycb.com
+458,2024,Foot Locker,footlocker.com
+459,2024,Ingredion,ingredion.com
+460,2024,Newell Brands,newellbrands.com
+461,2024,ABM Industries,abm.com
+462,2024,Securian Financial Group,securian.com
+463,2024,Prologis,prologis.com
+464,2024,Blackstone,blackstone.com
+465,2024,Skechers U.S.A.,skechers.com
+466,2024,Masco,masco.com
+467,2024,Rush Enterprises,rushenterprises.com
+468,2024,Franklin Resources,franklinresources.com
+469,2024,ODP,theodpcorp.com
+470,2024,American Financial Group,afginc.com
+471,2024,Packaging Corp. of America,packagingcorp.com
+472,2024,Vulcan Materials,vulcanmaterials.com
+473,2024,Interactive Brokers Group,interactivebrokers.com
+474,2024,Williams-Sonoma,williams-sonomainc.com
+475,2024,XPO,xpo.com
+476,2024,Weyerhaeuser,weyerhaeuser.com
+477,2024,Genworth Financial,genworth.com
+478,2024,CMS Energy,cmsenergy.com
+479,2024,Science Applications International,saic.com
+480,2024,Jefferies Financial Group,jefferies.com
+481,2024,Bath & Body Works,bbwinc.com
+482,2024,Electronic Arts,ea.com
+483,2024,Taylor Morrison Home,taylormorrison.com
+484,2024,Zimmer Biomet Holdings,zimmerbiomet.com
+485,2024,Clorox,thecloroxcompany.com
+486,2024,Xylem,xylem.com
+487,2024,Voya Financial,voya.com
+488,2024,Fastenal,fastenal.com
+489,2024,Watsco,watsco.com
+490,2024,Workday,workday.com
+491,2024,Old Republic International,oldrepublic.com
+492,2024,RPM International,rpminc.com
+493,2024,UFP Industries,ufpi.com
+494,2024,Ameren,ameren.com
+495,2024,Knight-Swift Transportation Hldgs.,knight-swift.com
+496,2024,Monster Beverage,monsterbevcorp.com
+497,2024,Intuitive Surgical,intuitive.com
+498,2024,Super Micro Computer,supermicro.com
+499,2024,Concentrix,concentrix.com
+500,2024,O-I Glass,o-i.com
+501,2024,Yum Brands,yum.com
+502,2024,Domtar,domtar.com
+503,2024,CommScope Holding,commscope.com
+504,2024,Post Holdings,postholdings.com
+505,2024,Crown Castle,crowncastle.com
+506,2024,Avantor,avantorsciences.com
+507,2024,KBR,kbr.com
+508,2024,Opendoor Technologies,opendoor.com
+509,2024,APi Group,apigroupcorp.com
+510,2024,EQT,eqt.com
+511,2024,EnLink Midstream,enlink.com
+512,2024,Palo Alto Networks,paloaltonetworks.com
+513,2024,Xerox Holdings,xerox.com
+514,2024,Ingersoll Rand,irco.com
+515,2024,Dillard's,dillards.com
+516,2024,Martin Marietta Materials,martinmarietta.com
+517,2024,Vertiv Holdings,vertiv.com
+518,2024,Moderna,modernatx.com
+519,2024,Boise Cascade,bc.com
+520,2024,Sprouts Farmers Market,sprouts.com
+521,2024,Agilent Technologies,agilent.com
+521,2024,Olin,olin.com
+523,2024,Darling Ingredients,darlingii.com
+524,2024,Sonoco Products,sonoco.com
+525,2024,CACI International,caci.com
+526,2024,Core & Main,coreandmain.com
+527,2024,Marathon Oil,marathonoil.com
+528,2024,Hyatt Hotels,hyatt.com
+529,2024,Select Medical Holdings,selectmedicalholdings.com
+530,2024,McCormick,mccormickcorporation.com
+531,2024,Tapestry,tapestry.com
+532,2024,Coca-Cola Consolidated,cokeconsolidated.com
+533,2024,Howmet Aerospace,howmet.com
+534,2024,Welltower,welltower.com
+535,2024,CF Industries Holdings,cfindustries.com
+536,2024,Ametek,ametek.com
+537,2024,TransDigm Group,transdigm.com
+538,2024,Wynn Resorts,wynnresorts.com
+539,2024,Southwestern Energy,swn.com
+540,2024,Amkor Technology,amkor.com
+541,2024,Insperity,insperity.com
+542,2024,Patterson,pattersoncompanies.com
+543,2024,T. Rowe Price,troweprice.com
+544,2024,Ralph Lauren,ralphlauren.com
+545,2024,KB Home,kbhome.com
+546,2024,Brunswick,brunswick.com
+547,2024,Robert Half,roberthalf.com
+548,2024,PENN Entertainment,pennentertainment.com
+549,2024,NetApp,netapp.com
+550,2024,Organon,organon.com
+551,2024,Petco Health and Wellness,petco.com
+552,2024,Regal Rexnord,regalrexnord.com
+553,2024,Resideo Technologies,resideo.com
+554,2024,Camping World Holdings,campingworld.com
+555,2024,Huntsman,huntsman.com
+556,2024,Victoria's Secret,victoriassecretandco.com
+557,2024,Levi Strauss,levistrauss.com
+558,2024,Roper Technologies,ropertech.com
+559,2024,Academy Sports and Outdoors,academy.com
+560,2024,Meritage Homes,meritagehomes.com
+561,2024,American Axle & Manufacturing,aam.com
+562,2024,Fortive,fortive.com
+563,2024,Nasdaq,nasdaq.com
+564,2024,Broadridge Financial Solutions,broadridge.com
+565,2024,Spirit AeroSystems Holdings,spiritaero.com
+566,2024,Warner Music Group,wmg.com
+567,2024,Chemours,chemours.com
+568,2024,ADT,adt.com
+569,2024,Edwards Lifesciences,edwards.com
+570,2024,First American Financial,firstam.com
+571,2024,Hanover Insurance Group,hanover.com
+572,2024,Silgan Holdings,silganholdings.com
+573,2024,Endeavor Group Holdings,endeavorco.com
+574,2024,Moody's,moodys.com
+575,2024,Coterra Energy,coterra.com
+576,2024,Gartner,gartner.com
+577,2024,Under Armour,underarmour.com
+578,2024,Ingles Markets,ingles-markets.com
+579,2024,Church & Dwight,churchdwight.com
+580,2024,Old Dominion Freight Line,odfl.com
+581,2024,U-Haul Holding,uhaul.com
+582,2024,Oscar Health,hioscar.com
+583,2024,Arista Networks,arista.com
+584,2024,Synopsys,synopsys.com
+585,2024,Harley-Davidson,harley-davidson.com
+586,2024,Frontier Communications,frontier.com
+587,2024,Primoris Services,prim.com
+588,2024,Carlisle,carlisle.com
+589,2024,Simon Property Group,simon.com
+590,2024,Hanesbrands,hanes.com
+591,2024,Anywhere Real Estate,anywhere.re
+592,2024,Teledyne Technologies,teledyne.com
+593,2024,CME Group,cmegroup.com
+594,2024,Juniper Networks,juniper.net
+595,2024,Coty,coty.com
+596,2024,Pool,poolcorp.com
+597,2024,Evergy,evergy.com
+598,2024,Marvell Technology,marvell.com
+599,2024,NiSource,nisource.com
+600,2024,SS&C Technologies Holdings,ssctech.com
+601,2024,Schneider National,schneider.com
+602,2024,Autodesk,autodesk.com
+603,2024,Sealed Air,sealedair.com
+604,2024,Iron Mountain,ironmountain.com
+605,2024,Digital Realty Trust,digitalrealty.com
+606,2024,Keysight Technologies,keysight.com
+607,2024,Globe Life,globelifeinsurance.com
+608,2024,Parsons,parsons.com
+609,2024,Mattel,mattel.com
+610,2024,Southwest Gas Holdings,swgasholdings.com
+611,2024,CUNA Mutual Group (TruStage),cunamutual.com
+612,2024,Clean Harbors,cleanharbors.com
+613,2024,Cornerstone Building Brands,cornerstonebuildingbrands.com
+614,2024,Hubbell,hubbell.com
+615,2024,Spirit Airlines,spirit.com
+616,2024,Lamb Weston Holdings,lambweston.com
+617,2024,Take-Two Interactive Software,take2games.com
+618,2024,GMS,gms.com
+619,2024,Penn Mutual Life Insurance,pennmutual.com
+620,2024,Landstar System,landstar.com
+621,2024,Host Hotels & Resorts,hosthotels.com
+622,2024,Fortinet,fortinet.com
+623,2024,OneMain Holdings,onemainfinancial.com
+624,2024,GameStop,gamestop.com
+625,2024,Equifax,equifax.com
+626,2024,American Eagle Outfitters,aeo-inc.com
+627,2024,Comerica,comerica.com
+628,2024,Greif,greif.com
+629,2024,Comfort Systems USA,comfortsystemsusa.com
+630,2024,TopBuild,topbuild.com
+631,2024,Bread Financial Holdings,breadfinancial.com
+632,2024,Coherent,coherent.com
+633,2024,Telephone & Data Systems,tdsinc.com
+634,2024,Stifel Financial,stifel.com
+635,2024,Urban Outfitters,urbn.com
+636,2024,Terex,terex.com
+637,2024,Ryerson Holding,ryerson.com
+638,2024,Snap-on,snapon.com
+639,2024,Flowers Foods,flowersfoods.com
+640,2024,First Horizon,firsthorizon.com
+641,2024,Paychex,paychex.com
+642,2024,Hasbro,hasbro.com
+643,2024,Sentry Insurance Group,sentry.com
+644,2024,Ares Management,aresmgmt.com
+645,2024,Lennox International,lennox.com
+646,2024,Peabody Energy,peabodyenergy.com
+647,2024,Kemper,kemper.com
+648,2024,Nexstar Media Group,nexstar.tv
+649,2024,TelevisaUnivision,televisaunivision.com
+650,2024,Tempur Sealy International,tempursealy.com
+651,2024,TriNet Group,trinet.com
+652,2024,Worthington Enterprises,worthingtonenterprises.com
+653,2024,Maximus,maximus.com
+654,2024,Compass,compass.com
+655,2024,Brink's,brinks.com
+656,2024,Kelly Services,kellyservices.com
+657,2024,Navient,navient.com
+658,2024,Puget Energy,pugetenergy.com
+659,2024,AMC Entertainment Holdings,amctheatres.com
+660,2024,Encompass Health,encompasshealth.com
+661,2024,Skyworks Solutions,skyworksinc.com
+662,2024,Timken,timken.com
+663,2024,Liberty Energy,libertyenergy.com
+664,2024,Marriott Vacations Worldwide,marriottvacationsworldwide.com
+665,2024,Leggett & Platt,leggett.com
+666,2024,Big Lots,biglots.com
+667,2024,Weis Markets,weismarkets.com
+668,2024,Pinnacle West Capital,pinnaclewest.com
+669,2024,EPAM Systems,epam.com
+670,2024,Antero Resources,anteroresources.com
+671,2024,Bloomin' Brands,bloominbrands.com
+672,2024,MDU Resources Group,mdu.com
+673,2024,MDC Holdings,mdcholdings.com
+674,2024,Texas Roadhouse,texasroadhouse.com
+675,2024,Mercury General,mercuryinsurance.com
+676,2024,Fortune Brands Innovations,fbin.com
+677,2024,Zions Bancorp.,zionsbancorporation.com
+678,2024,JELD-WEN Holding,jeld-wen.com
+679,2024,Snap,snap.com
+680,2024,Zebra Technologies,zebra.com
+681,2024,Agilon Health,agilonhealth.com
+682,2024,Toro,thetorocompany.com
+683,2024,Zoom Video Communications,zoom.com
+684,2024,Tetra Tech,tetratech.com
+685,2024,Public Storage,publicstorage.com
+686,2024,Illumina,illumina.com
+687,2024,Ventas,ventasreit.com
+688,2024,FMC,fmc.com
+689,2024,ArcBest,arcb.com
+690,2024,Domino's Pizza,dominos.com
+691,2024,ASGN,asgn.com
+692,2024,Rivian Automotive,rivian.com
+693,2024,Elanco Animal Health,elanco.com
+694,2024,Graham Holdings,ghco.com
+695,2024,Floor & Decor Holdings,flooranddecor.com
+696,2024,Applied Industrial Technologies,applied.com
+697,2024,PriceSmart,pricesmart.com
+698,2024,Lyft,lyft.com
+699,2024,Ciena,ciena.com
+700,2024,IAC,iac.com
+701,2024,Country Financial,countryfinancial.com
+702,2024,Western Union,westernunion.com
+703,2024,Flowserve,flowserve.com
+704,2024,Western Alliance Bancorp.,westernalliancebancorporation.com
+705,2024,Option Care Health,optioncarehealth.com
+706,2024,SiteOne Landscape Supply,siteone.com
+707,2024,Topgolf Callaway Brands,topgolfcallawaybrands.com
+708,2024,eXp World Holdings,expworldholdings.com
+709,2024,Abercrombie & Fitch,abercrombie.com
+710,2024,Atmos Energy,atmosenergy.com
+711,2024,Catalent,catalent.com
+712,2024,Brown & Brown,bbinsurance.com
+713,2024,GoDaddy,godaddy.com
+714,2024,American Water Works,amwater.com
+715,2024,Selective Insurance Group,selective.com
+716,2024,Brown-Forman,brown-forman.com
+717,2024,Advantage Solutions,advantagesolutions.net
+718,2024,ResMed,resmed.com
+719,2024,Splunk,splunk.com
+720,2024,Plexus,plexus.com
+721,2024,Hub Group,hubgroup.com
+722,2024,Lincoln Electric Holdings,lincolnelectric.com
+723,2024,NCR Atleos,ncratleos.com
+724,2024,Calumet,calumetspecialty.com
+725,2024,Dycom Industries,dycomind.com
+726,2024,Valmont Industries,valmont.com
+727,2024,ATI,atimaterials.com
+728,2024,Twilio,twilio.com
+729,2024,CNO Financial Group,cnoinc.com
+730,2024,Patterson-UTI Energy,patenergy.com
+731,2024,Brinker International,brinker.com
+732,2024,Charles River Laboratories International,criver.com
+733,2024,Hyster-Yale,hyster-yale.com
+734,2024,Brighthouse Financial,brighthousefinancial.com
+735,2024,Service Corp. International,sci-corp.com
+736,2024,CrossAmerica Partners,crossamericapartners.com
+737,2024,Cadence,cadence.com
+738,2024,MillerKnoll,millerknoll.com
+739,2024,Realty Income,realtyincome.com
+740,2024,Middleby,middleby.com
+741,2024,M/I Homes,mihomes.com
+742,2024,Hologic,hologic.com
+743,2024,Alliant Energy,alliantenergy.com
+744,2024,Generac Holdings,generac.com
+745,2024,MSC Industrial Direct,mscdirect.com
+746,2024,Rocket Companies,rocketcompanies.com
+747,2024,Upbound Group,upbound.com
+748,2024,East West Bancorp,eastwestbank.com
+749,2024,Hilton Grand Vacations,hgv.com
+750,2024,Grocery Outlet Holding,groceryoutlet.com
+751,2024,Dentsply Sirona,dentsplysirona.com
+752,2024,V2X,gov2x.com
+753,2024,Crocs,crocs.com
+754,2024,Spectrum Brands Holdings,spectrumbrands.com
+755,2024,Visteon,visteon.com
+756,2024,Acuity Brands,acuitybrands.com
+757,2024,Greenbrier,gbrx.com
+758,2024,Webster Financial,websterbank.com
+759,2024,Cabot,cabotcorp.com
+760,2024,RXO,rxo.com
+761,2024,Chord Energy,chordenergy.com
+762,2024,Popular,popular.com
+763,2024,Garrett Motion,garrettmotion.com
+764,2024,Tutor Perini,tutorperini.com
+765,2024,Copart,copart.com
+766,2024,Toast,toasttab.com
+767,2024,Align Technology,aligntech.com
+768,2024,A.O. Smith,aosmith.com
+769,2024,TransUnion,transunion.com
+770,2024,NCR Voyix,ncrvoyix.com
+771,2024,Akamai Technologies,akamai.com
+772,2024,Trimble,trimble.com
+773,2024,Medical Mutual of Ohio,medmutual.com
+774,2024,AMN Healthcare Services,amnhealthcare.com
+775,2024,Mettler-Toledo International,mt.com
+776,2024,ScanSource,scansource.com
+777,2024,LCI Industries,lci1.com
+778,2024,Cboe Global Markets,cboe.com
+779,2024,Diebold Nixdorf,dieboldnixdorf.com
+780,2024,ChampionX,championx.com
+781,2024,Corpay,fleetcor.com
+782,2024,iHeartMedia,iheartmedia.com
+783,2024,Travel + Leisure,travelandleisureco.com
+784,2024,Dream Finders Homes,dreamfindershomes.com
+785,2024,Boyd Gaming,boydgaming.com
+786,2024,NLV Financial,nationallife.com
+787,2024,Ensign Group,ensigngroup.net
+788,2024,Sally Beauty Holdings,sallybeautyholdings.com
+789,2024,Conduent,conduent.com
+790,2024,Sylvamo,sylvamo.com
+791,2024,Tri Pointe Homes,tripointehomes.com
+792,2024,EnerSys,enersys.com
+793,2024,Incyte,incyte.com
+794,2024,Century Communities,centurycommunities.com
+795,2024,Rithm Capital,rithmcap.com
+796,2024,Euronet Worldwide,euronetworldwide.com
+797,2024,Hawaiian Electric Industries,hei.com
+798,2024,DraftKings,draftkings.com
+799,2024,IDEXX Laboratories,idexx.com
+800,2024,MYR Group,myrgroup.com
+801,2024,Deckers Outdoor,deckers.com
+802,2024,DexCom,dexcom.com
+803,2024,MKS Instruments,mks.com
+804,2024,VICI Properties,viciproperties.com
+805,2024,Cooper Cos.,coopercos.com
+806,2024,Frontier Group Holdings,flyfrontier.com
+807,2024,Qorvo,qorvo.com
+808,2024,Five Below,fivebelow.com
+809,2024,TreeHouse Foods,treehousefoods.com
+810,2024,Scotts Miracle-Gro,scotts.com
+811,2024,Atlassian,atlassian.com
+812,2024,Entegris,entegris.com
+813,2024,Atkore,atkore.com
+814,2024,H.B. Fuller,hbfuller.com
+815,2024,Granite Construction,graniteconstruction.com
+816,2024,Winnebago Industries,winnebagoind.com
+817,2024,FTI Consulting,fticonsulting.com
+818,2024,AptarGroup,aptar.com
+819,2024,Columbia Sportswear,columbia.com
+820,2024,Roku,roku.com
+821,2024,Civitas Resources,civitasresources.com
+822,2024,H&R Block,hrblock.com
+823,2024,Alpha Metallurgical Resources,alphametresources.com
+824,2024,Patrick Industries,patrickind.com
+825,2024,Murphy Oil,murphyoilcorp.com
+826,2024,Synovus Financial,synovus.com
+827,2024,Cracker Barrel Old Country Store,crackerbarrel.com
+828,2024,Cheesecake Factory,thecheesecakefactory.com
+829,2024,CNX Resources,cnx.com
+830,2024,Chefs' Warehouse,chefswarehouse.com
+831,2024,Donaldson,donaldson.com
+832,2024,Mueller Industries,muellerindustries.com
+833,2024,MRC Global,mrcglobal.com
+834,2024,Chart Industries,chartindustries.com
+835,2024,Alight,alight.com
+836,2024,Vishay Intertechnology,vishay.com
+837,2024,Range Resources,rangeresources.com
+838,2024,Valley National Bancorp,valley.com
+839,2024,Match Group,mtch.com
+840,2024,Gen Digital,gendigital.com
+841,2024,Wintrust Financial,wintrust.com
+842,2024,Moog,moog.com
+843,2024,First Solar,firstsolar.com
+844,2024,Central Garden & Pet,central.com
+845,2024,Green Plains,gpreinc.com
+846,2024,Werner Enterprises,werner.com
+847,2024,AppLovin,applovin.com
+848,2024,ITT,itt.com
+849,2024,Herc Holdings,hercrentals.com
+850,2024,Gray Television,gray.tv
+851,2024,IDEX,idexcorp.com
+852,2024,Boston Properties,bxp.com
+853,2024,Pitney Bowes,pitneybowes.com
+854,2024,Steelcase,steelcase.com
+855,2024,Sun Communities,suninc.com
+856,2024,AdaptHealth,adapthealth.com
+857,2024,Vertex Energy,vertexenergy.com
+858,2024,Genesis Energy,genesisenergy.com
+859,2024,Jackson Financial,jackson.com
+860,2024,FirstCash Holdings,firstcash.com
+861,2024,Cal-Maine Foods,calmainefoods.com
+862,2024,Arch Resources,archrsc.com
+863,2024,Avient,avient.com
+864,2024,Cano Health,canohealth.com
+865,2024,BlueLinx Holdings,bluelinxco.com
+866,2024,Sinclair,sbgi.net
+867,2024,BOK Financial,bokf.com
+868,2024,Permian Resources,permianres.com
+869,2024,PACS Group,pacs.com
+870,2024,Coinbase Global,coinbase.com
+871,2024,Western Midstream Partners,westernmidstream.com
+872,2024,Federated Mutual Insurance,federatedinsurance.com
+873,2024,G-III Apparel Group,giii.com
+874,2024,Vontier,vontier.com
+875,2024,Matson,matson.com
+876,2024,Kirby,kirbycorp.com
+877,2024,Kaiser Aluminum,kaiseraluminum.com
+878,2024,Vista Outdoor,vistaoutdoor.com
+879,2024,Designer Brands,designerbrands.com
+880,2024,Rollins,rollins.com
+881,2024,Advanced Drainage Systems,adspipe.com
+882,2024,Cinemark Holdings,cinemark.com
+883,2024,CrowdStrike,crowdstrike.com
+884,2024,Pinterest,pinterestinc.com
+885,2024,Instacart,instacart.com
+886,2024,Hillenbrand,hillenbrand.com
+887,2024,Allison Transmission Holdings,allisontransmission.com
+888,2024,RH,rh.com
+889,2024,Brookdale Senior Living,brookdale.com
+890,2024,QuidelOrtho,quidelortho.com
+891,2024,Trinity Industries,trin.net
+892,2024,Teleflex,teleflex.com
+893,2024,HEICO,heico.com
+894,2024,Bruker,bruker.com
+895,2024,Carlyle Group,carlyle.com
+896,2024,Energizer Holdings,energizerholdings.com
+897,2024,Quad/Graphics,quad.com
+898,2024,Rackspace Technology,rackspace.com
+899,2024,Waters,waters.com
+900,2024,West Pharmaceutical Services,westpharma.com
+901,2024,Carter's,carters.com
+902,2024,NeueHealth,neuehealth.com
+903,2024,SkyWest,skywest.com
+904,2024,Acadia Healthcare,acadiahealthcare.com
+905,2024,Revvity,revvity.com
+906,2024,Portland General Electric,portlandgeneral.com
+907,2024,Woodward,woodward.com
+908,2024,TEGNA,tegna.com
+909,2024,Sabre,sabre.com
+910,2024,Light & Wonder,lnw.com
+911,2024,Vail Resorts,vailresorts.com
+912,2024,Radius Recycling,radiusrecycling.com
+913,2024,PennyMac Financial Services,pennymacfinancial.com
+914,2024,Saia,saia.com
+915,2024,Equity Residential,equityapartments.com
+916,2024,Helmerich & Payne,hpinc.com
+917,2024,Korn Ferry,kornferry.com
+918,2024,PC Connection,connection.com
+919,2024,Curtiss-Wright,curtisswright.com
+920,2024,SLM,salliemae.com
+921,2024,Benchmark Electronics,bench.com
+922,2024,American National Group,american-equity.com
+923,2024,Pure Storage,purestorage.com
+924,2024,Knife River,kniferiver.com
+925,2024,Caleres,caleres.com
+926,2024,BrightView Holdings,brightview.com
+927,2024,Cooper-Standard Holdings,cooperstandard.com
+928,2024,Primerica,primerica.com
+929,2024,F5,f5.com
+930,2024,Matador Resources,matadorresources.com
+931,2024,Snowflake,snowflake.com
+932,2024,Viasat,viasat.com
+933,2024,California Resources,crc.com
+934,2024,Peloton Interactive,onepeloton.com
+935,2024,Roblox,roblox.com
+936,2024,Installed Building Products,installedbuildingproducts.com
+937,2024,First National of Nebraska,fnni.com
+938,2024,Guess,guess.com
+939,2024,ESAB,esabcorporation.com
+940,2024,Amica Mutual Insurance,amica.com
+941,2024,AvalonBay Communities,avalonbay.com
+942,2024,DocuSign,docusign.com
+943,2024,Titan Machinery,titanmachinery.com
+944,2024,ModivCare,modivcare.com
+945,2024,Hovnanian Enterprises,khov.com
+946,2024,Etsy,etsy.com
+947,2024,Adams Resources & Energy,adamsresources.com
+948,2024,Surgery Partners,surgerypartners.com
+949,2024,Columbia Banking System,columbiabankingsystem.com
+950,2024,Verisk,verisk.com
+951,2024,MasterBrand,masterbrand.com
+952,2024,Hawaiian Holdings,hawaiianairlines.com
+953,2024,AMC Networks,amcnetworks.com
+954,2024,SBA Communications,sbasite.com
+955,2024,Americold Realty Trust,americold.com
+956,2024,NewMarket,newmarket.com
+957,2024,Park Hotels & Resorts,pkhotelsandresorts.com
+958,2024,Alexandria Real Estate Equities,are.com
+959,2024,Griffon,griffon.com
+960,2024,Air Lease,airleasecorp.com
+961,2024,UL Solutions,ul.com
+962,2024,Teradyne,teradyne.com
+963,2024,OGE Energy,ogeenergy.com
+964,2024,Bio-Rad Laboratories,bio-rad.com
+965,2024,Spire,spireenergy.com
+966,2024,Gannett,gannett.com
+967,2024,Stericycle,stericycle.com
+968,2024,Cullen/Frost Bankers,frostbank.com
+969,2024,Extra Space Storage,extraspace.com
+970,2024,REV Group,revgroup.com
+971,2024,ProFrac Holding,pfholdingscorp.com
+972,2024,Nordson,nordson.com
+973,2024,Summit Materials,summit-materials.com
+974,2024,Valvoline,valvoline.com
+975,2024,Kontoor Brands,kontoorbrands.com
+976,2024,Skyline Champion,skylinechampion.com
+977,2024,Teladoc Health,teladochealth.com
+978,2024,Louisiana-Pacific,lpcorp.com
+979,2024,Universal,universalcorp.com
+980,2024,Consol Energy,consolenergy.com
+981,2024,Encore Wire,encorewire.com
+982,2024,Playtika Holding,playtika.com
+983,2024,Alliance Resource Partners,arlp.com
+984,2024,Envista Holdings,envistaco.com
+985,2024,Shift4 Payments,shift4.com
+986,2024,Talen Energy,talenenergy.com
+987,2024,Carpenter Technology,carpentertechnology.com
+988,2024,WEX,wexinc.com
+989,2024,Old National Bancorp,oldnational.com
+990,2024,AGNC Investment,agnc.com
+991,2024,Wabash National,onewabash.com
+992,2024,MSCI,msci.com
+993,2024,Stagwell,stagwellglobal.com
+994,2024,Mativ Holdings,mativ.com
+995,2024,Belden,belden.com
+996,2024,Allegiant Travel,allegiant.com
+997,2024,Dropbox,dropbox.com
+998,2024,Exact Sciences,exactsciences.com
+999,2024,BWX Technologies,bwxt.com
+1000,2024,Clear Channel Outdoor Hldgs.,clearchanneloutdoor.com
+10,2022,AmerisourceBergen,amerisourcebergen.com
+111,2022,World Fuel Services,wfscorp.com
+202,2022,Tenneco,tenneco.com
+205,2022,DISH Network,dish.com
+258,2022,Kellogg,kelloggcompany.com
+261,2022,Reliance Steel & Aluminum,rsac.com
+318,2022,Alleghany,alleghany.com
+344,2022,DCP Midstream,dcpmidstream.com
+369,2022,Univar Solutions,univarsolutions.com
+381,2022,Bed Bath & Beyond,bedbathandbeyond.com
+396,2022,Activision Blizzard,activisionblizzard.com
+424,2022,Zillow Group,zillowgroup.com
+444,2022,Fortune Brands Home & Security,fbhs.com
+452,2022,Arconic,arconic.com
+461,2022,TravelCenters of America,ta-petro.com
+466,2022,NCR,ncr.com
+477,2022,Veritiv,veritivcorp.com
+524,2022,SVB Financial Group,svb.com
+539,2022,Cerner,cerner.com
+575,2022,First Republic Bank,firstrepublic.com
+584,2022,Syneos Health,syneoshealth.com
+591,2022,Yellow,myyellow.com
+597,2022,Twitter,twitter.com
+600,2022,PerkinElmer,perkinelmer.com
+610,2022,TPG,tpg.com
+613,2022,R.R. Donnelley & Sons,rrd.com
+623,2022,Sanderson Farms,sandersonfarms.com
+642,2022,Rent-A-Center,rentacenter.com
+643,2022,Covetrus,https:
+644,2022,Crestwood Equity Partners,crestwoodlp.com
+648,2022,Amerco,amerco.com
+659,2022,Mattress Firm Group,mattressfirm.com
+687,2022,Atlas Air Worldwide Holdings,atlasairworldwide.com
+688,2022,Bright Health Group,brighthealthcare.com
+700,2022,loanDepot,loandepot.com
+708,2022,Enovis,enovis.com
+710,2022,Meritor,meritor.com
+732,2022,Resolute Forest Products,resolutefp.com
+751,2022,Sprague Resources,spragueenergy.com
+767,2022,Crane Holdings,craneco.com
+774,2022,Franchise Group,franchisegrp.com
+777,2022,Mr. Cooper Group,mrcoopergroup.com
+783,2022,Evercore,evercore.com
+784,2022,Stewart Information Services,stewart.com
+789,2022,Renewable Energy Group,regi.com
+797,2022,Citrix Systems,citrix.com
+805,2022,Vroom,vroom.com
+806,2022,Worthington Industries,worthingtonindustries.com
+808,2022,Xilinx,xilinx.com
+815,2022,Change Healthcare,changehealthcare.com
+823,2022,LGI Homes,lgihomes.com
+827,2022,Hill-Rom Holdings,hillrom.com
+839,2022,Avaya Holdings,avaya.com
+840,2022,UWM Holdings,uwm.com
+854,2022,Newmark Group,nmrk.com
+859,2022,Magellan Midstream Partners,magellanlp.com
+866,2022,Univision Communciations,https:
+867,2022,Annaly Capital Management,annaly.com
+872,2022,Virtu Financial,virtu.com
+874,2022,Zynga,zynga.com
+878,2022,Mutual of America Life Insurance,mutualofamerica.com
+883,2022,Overstock.com,overstock.com
+890,2022,Schnitzer Steel Industries,schnitzersteel.com
+896,2022,McAfee,mcafee.com
+897,2022,Nu Skin Enterprises,nuskin.com
+899,2022,PROG Holdings,progleasing.com
+903,2022,Maxim Integrated Products,maximintegrated.com
+905,2022,SM Energy,sm-energy.com
+914,2022,WeWork,wework.com
+915,2022,ManTech International,mantech.com
+917,2022,NortonLifeLock,nortonlifelock.com
+925,2022,Knights of Columbus,kofc.org
+931,2022,Genesco,genesco.com
+933,2022,Joann,joann.com
+934,2022,Wolverine World Wide,wolverineworldwide.com
+936,2022,Affiliated Managers Group,amg.com
+941,2022,Element Solutions,elementsolutionsinc.com
+948,2022,Ohio National Mutual,ohionational.com
+949,2022,Stepan,stepan.com
+950,2022,Valhi,valhi.net
+955,2022,Olympic Steel,olysteel.com
+956,2022,Signature Bank,signatureny.com
+962,2022,E.W. Scripps,scripps.com
+963,2022,TTEC Holdings,ttec.com
+966,2022,GEO Group,geogroup.com
+969,2022,Kar Auction Services,karglobal.com
+970,2022,TTM Technologies,ttm.com
+977,2022,LHC Group,lhcgroup.com
+978,2022,Amedisys,amedisys.com
+979,2022,Century Aluminum,centuryaluminum.com
+981,2022,Aerojet Rocketdyne Holdings,aerojetrocketdyne.com
+982,2022,Sleep Number,sleepnumber.com
+983,2022,HNI,hnicorp.com
+985,2022,TrueBlue,trueblue.com
+986,2022,Party City Holdco,partycity.com
+987,2022,Dun & Bradstreet Holdings,dnb.com
+989,2022,New Jersey Resources,njresources.com
+990,2022,Acushnet Holdings,acushnetholdingscorp.com
+991,2022,Harsco,harsco.com
+992,2022,Beazer Homes USA,beazer.com
+993,2022,Chemed,chemed.com
+996,2022,Vizio Holding,vizio.com
+997,2022,1-800-Flowers.com,1800flowers.com
+998,2022,Cowen,cowen.com
+999,2022,Ashland,ashland.com

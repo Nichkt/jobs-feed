@@ -1,0 +1,1110 @@
+rank,list_year,name,readable,system,address,note
+9999,extra,Kaiser Permanente,yes,careers_page,www.kaiserpermanentejobs.org,
+9999,extra,Toyota,yes,phenom,careers.toyota.com,
+9999,extra,Mayo Clinic,yes,careers_page,jobs.mayoclinic.org,
+9999,extra,GE Aerospace,yes,phenom,careers.geaerospace.com,
+9999,extra,General Dynamics IT,yes,careers_page,www.gdit.com,
+9999,extra,T-Mobile,yes,careers_page,careers.t-mobile.com,
+1,2024,Walmart,yes,smartrecruiters,Walmart30,
+2,2024,Amazon,yes,amazon,amazon,
+3,2024,Apple,yes,apple,apple,
+4,2024,UnitedHealth Group,yes,careers_page,careers.unitedhealthgroup.com,
+5,2024,Berkshire Hathaway,yes,careers_page,jobs.bnsf.com,
+6,2024,CVS Health,yes,phenom,jobs.cvshealth.com,
+7,2024,Exxon Mobil,yes,successfactors,jobs.exxonmobil.com,
+8,2024,Google (Alphabet),yes,google,google,
+9,2024,McKesson,yes,smartrecruiters,mckesson4,
+10,2024,Cencora,yes,phenom,careers.cencora.com,
+11,2024,Costco Wholesale,no,,https://www.costco.com/f/-/careers,No job list found that can be read
+12,2024,JPMorgan Chase,no,,https://www.jpmorganchase.com/careers,"The site refuses automated reading, or its rules ask not to"
+13,2024,Microsoft,yes,eightfold,apply.careers.microsoft.com/microsoft.com,
+14,2024,Cardinal Health,no,,https://jobs.cardinalhealth.com,"Uses Workday, which refuses automated reading"
+15,2024,Chevron,yes,careers_page,careers.chevron.com,
+16,2024,Cigna,yes,phenom,jobs.thecignagroup.com,
+17,2024,Ford Motor,yes,oracle + eightfold,efds.fa.em5.oraclecloud.com/CX_1 + ford.eightfold.ai/ford.com,
+18,2024,Bank of America,yes,careers_page,careers.bankofamerica.com,
+19,2024,General Motors,no,,https://search-careers.gm.com/en/,"Uses Workday, which refuses automated reading"
+20,2024,Elevance Health,yes,careers_page,careers.elevancehealth.com,
+21,2024,Citigroup,yes,eightfold,citi.eightfold.ai/citi.com,
+22,2024,Centene,no,,https://www.centene.com/who-we-are/one-centeam/attracting-top-talent.html,"Uses Workday, which refuses automated reading"
+23,2024,Home Depot,yes,careers_page,careers.homedepot.com,
+24,2024,Marathon Petroleum,no,,https://www.marathonpetroleum.com,"The site refuses automated reading, or its rules ask not to"
+25,2024,Kroger,yes,oracle,eluq.fa.us2.oraclecloud.com/CX_1,
+26,2024,Phillips 66,yes,successfactors,careers.phillips66.com,
+27,2024,Fannie Mae,no,,https://www.fanniemae.com,"Uses Workday, which refuses automated reading"
+28,2024,Walgreens,yes,careers_page,jobs.walgreens.com,
+29,2024,Valero Energy,no,,https://www.valero.com,"The site refuses automated reading, or its rules ask not to"
+30,2024,Meta (Facebook),no,,https://www.metacareers.com/jobsearch/,No job list found that can be read
+31,2024,Verizon,no,,https://www.verizon.com,"The site refuses automated reading, or its rules ask not to"
+32,2024,AT&T,yes,careers_page,www.att.jobs,
+33,2024,Comcast,yes,careers_page,jobs.comcast.com,
+34,2024,Wells Fargo,yes,careers_page,www.wellsfargojobs.com,
+35,2024,Goldman Sachs Group,no,,https://www.goldmansachs.com/careers,"The site refuses automated reading, or its rules ask not to"
+36,2024,Freddie Mac,yes,phenom,careers.freddiemac.com,
+37,2024,Target,yes,careers_page,corporate.target.com,
+38,2024,Humana,yes,phenom,careers.humana.com,
+39,2024,State Farm Insurance,no,,https://www.statefarm.com/careers,No job list found that can be read
+40,2024,Tesla,no,,https://www.tesla.com,"The site refuses automated reading, or its rules ask not to"
+41,2024,Morgan Stanley,yes,eightfold,morganstanley.eightfold.ai/morganstanley.com,
+42,2024,Johnson & Johnson,yes,careers_page,www.careers.jnj.com,
+43,2024,Archer Daniels Midland,no,,https://www.adm.com/en-us/culture-and-careers/,"The site refuses automated reading, or its rules ask not to"
+44,2024,PepsiCo,no,,https://www.pepsico.com/en/careers,"The site refuses automated reading, or its rules ask not to"
+45,2024,UPS,yes,phenom,www.jobs-ups.com,
+46,2024,FedEx,yes,careers_page,careers.fedex.com,
+47,2024,Walt Disney,yes,phenom,join.disneycareers.com,
+48,2024,Dell Technologies,no,,https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers,No job list found that can be read
+49,2024,Lowe's,yes,phenom,talent.lowes.com,
+50,2024,Procter & Gamble,yes,phenom,www.pgcareers.com,
+51,2024,Energy Transfer,no,,https://www.energytransfer.com,"The site refuses automated reading, or its rules ask not to"
+52,2024,Boeing,yes,careers_page,jobs.boeing.com,
+53,2024,Albertsons,yes,oracle,eofd.fa.us6.oraclecloud.com/CX_1001,
+54,2024,Sysco,yes,careers_page,careers.sysco.com,
+55,2024,RTX,yes,phenom,careers.rtx.com,
+56,2024,General Electric,yes,phenom,careers.geaerospace.com,Shares a site with GE Aerospace
+57,2024,Lockheed Martin,yes,eightfold,lockheedmartin.eightfold.ai/lockheedmartin.com,
+58,2024,American Express,no,,https://careers.americanexpress.com/en/sites/CX_1,No job list found that can be read
+59,2024,Caterpillar,no,,https://www.caterpillar.com,"The site refuses automated reading, or its rules ask not to"
+60,2024,MetLife,yes,avature,www.metlifecareers.com/en_US/ml,
+61,2024,HCA Healthcare,no,,https://www.hcahealthcare.com,"The site refuses automated reading, or its rules ask not to"
+62,2024,Progressive,no,,https://www.progressive.com,"The site refuses automated reading, or its rules ask not to"
+63,2024,IBM,no,,https://www.ibm.com/careers,No job list found that can be read
+64,2024,Deere,yes,eightfold,johndeere.eightfold.ai/johndeere.com,
+65,2024,Nvidia,yes,eightfold,nvidia.eightfold.ai/nvidia.com,
+66,2024,StoneX Group,no,,https://www.stonex.com,"The site refuses automated reading, or its rules ask not to"
+67,2024,Merck,yes,phenom,jobs.merck.com,
+68,2024,ConocoPhillips,no,,https://careers.conocophillips.com,"Uses Workday, which refuses automated reading"
+69,2024,Pfizer,yes,careers_page,pfizer.jobs,
+70,2024,Delta Air Lines,no,,https://www.delta.com,No job list found that can be read
+71,2024,TD Synnex,yes,phenom,careers.tdsynnex.com,
+72,2024,Publix Super Markets,no,,https://jobs.publix.com,"The site refuses automated reading, or its rules ask not to"
+73,2024,Allstate,no,,https://www.allstatecorporation.com/careers.aspx,"Uses Workday, which refuses automated reading"
+74,2024,Cisco,yes,phenom,careers.cisco.com,
+75,2024,Nationwide,yes,careers_page,careers.nationwide.com,
+76,2024,Charter (Spectrum),yes,careers_page,jobs.spectrum.com,
+77,2024,AbbVie,yes,smartrecruiters,AbbVie,
+78,2024,New York Life Insurance,yes,successfactors,jobs.newyorklife.com,
+79,2024,Intel,no,,https://www.intel.com/content/www/us/en/jobs/life-at-intel.html,"Uses Workday, which refuses automated reading"
+80,2024,TJX,yes,phenom,jobs.tjx.com,
+81,2024,Prudential Financial,no,,https://jobs.prudential.com,"Uses Workday, which refuses automated reading"
+82,2024,HP,yes,eightfold,hp.eightfold.ai/hp.com,
+83,2024,United Airlines,yes,phenom,careers.united.com,
+84,2024,Performance Food Group,no,,https://www.pfgc.com/Careers/,No job list found that can be read
+85,2024,Tyson Foods,no,,https://www.tysonfoods.com/careers,"Uses Workday, which refuses automated reading"
+86,2024,American Airlines Group,no,,https://jobs.aa.com,"The site refuses automated reading, or its rules ask not to"
+87,2024,Liberty Mutual Insurance Group,no,,https://www.libertymutualgroup.com/about-lm/careers/overview,No job list found that can be read
+88,2024,Nike,yes,careers_page,careers.nike.com,
+89,2024,Oracle,yes,oracle,eeho.fa.us2.oraclecloud.com/jobsearch,
+90,2024,Enterprise Products Partners,no,,https://www.enterpriseproducts.com/careers/,No job list found that can be read
+91,2024,Capital One,yes,careers_page,www.capitalonecareers.com,
+92,2024,Plains GP,no,,https://www.plains.com/careers/,"Uses Workday, which refuses automated reading"
+93,2024,World Kinect,no,,https://www.worldfuel.com/careers/,"Uses Workday, which refuses automated reading"
+94,2024,AIG,no,,https://www.aig.com/home/careers,"Uses Workday, which refuses automated reading"
+95,2024,Coca-Cola,no,,https://www.coca-colacompany.com/careers/job-search/systemjobs,"Uses Workday, which refuses automated reading"
+96,2024,TIAA,yes,careers_page,careers.tiaa.org,
+97,2024,CHS,yes,successfactors,careers.chsinc.com,
+98,2024,Bristol-Myers Squibb,yes,eightfold,bms.eightfold.ai/bms.com,
+99,2024,Dow,no,,https://jobs.dow.com,"Uses Workday, which refuses automated reading"
+100,2024,Best Buy,yes,smartrecruiters,bestbuy2,
+101,2024,Thermo Fisher Scientific,yes,phenom,jobs.thermofisher.com,
+102,2024,Massachusetts Mutual Life Insurance,yes,careers_page,careers.massmutual.com,
+103,2024,USAA,no,,https://www.usaa.com,"Uses Workday, which refuses automated reading"
+104,2024,General Dynamics,yes,careers_page,www.gd.com,
+105,2024,Travelers,no,,https://careers.travelers.com,"Uses Workday, which refuses automated reading"
+106,2024,Warner Bros. Discovery,yes,phenom,careers.wbd.com,
+107,2024,U.S. Bank,yes,phenom,careers.usbank.com,
+108,2024,Abbott,yes,phenom,www.jobs.abbott,
+109,2024,Northrop Grumman,yes,eightfold,ngc.eightfold.ai/ngc.com,
+110,2024,Northwestern Mutual,yes,smartrecruiters,northwesternmutual,
+111,2024,Dollar General,yes,oracle,ibxwjb.fa.ocs.oraclecloud.com/CX_1,
+112,2024,PBF Energy,no,,https://www.pbfenergy.com,"The site refuses automated reading, or its rules ask not to"
+113,2024,Uber Technologies,no,,https://ubercareers.com,No job list found that can be read
+114,2024,Honeywell International,yes,oracle,ibqbjb.fa.ocs.oraclecloud.com/CX_1,
+115,2024,Mondelez International,yes,phenom,recruiting.mdlz.com,
+116,2024,Starbucks,yes,eightfold,starbucks.eightfold.ai/starbucks.com,
+117,2024,Qualcomm,yes,eightfold,qualcomm.eightfold.ai/qualcomm.com,
+118,2024,Broadcom,no,,https://www.broadcom.com/company/careers,"Uses Workday, which refuses automated reading"
+119,2024,US Foods,yes,phenom,careers.usfoods.com,
+120,2024,D.R. Horton,yes,taleo,drhorton.taleo.net/2/101430233,
+121,2024,Philip Morris International,yes,phenom,join.pmicareers.com,
+122,2024,Paccar,yes,successfactors,jobs.paccar.com,
+123,2024,Salesforce,yes,careers_page,salesforce.wd12.myworkdayjobs.com/External_Career_Site,
+124,2024,Nucor,yes,successfactors,jobs.nucor.com,
+125,2024,Jabil,no,,https://careers.jabil.com,"Uses Workday, which refuses automated reading"
+126,2024,Lennar,yes,careers_page,careers.lennar.com,
+127,2024,Eli Lilly,yes,phenom,careers.lilly.com,
+128,2024,Molina Healthcare,yes,oracle,hckd.fa.us2.oraclecloud.com/CX_1,
+129,2024,Cummins,yes,oracle,fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,
+130,2024,BNY,yes,oracle,eofe.fa.us2.oraclecloud.com/BNY-Careers,
+131,2024,Netflix,yes,careers_page,explore.jobs.netflix.net,
+132,2024,Truist,yes,phenom,careers.truist.com,
+133,2024,Arrow Electronics,yes,phenom,careers.arrow.com,
+134,2024,3M,yes,careers_page,careers.3m.com,
+135,2024,Visa,no,,https://corporate.visa.com/en/careers.html,"Uses Workday, which refuses automated reading"
+136,2024,Apollo Global Management,no,,https://www.apollo.com/careers,"Uses Workday, which refuses automated reading"
+137,2024,HF Sinclair,yes,successfactors,careers.hfsinclair.com,
+138,2024,CBRE Group,no,,https://www.cbre.com,"The site refuses automated reading, or its rules ask not to"
+139,2024,PNC Financial Services Group,yes,phenom,careers.pnc.com,
+140,2024,Lithia Motors,no,,https://careers.lithiadriveway.com,No job list found that can be read
+141,2024,CarMax,yes,careers_page,careers.carmax.com,
+142,2024,Paramount Global,yes,careers_page,careers.paramount.com,
+143,2024,Dollar Tree,yes,phenom,careers.dollartree.com,
+144,2024,United Natural Foods,yes,careers_page,jobs.unfi.com,
+145,2024,PayPal,no,,https://www.paypal.com,"The site refuses automated reading, or its rules ask not to"
+146,2024,Penske Automotive Group,yes,oracle,fa-euyk-saasfaprod1.fa.ocs.oraclecloud.com/PenskeCareers,
+147,2024,Hewlett Packard Enterprise,yes,phenom,careers.hpe.com,
+148,2024,Duke Energy,no,,https://www.duke-energy.com/our-company/careers,"Uses Workday, which refuses automated reading"
+149,2024,Occidental Petroleum,no,,https://www.oxy.com/careers/explore-careers,"Uses Workday, which refuses automated reading"
+150,2024,NRG Energy,yes,successfactors,careers.nrgenergy.com,
+151,2024,Amgen,yes,careers_page,careers.amgen.com,
+152,2024,NextEra Energy,yes,successfactors,jobs.nexteraenergy.com,
+153,2024,Danaher,yes,phenom,jobs.danaher.com,
+154,2024,Gilead Sciences,no,,https://gilead.wd1.myworkdayjobs.com/gileadcareers,"Uses Workday, which refuses automated reading"
+155,2024,AutoNation,yes,phenom,careers.autonation.com,
+156,2024,Kraft Heinz,yes,eightfold,jobs.kraftheinz.com/kraftheinz.com,
+157,2024,Avnet,no,,https://www.avnet.com,"Uses Workday, which refuses automated reading"
+158,2024,Applied Materials,yes,careers_page,jobs.appliedmaterials.com,
+159,2024,Southwest Airlines,yes,phenom,careers.southwestair.com,
+160,2024,Charles Schwab,yes,careers_page,www.schwabjobs.com,
+161,2024,Baker Hughes,yes,phenom,careers.bakerhughes.com,
+162,2024,McDonald's,yes,successfactors,jobs.mcdonalds.com,
+163,2024,Southern Company,yes,oracle,emje.fa.us6.oraclecloud.com/SouthernCompanyJobs,
+164,2024,Mastercard,yes,phenom,careers.mastercard.com,
+165,2024,Constellation Energy,no,,https://constellationcareers.com/,"The site refuses automated reading, or its rules ask not to"
+166,2024,The Hartford,no,,https://www.thehartford.com,No job list found that can be read
+167,2024,PG&E,yes,successfactors,careers.pge.com,
+168,2024,Coupang,yes,greenhouse,coupang,
+169,2024,EOG Resources,no,,https://careers.eogresources.com/process_jobsearch.asp,No job list found that can be read
+170,2024,Union Pacific,yes,successfactors,up.jobs,
+171,2024,Rite Aid,no,,https://www.riteaid.com,No job list found that can be read
+172,2024,Macy's,yes,oracle,ebwh.fa.us2.oraclecloud.com/CX_1,
+173,2024,Marriott,yes,oracle,ejwl.fa.us2.oraclecloud.com/CX,
+174,2024,Lear,yes,successfactors,jobs.lear.com,
+175,2024,Genuine Parts,yes,careers_page,jobs.genpt.com,
+176,2024,Sherwin-Williams,yes,oracle,ejhp.fa.us6.oraclecloud.com/CX_2,
+177,2024,Halliburton,yes,successfactors,jobs.halliburton.com,
+178,2024,Freeport-McMoRan,yes,careers_page,jobs.fcx.com,
+179,2024,Live Nation Entertainment,no,,https://www.livenationentertainment.com,"The site refuses automated reading, or its rules ask not to"
+180,2024,Marsh & McLennan,yes,phenom,careers.marsh.com,
+181,2024,Advanced Micro Devices,no,,https://www.amd.com,No job list found that can be read
+182,2024,First Citizens BancShares,no,,https://www.firstcitizens.com/about-us/careers,No job list found that can be read
+183,2024,WESCO International,no,,https://www.wesco.com,"The site refuses automated reading, or its rules ask not to"
+184,2024,Carrier Global,yes,careers_page,jobs.carrier.com,
+185,2024,Cleveland-Cliffs,no,,https://careers.clevelandcliffs.com,No job list found that can be read
+186,2024,Block,no,,https://block.xyz/careers/jobs,No job list found that can be read
+187,2024,Exelon,no,,https://www.exeloncareers.com,"The site refuses automated reading, or its rules ask not to"
+188,2024,KKR,yes,greenhouse,stage,
+189,2024,CDW,no,,https://www.cdw.com,"Uses Workday, which refuses automated reading"
+190,2024,Booking,no,,https://careers.booking.com,"The site refuses automated reading, or its rules ask not to"
+191,2024,Synchrony,yes,careers_page,www.synchronycareers.com,
+192,2024,Quanta Services,no,,https://www.quantaservices.com/careers,No job list found that can be read
+193,2024,Jones Lang LaSalle,no,,https://www.jll.com/en-us/careers,"Uses Workday, which refuses automated reading"
+194,2024,Discover Financial Services,yes,careers_page,www.capitalonecareers.com,Shares a site with Capital One
+195,2024,Tenet Healthcare,yes,oracle,eodr.fa.us2.oraclecloud.com/CX_1,
+196,2024,Altria Group,yes,careers_page,careers.altria.com,
+197,2024,Stryker,yes,careers_page,careers.stryker.com,
+198,2024,Kimberly-Clark,no,,https://www.kimberly-clark.com,"Uses Workday, which refuses automated reading"
+199,2024,Waste Management,yes,oracle,emcm.fa.us2.oraclecloud.com/WMCareers,
+200,2024,Cheniere Energy,yes,oracle,hcgi.fa.us2.oraclecloud.com/CX_2,
+201,2024,Ross Stores,yes,careers_page,careers.rossstores.com,
+202,2024,WestRock,no,,https://www.smurfitwestrock.com/careers/jobs,"The site refuses automated reading, or its rules ask not to"
+203,2024,General Mills,no,,https://www.careers.generalmills.com/,"Uses Workday, which refuses automated reading"
+204,2024,Goodyear Tire & Rubber,no,,https://www.goodyear.com,"Uses Workday, which refuses automated reading"
+205,2024,BJ's Wholesale Club,no,,https://careers.bjs.com,"Uses Workday, which refuses automated reading"
+206,2024,GE HealthCare Technologies,yes,phenom,careers.gehealthcare.com,
+207,2024,Colgate-Palmolive,no,,https://jobs.colgate.com/go/View-All-Jobs/8506400/,No job list found that can be read
+208,2024,Whirlpool,yes,eightfold,whirlpool.eightfold.ai/whirlpool.com,
+209,2024,L3Harris Technologies,yes,careers_page,careers.l3harris.com,
+210,2024,Adobe,yes,phenom,careers.adobe.com,
+211,2024,Becton Dickinson,yes,smartrecruiters,bectondickinson2,
+212,2024,Pioneer Natural Resources,no,,https://careers.pioneernaturalresources.com,"The site refuses automated reading, or its rules ask not to"
+213,2024,Cognizant Technology Solutions,no,,https://www.cognizant.com,"The site refuses automated reading, or its rules ask not to"
+214,2024,Murphy USA,no,,https://jobs.murphyusa.com/murphyusa/jobs,No job list found that can be read
+215,2024,Fiserv,yes,phenom,careers.fiserv.com,
+216,2024,Parker-Hannifin,no,,https://www.phstock.com,"The site refuses automated reading, or its rules ask not to"
+217,2024,American Electric Power,no,,https://www.aep.com/careers/positions/,"Uses Workday, which refuses automated reading"
+218,2024,International Paper,yes,oracle,iazbqy.fa.ocs.oraclecloud.com/CX_1,
+219,2024,ManpowerGroup,no,,https://www.manpowergroup.com,"The site refuses automated reading, or its rules ask not to"
+220,2024,Aramark,yes,careers_page,aramarkcareers.com,
+221,2024,Steel Dynamics,no,,https://www.steeldynamics.com/careersnew/,No job list found that can be read
+222,2024,Aflac,yes,successfactors,careers.aflac.com,
+223,2024,Reinsurance Group of America,yes,phenom,www.rgarecareers.com,
+224,2024,Emerson Electric,no,,https://www.emerson.com,"The site refuses automated reading, or its rules ask not to"
+225,2024,State Street,yes,phenom,careers.statestreet.com,
+226,2024,PPG Industries,yes,phenom,careers.ppg.com,
+227,2024,United States Steel,no,,https://www.ussteel.com/careers/careers-in-steel,"The site refuses automated reading, or its rules ask not to"
+228,2024,Automatic Data Processing,no,,https://www.adp.com/resources/articles-and-insights/articles/t/the-new-generation-of-workforce-management,No job list found that can be read
+229,2024,Group 1 Automotive,no,,https://www.group1auto.com,"The site refuses automated reading, or its rules ask not to"
+230,2024,Dominion Energy,yes,successfactors,careers.dominionenergy.com,
+231,2024,BlackRock,yes,careers_page,careers.blackrock.com,
+232,2024,Oneok,no,,https://www.oneok.com/careers,"Uses Workday, which refuses automated reading"
+233,2024,C.H. Robinson Worldwide,no,,https://www.chrobinson.com/en-us/about-us/careers/,"Uses Workday, which refuses automated reading"
+234,2024,Texas Instruments,no,,https://careers.ti.com/en/sites/CX,No job list found that can be read
+235,2024,Kohl's,yes,phenom,careers.kohls.com,
+236,2024,AutoZone,yes,oracle,egud.fa.us2.oraclecloud.com/CX_1,
+237,2024,Lam Research,yes,careers_page,careers.lamresearch.com,
+238,2024,Corteva,no,,https://www.corteva.com,"Uses Workday, which refuses automated reading"
+239,2024,Kiewit,yes,successfactors + successfactors,jobs.allcraftjobs.com + kiewitcareers.kiewit.com,
+240,2024,Builders FirstSource,no,,https://jobs.dayforcehcm.com/en-US/builders/CANDIDATEPORTAL,No job list found that can be read
+241,2024,Kyndryl,no,,https://www.kyndryl.com/us/en/careers,"Uses Workday, which refuses automated reading"
+242,2024,EchoStar,yes,careers_page,echostar.directapply.one,
+243,2024,American Family Insurance Group,yes,careers_page,careers.amfam.com,
+244,2024,Delek US,yes,successfactors,jobs.delekus.com,
+245,2024,Land O'Lakes,yes,phenom,careers.landolakesinc.com,
+246,2024,Sempra,no,,https://www.sempra.com/careers,No job list found that can be read
+247,2024,Global Partners,yes,careers_page,careers.globalp.com,
+248,2024,Grainger,yes,successfactors,jobs.grainger.com,
+249,2024,Jacobs Solutions,yes,careers_page,jacobs.jobs,
+250,2024,Edison International,no,,https://www.edisoncareers.com,No job list found that can be read
+251,2024,MGM Resorts,no,,https://www.mgmresorts.com,"The site refuses automated reading, or its rules ask not to"
+252,2024,Guardian Life,no,,https://www.guardianlife.com,"The site refuses automated reading, or its rules ask not to"
+253,2024,Illinois Tool Works,yes,phenom,careers.itw.com,
+254,2024,Ameriprise Financial,no,,https://www.ameriprise.com/careers,"Uses Workday, which refuses automated reading"
+255,2024,PulteGroup,no,,https://www.pultegroupinc.com,"The site refuses automated reading, or its rules ask not to"
+256,2024,Targa Resources,no,,https://www.targaresources.com,"The site refuses automated reading, or its rules ask not to"
+257,2024,Ally Financial,no,,https://www.ally.com/about/careers/,"Uses Workday, which refuses automated reading"
+258,2024,BorgWarner,no,,https://www.borgwarner.com/careers,"Uses Workday, which refuses automated reading"
+259,2024,Estée Lauder,yes,careers_page,careers.elcompanies.com,
+260,2024,Loews,no,,https://www.loews.com,"The site refuses automated reading, or its rules ask not to"
+261,2024,O'Reilly Automotive,yes,phenom,careers.oreillyauto.com,
+262,2024,Markel Group,no,,https://www.markel.com/about-us/careers,"Uses Workday, which refuses automated reading"
+263,2024,Stanley Black & Decker,no,,https://www.stanleyblackanddecker.com,"The site refuses automated reading, or its rules ask not to"
+264,2024,Micron Technology,yes,eightfold,micron.eightfold.ai/micron.com,
+265,2024,Fluor,yes,eightfold,fluor.eightfold.ai/fluor.com,
+266,2024,Leidos,yes,careers_page,careers.leidos.com,
+267,2024,Viatris,no,,https://www.viatris.com/en/careers,"Uses Workday, which refuses automated reading"
+268,2024,Kinder Morgan,no,,https://www.kindermorgan.com/Careers/Home,"The site refuses automated reading, or its rules ask not to"
+269,2024,Ecolab,yes,phenom,jobs.ecolab.com,
+270,2024,Baxter International,yes,careers_page,jobs.baxter.com,
+271,2024,Devon Energy,no,,https://www.devonenergy.com/careers,"Uses Workday, which refuses automated reading"
+272,2024,Kellanova,yes,successfactors,jobs.kellanova.com,
+273,2024,Farmers Insurance Exchange,no,,https://www.farmers.com,No job list found that can be read
+274,2024,Casey's General Stores,no,,https://www.caseys.com,"The site refuses automated reading, or its rules ask not to"
+275,2024,IQVIA,no,,https://jobs.iqvia.com/en,"Uses Workday, which refuses automated reading"
+276,2024,Republic Services,yes,phenom,jobs.republicservices.com,
+277,2024,Fox,no,,https://www.foxcareers.com,"Uses Workday, which refuses automated reading"
+278,2024,Gap,no,,https://www.gapinc.com/en-us/careers,"Uses Workday, which refuses automated reading"
+279,2024,Keurig Dr Pepper,yes,eightfold,kdrp.eightfold.ai/kdrp.com,
+280,2024,Reliance,no,,https://www.reliance.com,"The site refuses automated reading, or its rules ask not to"
+281,2024,Asbury Automotive Group,no,,https://www.asburyauto.com,"The site refuses automated reading, or its rules ask not to"
+282,2024,Pacific Life,yes,phenom,careers.pacificlife.com,
+283,2024,Vistra,yes,phenom,jobs.vistra.com,
+284,2024,Western & Southern Financial Group,no,,https://www.westernsouthern.com/careers,"The site refuses automated reading, or its rules ask not to"
+285,2024,Andersons,no,,https://www.andersonsinc.com/careers/,"Uses Workday, which refuses automated reading"
+286,2024,Nordstrom,yes,careers_page,careers.nordstrom.com,
+287,2024,Omnicom Group,no,,https://www.omnicomgroup.com,"The site refuses automated reading, or its rules ask not to"
+288,2024,Fidelity National Information Services,yes,phenom,careers.fisglobal.com,
+289,2024,Consolidated Edison,yes,oracle,ejcu.fa.us6.oraclecloud.com/CX_1033,
+290,2024,CSX,yes,oracle,fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/CSXCareers,
+291,2024,AECOM,yes,smartrecruiters,aecom2,
+292,2024,Lumen Technologies,no,,https://jobs.lumen.com/global/en/,No job list found that can be read
+293,2024,Tractor Supply,yes,successfactors,www.tractorsupply.careers,
+294,2024,DXC Technology,no,,https://careers.dxc.com,"Uses Workday, which refuses automated reading"
+295,2024,AGCO,no,,https://careers.agcocorp.com,No job list found that can be read
+296,2024,Sonic Automotive,yes,smartrecruiters,SonicAutomotive,
+297,2024,Intuit,yes,smartrecruiters,intuit2,
+298,2024,United Rentals,no,,https://jobs.unitedrentals.com/,"Uses Workday, which refuses automated reading"
+299,2024,Universal Health Services,no,,https://www.uhs.com,"The site refuses automated reading, or its rules ask not to"
+300,2024,Boston Scientific,yes,successfactors + eightfold,jobs.bostonscientific.com + bostonscientific.eightfold.ai/bostonscientific.com,
+301,2024,Otis Worldwide,no,,https://www.otis.com,"The site refuses automated reading, or its rules ask not to"
+302,2024,Xcel Energy,yes,careers_page,jobs.xcelenergy.com,
+303,2024,Edward Jones,yes,oracle,edwardjones-iaynqy.fa.ocs.oraclecloud.com/CX_1001,
+304,2024,Ball,yes,successfactors,jobs.ball.com,
+305,2024,LKQ,yes,careers_page,www.jobs.lkqcorp.com,
+306,2024,Mutual of Omaha,yes,careers_page,mutualofomaha.wd108.myworkdayjobs.com/External,
+307,2024,Mosaic,no,,https://mosaicco.com/Careers,"Uses Workday, which refuses automated reading"
+308,2024,Textron,yes,careers_page,careers.textron.com,
+309,2024,Labcorp,yes,careers_page,careers.labcorp.com,
+310,2024,Principal Financial,no,,https://www.principal.com,"The site refuses automated reading, or its rules ask not to"
+311,2024,Regeneron Pharmaceuticals,no,,https://www.regeneron.com,"The site refuses automated reading, or its rules ask not to"
+312,2024,Raymond James Financial,no,,https://www.raymondjames.com,No job list found that can be read
+313,2024,Dick's Sporting Goods,yes,careers_page,dickssportinggoods.jobs,
+314,2024,Auto-Owners Insurance,no,,https://www.auto-owners.com/about/career-opportunities,"Uses Workday, which refuses automated reading"
+315,2024,Expedia Group,yes,careers_page,expedia.wd108.myworkdayjobs.com/search,
+316,2024,J.B. Hunt Transport Services,yes,careers_page,jbhunt.wd501.myworkdayjobs.com/Careers,
+317,2024,M&T Bank,no,,https://www.mtb.com/careers,"Uses Workday, which refuses automated reading"
+318,2024,DTE Energy,yes,successfactors,careers.dteenergy.com,
+319,2024,AES,no,,https://www.aes.com/about-us/careers,"Uses Workday, which refuses automated reading"
+320,2024,Berry Global Group,no,,https://www.berryglobal.com,No job list found that can be read
+321,2024,Fifth Third Bancorp,no,,https://www.53.com/careers,No job list found that can be read
+322,2024,Air Products & Chemicals,no,,https://www.airproducts.com,"The site refuses automated reading, or its rules ask not to"
+323,2024,Corning,yes,phenom,careers.corning.com,
+324,2024,EMCOR Group,no,,https://emcorgroup.com/careers,No job list found that can be read
+325,2024,Amphenol,no,,https://www.amphenol.com,"The site refuses automated reading, or its rules ask not to"
+326,2024,Westlake,no,,https://www.westlake.com,"Uses Workday, which refuses automated reading"
+327,2024,DuPont,yes,phenom,careers.dupont.com,
+328,2024,GCI,yes,oracle,edqv.fa.us2.oraclecloud.com/CX,
+329,2024,S&P Global,no,,https://www.spglobalcareers.com,"The site refuses automated reading, or its rules ask not to"
+330,2024,Community Health Systems,yes,oracle,fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,
+331,2024,FirstEnergy,no,,https://careers.firstenergycorp.com,No job list found that can be read
+332,2024,Unum Group,no,,https://www.unumgroup.com/careers,"Uses Workday, which refuses automated reading"
+333,2024,Henry Schein,yes,adp,7f8fb2ab-c91a-4caa-bf00-4eb9eddb83a7,
+334,2024,Western Digital,yes,smartrecruiters,WesternDigital,
+335,2024,Analog Devices,no,,https://www.analog.com,"Uses Workday, which refuses automated reading"
+336,2024,Conagra Brands,yes,phenom,careers.conagrabrands.com,
+337,2024,Citizens Financial Group,yes,oracle,hcgn.fa.us2.oraclecloud.com/CX_1,
+338,2024,Norfolk Southern,yes,careers_page,jobs.nscorp.com,
+339,2024,Entergy,yes,successfactors,jobs.entergy.com,
+340,2024,W.R. Berkley,no,,https://www.berkley.com/about-us/careers,No job list found that can be read
+341,2024,DaVita,yes,phenom,careers.davita.com,
+342,2024,Northern Trust,no,,https://www.northerntrust.com,"The site refuses automated reading, or its rules ask not to"
+343,2024,Hormel Foods,yes,oracle,ekkh.fa.us2.oraclecloud.com/CX_2002,
+344,2024,Crown,yes,careers_page,us-careers.crown.com,
+345,2024,Avis Budget Group,yes,careers_page,www.avisbudgetgroup.jobs,
+346,2024,Wayfair,no,,https://www.aboutwayfair.com/careers,No job list found that can be read
+347,2024,MasTec,no,,https://www.mastec.com/careers,No job list found that can be read
+348,2024,Eversource Energy,yes,careers_page,jobs.eversource.com,
+349,2024,Newmont,yes,phenom,jobs.newmont.com,
+350,2024,Ryder System,yes,careers_page,jobs.ryder.com,
+351,2024,Fidelity National Financial,no,,https://www.fnf.com/careers,"Uses Workday, which refuses automated reading"
+352,2024,Molson Coors Beverage,yes,successfactors + phenom,jobs.molsoncoors.com + careers.molsoncoors.com,
+353,2024,Caesars Entertainment,yes,oracle,edmn.fa.us2.oraclecloud.com/CX_1,
+354,2024,Lincoln National,yes,successfactors,jobs.lincolnfinancial.com,
+355,2024,VF,no,,https://www.vfc.com/careers,"Uses Workday, which refuses automated reading"
+356,2024,International Flavors & Fragrances,no,,https://www.iff.com,"The site refuses automated reading, or its rules ask not to"
+357,2024,Huntington Ingalls Industries,yes,careers_page,jobs.hii-tsd.com,
+358,2024,Advance Auto Parts,yes,phenom,jobs.advanceautoparts.com,
+359,2024,Public Service Enterprise Group,no,,https://jobs.pseg.com,"The site refuses automated reading, or its rules ask not to"
+360,2024,Ulta Beauty,no,,https://careers.ulta.com,"The site refuses automated reading, or its rules ask not to"
+361,2024,Hershey,yes,successfactors,careers.thehersheycompany.com,
+362,2024,Chewy,yes,phenom,careers.chewy.com,
+363,2024,American Tower,no,,https://careers.americantower.com,No job list found that can be read
+364,2024,Mohawk Industries,yes,careers_page,careers.mohawkind.com,
+365,2024,Assurant,no,,https://www.assurant.com,"Uses Workday, which refuses automated reading"
+366,2024,Thor Industries,yes,adp,a4c08bd3-eedf-419a-9fb6-5d2ac8a3bafa,
+367,2024,Graybar Electric,yes,careers_page,graybar.jobs,
+368,2024,Yum China,no,,https://www.yumchina.com/careers,No job list found that can be read
+369,2024,Celanese,no,,https://www.celanese.com/careers,No job list found that can be read
+370,2024,Qurate Retail,no,,https://careers.qvcgrp.com,"Uses Workday, which refuses automated reading"
+371,2024,Williams,no,,https://www.williams.com/careers/,"Uses Workday, which refuses automated reading"
+372,2024,Interpublic Group,no,,https://www.interpublic.com,"The site refuses automated reading, or its rules ask not to"
+373,2024,Ovintiv,no,,https://www.ovintiv.com,"The site refuses automated reading, or its rules ask not to"
+374,2024,Icahn Enterprises,no,,https://www.ielp.com,"The site refuses automated reading, or its rules ask not to"
+375,2024,Huntington Bancshares,no,,https://huntington-careers.com/,No job list found that can be read
+376,2024,Erie Insurance Group,yes,successfactors,jobs.erieinsurance.com,
+377,2024,Carvana,yes,greenhouse,carvana,
+378,2024,Hess,no,,https://hessjobs.com/current-job-openings/,"The site refuses automated reading, or its rules ask not to"
+379,2024,Dana,yes,successfactors,jobs.dana.com,
+380,2024,Alcoa,no,,https://www.alcoa.com/careers/en,"Uses Workday, which refuses automated reading"
+381,2024,Equitable,yes,taleo,equitable.taleo.net/eqh_1/36105020509,
+382,2024,KLA,no,,https://www.kla.com/careers,"Uses Workday, which refuses automated reading"
+383,2024,Darden Restaurants,no,,https://www.darden.com/careers/,No job list found that can be read
+384,2024,Autoliv,no,,https://www.autoliv.com,"The site refuses automated reading, or its rules ask not to"
+385,2024,Alaska Air Group,yes,careers_page,careers.alaskaair.com,
+386,2024,KeyCorp,no,,https://www.key.com,No job list found that can be read
+387,2024,Las Vegas Sands,no,,https://www.sands.com,"The site refuses automated reading, or its rules ask not to"
+388,2024,Owens & Minor,no,,https://www.owens-minor.com,"The site refuses automated reading, or its rules ask not to"
+389,2024,Hilton,yes,oracle,efet.fa.us2.oraclecloud.com/CX_1009,
+390,2024,Ebay,yes,phenom,jobs.ebayinc.com,
+391,2024,Arthur J. Gallagher,no,,https://www.ajg.com/careers,No job list found that can be read
+392,2024,LPL Financial,yes,phenom,career.lpl.com,
+393,2024,Cincinnati Financial,yes,taleo,cinfin.taleo.net/ex/101430233,
+394,2024,Toll Brothers,no,,https://www.tollcareercenter.com/,No job list found that can be read
+395,2024,Motorola Solutions,no,,https://www.motorolasolutions.com/en_us/about/careers.html,"Uses Workday, which refuses automated reading"
+396,2024,Airbnb,yes,greenhouse,airbnb,
+397,2024,Intercontinental Exchange,no,,https://www.ice.com/careers,No job list found that can be read
+398,2024,News Corp.,yes,careers_page,careers.newscorp.com,
+399,2024,Chipotle Mexican Grill,yes,careers_page,jobs.chipotle.com,
+400,2024,Vertex Pharmaceuticals,no,,https://www.vrtx.com,"The site refuses automated reading, or its rules ask not to"
+401,2024,Biogen,no,,https://www.biogen.com/careers.html,"Uses Workday, which refuses automated reading"
+402,2024,GXO Logistics,yes,successfactors,jobs.gxo.com,
+403,2024,SpartanNash,yes,careers_page,careers.cswg.com,
+404,2024,Burlington Stores,yes,careers_page,burlingtonstores.jobs,
+405,2024,Thrivent Financial for Lutherans,no,,https://www.thrivent.com,"The site refuses automated reading, or its rules ask not to"
+406,2024,NVR,no,,https://www.nvrcareers.com/,No job list found that can be read
+407,2024,Owens Corning,yes,successfactors,careers.owenscorning.com,
+407,2024,Wabtec,yes,careers_page,careers.wabtec.com,
+409,2024,Oshkosh,yes,phenom,careers.oshkoshcorp.com,
+410,2024,Global Payments,no,,https://jobs.globalpayments.com,No job list found that can be read
+411,2024,Lululemon athletica,no,,https://www.lululemon.com,No job list found that can be read
+412,2024,Albemarle,yes,eightfold,albemarle.eightfold.ai/albemarle.com,
+413,2024,JetBlue Airways,yes,successfactors,careers.jetblue.com,
+414,2024,Seaboard,no,,https://www.seaboardcorp.com/working-at-seaboard/domestic-careers/,No job list found that can be read
+415,2024,Constellation Brands,no,,https://www.cbrands.com/pages/careers,"Uses Workday, which refuses automated reading"
+416,2024,Graphic Packaging,yes,careers_page,careers.graphicpkg.com,
+417,2024,Hertz Global,no,,https://www.hertz.com/careers/,No job list found that can be read
+418,2024,FM Global,no,,https://www.fmglobal.com,"The site refuses automated reading, or its rules ask not to"
+419,2024,Campbell Soup,no,,https://www.campbellsoupcompany.com,"Uses Workday, which refuses automated reading"
+420,2024,Expeditors Intl. of Washington,no,,https://www.expeditors.com/careers,No job list found that can be read
+421,2024,A-Mark Precious Metals,no,,https://www.amarkcareers.com,No job list found that can be read
+422,2024,Booz Allen Hamilton,no,,https://www.boozallen.com/careers.html,"Uses Workday, which refuses automated reading"
+423,2024,Quest Diagnostics,yes,oracle,hdox.fa.us6.oraclecloud.com/CX_1,
+424,2024,Altice USA,no,,https://www.alticeusa.com,No job list found that can be read
+425,2024,PVH,yes,phenom,careers.pvh.com,
+426,2024,Eastman Chemical,yes,successfactors,jobs.eastman.com,
+427,2024,Insight Enterprises,yes,careers_page,careers.insight.com,
+428,2024,Regions Financial,yes,phenom,careers.regions.com,
+429,2024,Beacon Roofing Supply,no,,https://www.qxo.com/careers,No job list found that can be read
+430,2024,Rockwell Automation,no,,https://www.rockwellautomation.com,"The site refuses automated reading, or its rules ask not to"
+431,2024,Polaris,no,,https://www.polaris.com,"Uses Workday, which refuses automated reading"
+432,2024,ServiceNow,no,,https://servicenow.jobs,No job list found that can be read
+433,2024,Sanmina,no,,https://www.sanmina.com/careers/,"The site refuses automated reading, or its rules ask not to"
+434,2024,UGI,yes,successfactors,careers.ugicorp.com,
+435,2024,WEC Energy Group,yes,careers_page,careers.wecenergygroup.com,
+436,2024,BrightSpring Health Services,yes,careers_page,careers.brightspringhealth.com,
+437,2024,Cintas,yes,successfactors,careers.cintas.com,
+438,2024,Commercial Metals,yes,successfactors,jobs.cmc.com,
+439,2024,Continental Resources,no,,https://www.clr.com,"The site refuses automated reading, or its rules ask not to"
+440,2024,Chesapeake Energy,yes,successfactors,jobs.expandenergy.com,
+441,2024,CenterPoint Energy,yes,successfactors,careers.centerpointenergy.com,
+442,2024,NGL Energy Partners,no,,https://www.nglenergypartners.com/careers-2/open-positions/,"Uses Workday, which refuses automated reading"
+443,2024,DoorDash,no,,https://www.doordash.com,"The site refuses automated reading, or its rules ask not to"
+444,2024,NOV,yes,oracle,egay.fa.us6.oraclecloud.com/CX_2001,
+445,2024,Zoetis,no,,https://www.zoetis.com/join-us,"Uses Workday, which refuses automated reading"
+446,2024,J.M. Smucker,no,,https://www.jmsmucker.com/careers,"Uses Workday, which refuses automated reading"
+447,2024,Microchip Technology,no,,https://www.microchip.com,"The site refuses automated reading, or its rules ask not to"
+448,2024,Dover,no,,https://careers.dover.com,"The site refuses automated reading, or its rules ask not to"
+449,2024,Diamondback Energy,yes,careers_page,diamondbackenergy.wd12.myworkdayjobs.com/dbe,
+450,2024,Avery Dennison,yes,smartrecruiters,AveryDennison,
+451,2024,PPL,no,,https://careers.pplweb.com,No job list found that can be read
+452,2024,ON Semiconductor,yes,oracle,hctz.fa.us2.oraclecloud.com/CX_1001,
+453,2024,ARKO,no,,https://www.arkocorp.com,No job list found that can be read
+454,2024,Par Pacific,yes,careers_page,careers.parpacific.com,
+455,2024,APA,no,,https://apajobs.com/jobs,No job list found that can be read
+456,2024,Equinix,yes,careers_page,careers.equinix.com,
+457,2024,New York Community Bancorp,no,,https://www.mynycb.com,No job list found that can be read
+458,2024,Foot Locker,no,,https://www.footlocker.com,No job list found that can be read
+459,2024,Ingredion,no,,https://www.ingredion.com,"Uses Workday, which refuses automated reading"
+460,2024,Newell Brands,yes,successfactors,jobs.newellbrands.com,
+461,2024,ABM Industries,yes,oracle + lever,eiqg.fa.us2.oraclecloud.com/CX_1001 + ableserve,
+462,2024,Securian Financial Group,yes,careers_page,hq.wd12.myworkdayjobs.com/Securian_External,
+463,2024,Prologis,no,,https://www.prologis.com,"Uses Workday, which refuses automated reading"
+464,2024,Blackstone,no,,https://www.blackstone.com,"Uses Workday, which refuses automated reading"
+465,2024,Skechers U.S.A.,yes,phenom,careers.skechers.com,
+466,2024,Masco,yes,phenom,jobs.masco.com,
+467,2024,Rush Enterprises,no,,https://www.rushenterprises.com/careers,No job list found that can be read
+468,2024,Franklin Resources,no,,https://www.franklinresources.com,No job list found that can be read
+469,2024,ODP,no,,https://www.theodpcorp.com,"The site refuses automated reading, or its rules ask not to"
+470,2024,American Financial Group,no,,https://www.afginc.com,"The site refuses automated reading, or its rules ask not to"
+471,2024,Packaging Corp. of America,no,,https://careers.packagingcorp.com,No job list found that can be read
+472,2024,Vulcan Materials,yes,oracle,vmcfa-prod-iccgjb.fa.ocs.oraclecloud.com/careers,
+473,2024,Interactive Brokers Group,no,,https://www.interactivebrokers.com/en/general/about/careers-splash.php,No job list found that can be read
+474,2024,Williams-Sonoma,yes,oracle,ehac.fa.us6.oraclecloud.com/CX_1,
+475,2024,XPO,yes,successfactors,jobs.xpo.com,
+476,2024,Weyerhaeuser,no,,https://www.weyerhaeuser.com/careers/search-jobs/application-tips/,No job list found that can be read
+477,2024,Genworth Financial,no,,https://www.genworth.com/about-us/building-careers,"Uses Workday, which refuses automated reading"
+478,2024,CMS Energy,no,,https://www.cms.com/careers,No job list found that can be read
+479,2024,Science Applications International,no,,https://www.saic.com,"The site refuses automated reading, or its rules ask not to"
+480,2024,Jefferies Financial Group,yes,oracle,hdid.fa.us2.oraclecloud.com/CX_1,
+481,2024,Bath & Body Works,yes,careers_page,careers.bathandbodyworks.com,
+482,2024,Electronic Arts,no,,https://www.ea.com/careers,No job list found that can be read
+483,2024,Taylor Morrison Home,yes,careers_page,careers.taylormorrison.com,
+484,2024,Zimmer Biomet,yes,phenom,careers.zimmerbiomet.com,
+485,2024,Clorox,no,,https://www.thecloroxcompany.com,"The site refuses automated reading, or its rules ask not to"
+486,2024,Xylem,no,,https://www.xylem.com/en-us/careers/,"Uses Workday, which refuses automated reading"
+487,2024,Voya Financial,no,,https://www.voya.com/about-us/find-career-voya,"Uses Workday, which refuses automated reading"
+488,2024,Fastenal,no,,https://www.fastenal.com,"The site refuses automated reading, or its rules ask not to"
+489,2024,Watsco,no,,https://www.watsco.com,"The site refuses automated reading, or its rules ask not to"
+490,2024,Workday,no,,https://www.workday.com/en-us/ai-agents/hr/talent-acquisition.html,"Uses Workday, which refuses automated reading"
+491,2024,Old Republic International,no,,https://oldrepublic.com/about/careers,No job list found that can be read
+492,2024,RPM International,yes,oracle,hcwx.fa.us2.oraclecloud.com/CX_8,
+493,2024,UFP Industries,no,,https://www.ufpi.com,"The site refuses automated reading, or its rules ask not to"
+494,2024,Ameren,no,,https://www.ameren.com/career,"Uses Workday, which refuses automated reading"
+495,2024,Knight-Swift Transportation,no,,https://www.knight-swift.com,No job list found that can be read
+496,2024,Monster Beverage,no,,https://www.monsterbevcorp.com,"The site refuses automated reading, or its rules ask not to"
+497,2024,Intuitive Surgical,no,,https://www.intuitive.com/careers,No job list found that can be read
+498,2024,Super Micro Computer,yes,successfactors,jobs.supermicro.com,
+499,2024,Concentrix,no,,https://www.concentrix.com/services-solutions/workforce-management/,No job list found that can be read
+500,2024,O-I Glass,no,,https://www.o-i.com,"The site refuses automated reading, or its rules ask not to"
+501,2024,Yum Brands,yes,careers_page,jobs.yum.com,
+502,2024,Domtar,yes,successfactors,jobs.domtar.com,
+503,2024,CommScope,no,,https://jobs.commscope.com/,"The site refuses automated reading, or its rules ask not to"
+504,2024,Post,no,,https://www.postholdings.com,No job list found that can be read
+505,2024,Crown Castle,no,,https://www.crowncastle.com/careers/,"Uses Workday, which refuses automated reading"
+506,2024,Avantor,yes,careers_page,careers.avantorsciences.com,
+507,2024,KBR,yes,phenom,careers.trinzic.com,
+508,2024,Opendoor Technologies,yes,rippling,opendoor,
+509,2024,APi Group,no,,https://www.apigroupcorp.com,"The site refuses automated reading, or its rules ask not to"
+510,2024,EQT,yes,greenhouse,eqtcorporation,
+511,2024,EnLink Midstream,no,,https://www.enlink.com,No job list found that can be read
+512,2024,Palo Alto Networks,yes,careers_page,jobs.paloaltonetworks.com,
+513,2024,Xerox,yes,avature,xerox.avature.net/en_US/careers,
+514,2024,Ingersoll Rand,yes,successfactors,careers.irco.com,
+515,2024,Dillard's,no,,https://careers.dillards.com/Careers/,No job list found that can be read
+516,2024,Martin Marietta Materials,no,,https://www.martinmarietta.com/careers,"Uses Workday, which refuses automated reading"
+517,2024,Vertiv,no,,https://www.vertiv.com,"The site refuses automated reading, or its rules ask not to"
+518,2024,Moderna,no,,https://www.modernatx.com/careers/life-at-moderna,"Uses Workday, which refuses automated reading"
+519,2024,Boise Cascade,no,,https://www.bc.com,"The site refuses automated reading, or its rules ask not to"
+520,2024,Sprouts Farmers Market,yes,phenom,jobs.sprouts.com,
+521,2024,Agilent Technologies,no,,https://careers.agilent.com,"Uses Workday, which refuses automated reading"
+521,2024,Olin,yes,careers_page,olin.wd108.myworkdayjobs.com/Careers,
+523,2024,Darling Ingredients,yes,oracle,ekgz.fa.us6.oraclecloud.com/DarlingII,
+524,2024,Sonoco Products,no,,https://www.sonoco.com/careers,"Uses Workday, which refuses automated reading"
+525,2024,CACI International,yes,careers_page,caci.jobs,
+526,2024,Core & Main,yes,careers_page,careers.coreandmain.com,
+527,2024,Marathon Oil,no,,https://careers.conocophillips.com,"Uses Workday, which refuses automated reading"
+528,2024,Hyatt Hotels,no,,https://www.hyatt.com,"The site refuses automated reading, or its rules ask not to"
+529,2024,Select Medical,no,,https://www.selectmedicalholdings.com,"The site refuses automated reading, or its rules ask not to"
+530,2024,McCormick,yes,successfactors,careers.mccormick.com,
+531,2024,Tapestry,yes,careers_page,tapestry.wd108.myworkdayjobs.com/Tapestry_Careers,
+532,2024,Coca-Cola Consolidated,no,,https://careers.cokeconsolidated.com,No job list found that can be read
+533,2024,Howmet Aerospace,yes,oracle,fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,
+534,2024,Welltower,no,,https://www.welltower.com,"The site refuses automated reading, or its rules ask not to"
+535,2024,CF Industries,no,,https://careers.cfindustries.com,"Uses Workday, which refuses automated reading"
+536,2024,Ametek,yes,successfactors,jobs.ametek.com,
+537,2024,TransDigm Group,no,,https://www.transdigm.com,"The site refuses automated reading, or its rules ask not to"
+538,2024,Wynn Resorts,no,,https://www.wynnresorts.com/careers,No job list found that can be read
+539,2024,Southwestern Energy,yes,successfactors,jobs.expandenergy.com,Shares a site with Chesapeake Energy
+540,2024,Amkor Technology,no,,https://amkor.com/careers/,No job list found that can be read
+541,2024,Insperity,yes,avature,insperity.avature.net/en_US/careers,
+542,2024,Patterson,yes,careers_page,jobs.pattersoncompanies.com,
+543,2024,T. Rowe Price,no,,https://www.troweprice.com/en/us/careers,"Uses Workday, which refuses automated reading"
+544,2024,Ralph Lauren,no,,https://www.ralphlauren.com,No job list found that can be read
+545,2024,KB Home,no,,https://www.kbhome.com/careers,No job list found that can be read
+546,2024,Brunswick,no,,https://www.brunswick.com/careers/search-jobs,"Uses Workday, which refuses automated reading"
+547,2024,Robert Half,yes,phenom,careers.roberthalf.com,
+548,2024,PENN Entertainment,no,,https://www.pennentertainment.com,"The site refuses automated reading, or its rules ask not to"
+549,2024,NetApp,yes,successfactors + eightfold,jobs.netapp.com + netapp.eightfold.ai/netapp.com,
+550,2024,Organon,yes,phenom,jobs.organon.com,
+551,2024,Petco Health and Wellness,yes,careers_page,careers.petco.com,
+552,2024,Regal Rexnord,no,,https://www.regalrexnord.com,"Uses Workday, which refuses automated reading"
+553,2024,Resideo Technologies,yes,oracle,ehtl.fa.us6.oraclecloud.com/CX,
+554,2024,Camping World,yes,careers_page,www.campingworldjobs.com,
+555,2024,Huntsman,no,,https://www.huntsman.com/careers,"Uses Workday, which refuses automated reading"
+556,2024,Victoria's Secret,no,,https://careers.victoriassecret.com/en/,"The site refuses automated reading, or its rules ask not to"
+557,2024,Levi Strauss,no,,https://www.levistrauss.com,"The site refuses automated reading, or its rules ask not to"
+558,2024,Roper Technologies,no,,https://www.ropertech.com,"The site refuses automated reading, or its rules ask not to"
+559,2024,Academy Sports and Outdoors,yes,phenom,careers.academy.com,
+560,2024,Meritage Homes,no,,https://www.meritagehomes.com,No job list found that can be read
+561,2024,American Axle & Manufacturing,no,,https://careers.dauch.com/en,"Uses Workday, which refuses automated reading"
+562,2024,Fortive,no,,https://www.fortive.com,"The site refuses automated reading, or its rules ask not to"
+563,2024,Nasdaq,no,,https://www.nasdaq.com,"Uses Workday, which refuses automated reading"
+564,2024,Broadridge Financial Solutions,no,,https://www.broadridge.com,"Uses Workday, which refuses automated reading"
+565,2024,Spirit AeroSystems,yes,careers_page,jobs.boeing.com,Shares a site with Boeing
+566,2024,Warner Music Group,no,,https://www.wmg.com,"The site refuses automated reading, or its rules ask not to"
+567,2024,Chemours,no,,https://www.chemours.com,"The site refuses automated reading, or its rules ask not to"
+568,2024,ADT,no,,https://jobs.adt.com,No job list found that can be read
+569,2024,Edwards Lifesciences,no,,https://www.edwards.com/careers/jobsearch,"Uses Workday, which refuses automated reading"
+570,2024,First American Financial,yes,phenom,careers.firstam.com,
+571,2024,Hanover Insurance Group,no,,https://www.hanover.com,"The site refuses automated reading, or its rules ask not to"
+572,2024,Silgan,no,,https://www.silganholdings.com,"Uses Workday, which refuses automated reading"
+573,2024,Endeavor Group,no,,https://www.endeavorco.com,No job list found that can be read
+574,2024,Moody's,yes,careers_page,careers.moodys.com,
+575,2024,Coterra Energy,no,,https://www.coterra.com,No job list found that can be read
+576,2024,Gartner,no,,https://www.gartner.com,"Uses Workday, which refuses automated reading"
+577,2024,Under Armour,yes,careers_page,careers.underarmour.com,
+578,2024,Ingles Markets,no,,https://www.ingles-markets.com,No job list found that can be read
+579,2024,Church & Dwight,no,,https://jobs.churchdwight.com,"Uses Workday, which refuses automated reading"
+580,2024,Old Dominion Freight Line,no,,https://www.odfl.com/us/en/careers.html,"Uses Workday, which refuses automated reading"
+581,2024,U-Haul,no,,https://jobs.uhaul.com,"Uses Workday, which refuses automated reading"
+582,2024,Oscar Health,no,,https://www.hioscar.com/about/careers,No job list found that can be read
+583,2024,Arista Networks,yes,smartrecruiters,aristanetworks,
+584,2024,Synopsys,yes,careers_page,careers.synopsys.com,
+585,2024,Harley-Davidson,yes,successfactors,jobs.harley-davidson.com,
+586,2024,Frontier Communications,yes,careers_page,careers.frontier.com,
+587,2024,Primoris Services,yes,careers_page,prim.wd108.myworkdayjobs.com/Primoris,
+588,2024,Carlisle,no,,https://www.carlisle.com,"The site refuses automated reading, or its rules ask not to"
+589,2024,Simon Property Group,no,,https://www.simon.com,No job list found that can be read
+590,2024,Hanesbrands,no,,https://gildancorp.com/en/careers/,No job list found that can be read
+591,2024,Anywhere Real Estate,no,,https://anywherejobs.com/current-job-openings/,No job list found that can be read
+592,2024,Teledyne Technologies,no,,https://www.teledyne.com/careers,No job list found that can be read
+593,2024,CME Group,no,,https://www.cmegroup.com,No job list found that can be read
+594,2024,Juniper Networks,no,,https://www.juniper.net,"The site refuses automated reading, or its rules ask not to"
+595,2024,Coty,yes,careers_page,careers.coty.com,
+596,2024,Pool,no,,https://www.poolcorp.com,"The site refuses automated reading, or its rules ask not to"
+597,2024,Evergy,no,,https://www.evergy.com/careers/careers-and-internships,No job list found that can be read
+598,2024,Marvell Technology,no,,https://www.marvell.com,"The site refuses automated reading, or its rules ask not to"
+599,2024,NiSource,no,,https://www.nisource.com/careers,"Uses Workday, which refuses automated reading"
+600,2024,SS&C Technologies,no,,https://www.ssctech.com/careers/join-ssc,"Uses Workday, which refuses automated reading"
+601,2024,Schneider National,yes,taleo,schneider.taleo.net/7/16160134377,
+602,2024,Autodesk,no,,https://www.autodesk.com,"Uses Workday, which refuses automated reading"
+603,2024,Sealed Air,yes,careers_page,careers.sealedair.com,
+604,2024,Iron Mountain,yes,careers_page,ironmountain.jobs,
+605,2024,Digital Realty Trust,no,,https://www.digitalrealty.com,No job list found that can be read
+606,2024,Keysight Technologies,no,,https://www.keysight.com,"The site refuses automated reading, or its rules ask not to"
+607,2024,Globe Life,no,,https://careers.globelifeinsurance.com,"Uses Workday, which refuses automated reading"
+608,2024,Parsons,no,,https://jobs.parsons.com,"Uses Workday, which refuses automated reading"
+609,2024,Mattel,yes,smartrecruiters,mattelinc,
+610,2024,Southwest Gas,yes,oracle,ebtw.fa.us2.oraclecloud.com/CX_1,
+611,2024,CUNA Mutual Group,no,,https://www.trustage.com/about-us/careers-internships,"Uses Workday, which refuses automated reading"
+612,2024,Clean Harbors,yes,oracle,epyc.fa.us2.oraclecloud.com/CLH-US,
+613,2024,Cornerstone Building Brands,yes,smartrecruiters,cornerstonebuildingbrandscareers,
+614,2024,Hubbell,yes,successfactors,careers.hubbell.com,
+615,2024,Spirit Airlines,no,,https://www.spirit.com,No job list found that can be read
+616,2024,Lamb Weston,yes,careers_page,careers.lambweston.com,
+617,2024,Take-Two Interactive Software,yes,greenhouse,t2earlycareers,
+618,2024,GMS,no,,https://www.gms.com/careers,"Uses Workday, which refuses automated reading"
+619,2024,Penn Mutual Life Insurance,no,,https://www.pennmutual.com/careers/overview,"Uses Workday, which refuses automated reading"
+620,2024,Landstar System,no,,https://www.landstar.com/corporate-information/careers/,No job list found that can be read
+621,2024,Host Hotels & Resorts,no,,https://www.hosthotels.com/Our-Company/Careers,"Uses Workday, which refuses automated reading"
+622,2024,Fortinet,yes,oracle,edel.fa.us2.oraclecloud.com/CX_2001,
+623,2024,OneMain,yes,careers_page,jobs.onemainfinancial.com,
+624,2024,GameStop,no,,https://www.gamestop.com/careers,"The site refuses automated reading, or its rules ask not to"
+625,2024,Equifax,no,,https://www.equifax.com/about-equifax/culture-careers/,No job list found that can be read
+626,2024,American Eagle Outfitters,yes,oracle,hcml.fa.us2.oraclecloud.com/AEO-Careers,
+627,2024,Comerica,no,,https://www.comerica.com,No job list found that can be read
+628,2024,Greif,no,,https://www.greif.com,"Uses Workday, which refuses automated reading"
+629,2024,Comfort Systems USA,no,,https://comfortsystemsusa.com/careers/,"Uses Workday, which refuses automated reading"
+630,2024,TopBuild,no,,https://www.topbuild.com,"The site refuses automated reading, or its rules ask not to"
+631,2024,Bread Financial,yes,phenom,careers.breadfinancial.com,
+632,2024,Coherent,yes,oracle,hcwp.fa.us2.oraclecloud.com/CX_1,
+633,2024,Telephone & Data Systems,no,,https://www.tdsinc.com,"The site refuses automated reading, or its rules ask not to"
+634,2024,Stifel Financial,yes,smartrecruiters,stifel,
+635,2024,Urban Outfitters,no,,https://www.urbn.com/work-with-us,No job list found that can be read
+636,2024,Terex,no,,https://www.terex.com/careers,"Uses Workday, which refuses automated reading"
+637,2024,Ryerson,yes,careers_page,careers.ryerson.com,
+638,2024,Snap-on,no,,https://www.snapon.com/EN/Careers,No job list found that can be read
+639,2024,Flowers Foods,yes,successfactors,careers.flowersfoods.com,
+640,2024,First Horizon,no,,https://www.firsthorizon.com,"The site refuses automated reading, or its rules ask not to"
+641,2024,Paychex,no,,https://www.paychex.com/business-insurance/employment-practices-liability-insurance,No job list found that can be read
+642,2024,Hasbro,yes,greenhouse,hasbro,
+643,2024,Sentry Insurance Group,no,,https://jobs.sentry.com,"Uses Workday, which refuses automated reading"
+644,2024,Ares Management,no,,https://www.aresmgmt.com,"The site refuses automated reading, or its rules ask not to"
+645,2024,Lennox International,no,,https://www.lennox.com/careers/,No job list found that can be read
+646,2024,Peabody Energy,yes,successfactors,jobs.peabodyenergy.com,
+647,2024,Kemper,no,,https://careers.kemper.com,"Uses Workday, which refuses automated reading"
+648,2024,Nexstar Media Group,no,,https://www.nexstar.tv/careers/,"Uses Workday, which refuses automated reading"
+649,2024,TelevisaUnivision,no,,https://corporate.televisaunivision.com/careers/,"Uses Workday, which refuses automated reading"
+650,2024,Tempur Sealy International,no,,https://www.tempursealy.com/careers/,"Uses Workday, which refuses automated reading"
+651,2024,TriNet Group,yes,oracle,fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/cx_1,
+652,2024,Worthington Enterprises,yes,oracle,fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001,
+653,2024,Maximus,yes,avature,maximus.avature.net/careers,
+654,2024,Compass,no,,https://www.compass.com/careers/,"The site refuses automated reading, or its rules ask not to"
+655,2024,Brink's,yes,careers_page,brinks-careers.com,
+656,2024,Kelly Services,yes,careers_page,www.mykelly.com,
+657,2024,Navient,no,,https://www.navient.com/careers/,"Uses Workday, which refuses automated reading"
+658,2024,Puget Energy,no,,https://www.pugetenergy.com,No job list found that can be read
+659,2024,AMC Entertainment,yes,careers_page,careers.amctheatres.com,
+660,2024,Encompass Health,yes,careers_page,careers.encompasshealth.com,
+661,2024,Skyworks Solutions,no,,https://careers.skyworksinc.com,No job list found that can be read
+662,2024,Timken,yes,successfactors,careers.timken.com,
+663,2024,Liberty Energy,no,,https://libertyjobs.com/find-jobs.php,No job list found that can be read
+664,2024,Marriott Vacations Worldwide,yes,phenom,careers.marriottvacationsworldwide.com,
+665,2024,Leggett & Platt,yes,successfactors,careers.leggett.com,
+666,2024,Big Lots,no,,https://www.biglots.com,"The site refuses automated reading, or its rules ask not to"
+667,2024,Weis Markets,yes,careers_page,weis.wd108.myworkdayjobs.com/Careers,
+668,2024,Pinnacle West Capital,yes,careers_page,careers.aps.com,
+669,2024,EPAM Systems,yes,careers_page,careers.epam.com,
+670,2024,Antero Resources,yes,adp,be841b2c-7fe9-4b77-bda5-63263ad0f62b,
+671,2024,Bloomin' Brands,yes,careers_page,jobs.bloominbrands.com,
+672,2024,MDU Resources Group,no,,https://www.mdu.com/careers/open-positions/,No job list found that can be read
+673,2024,MDC,no,,https://www.mdcholdings.com,No job list found that can be read
+674,2024,Texas Roadhouse,no,,https://www.texasroadhouse.com,"The site refuses automated reading, or its rules ask not to"
+675,2024,Mercury General,no,,https://www.mercuryinsurance.com/about/careers-jobs/,No job list found that can be read
+676,2024,Fortune Brands Innovations,no,,https://careers.fbin.com,No job list found that can be read
+677,2024,Zions Bancorp.,no,,https://careers.zionsbancorporation.com,No job list found that can be read
+678,2024,JELD-WEN,yes,successfactors,jobs.jeld-wen.com,
+679,2024,Snap,no,,https://careers.snap.com,"Uses Workday, which refuses automated reading"
+680,2024,Zebra Technologies,yes,careers_page,zebra.wd501.myworkdayjobs.com/Zebra_careers,
+681,2024,Agilon Health,no,,https://www.agilonhealth.com,"The site refuses automated reading, or its rules ask not to"
+682,2024,Toro,yes,careers_page,jobs.thetorocompany.com,
+683,2024,Zoom Video Communications,yes,careers_page,www.careers.zoom.us,
+684,2024,Tetra Tech,no,,https://www.tetratech.com,"The site refuses automated reading, or its rules ask not to"
+685,2024,Public Storage,yes,smartrecruiters,PublicStorage,
+686,2024,Illumina,no,,https://www.illumina.com/company/careers.html,"Uses Workday, which refuses automated reading"
+687,2024,Ventas,yes,careers_page,ventas.wd503.myworkdayjobs.com/ventas_careers,
+688,2024,FMC,yes,careers_page,fmc.wd12.myworkdayjobs.com/FMC,
+689,2024,ArcBest,no,,https://careers.arcb.com,No job list found that can be read
+690,2024,Domino's Pizza,no,,https://www.dominos.com,"The site refuses automated reading, or its rules ask not to"
+691,2024,ASGN,no,,https://www.asgn.com,No job list found that can be read
+692,2024,Rivian Automotive,no,,https://www.rivian.com,"The site refuses automated reading, or its rules ask not to"
+693,2024,Elanco Animal Health,no,,https://www.elanco.com/us/careers,"Uses Workday, which refuses automated reading"
+694,2024,Graham,no,,https://www.grahamjobs.com/2026/06/03/april-job-openings-rise-while-hiring-and-separations-decline/,No job list found that can be read
+695,2024,Floor & Decor,yes,phenom,careers.flooranddecor.com,
+696,2024,Applied Industrial Technologies,yes,phenom,jobs.applied.com,
+697,2024,PriceSmart,no,,https://www.pricesmart.com,No job list found that can be read
+698,2024,Lyft,yes,greenhouse,lyft,
+699,2024,Ciena,no,,https://www.ciena.com,"Uses Workday, which refuses automated reading"
+700,2024,IAC,no,,https://www.iac.com,"The site refuses automated reading, or its rules ask not to"
+701,2024,Country Financial,no,,https://www.countryfinancial.com,"The site refuses automated reading, or its rules ask not to"
+702,2024,Western Union,no,,https://careers.westernunion.com,"Uses Workday, which refuses automated reading"
+703,2024,Flowserve,yes,careers_page,careers.flowserve.com,
+704,2024,Western Alliance Bancorp.,no,,https://www.westernalliancebancorporation.com/about-us/careers,"Uses Workday, which refuses automated reading"
+705,2024,Option Care Health,no,,https://www.optioncarehealth.com,"The site refuses automated reading, or its rules ask not to"
+706,2024,SiteOne Landscape Supply,no,,https://www.siteone.com,"The site refuses automated reading, or its rules ask not to"
+707,2024,Topgolf Callaway Brands,yes,careers_page,topgolf.wd501.myworkdayjobs.com/TopgolfCareers,
+708,2024,eXp World,yes,rippling,exp-jobs,
+709,2024,Abercrombie & Fitch,yes,careers_page,abercrombie.wd108.myworkdayjobs.com/anf,
+710,2024,Atmos Energy,yes,careers_page,atmosenergy.wd108.myworkdayjobs.com/External_Career_Site,
+711,2024,Catalent,yes,phenom,careers.catalent.com,
+712,2024,Brown & Brown,no,,https://us.bbrown.com/about/mergers-acquisitions/join-us/,"Uses Workday, which refuses automated reading"
+713,2024,GoDaddy,yes,greenhouse,godaddy,
+714,2024,American Water Works,yes,careers_page,jobs.amwater.com,
+715,2024,Selective Insurance Group,yes,careers_page,selective.wd504.myworkdayjobs.com/Selective_Insurance_Careers,
+716,2024,Brown-Forman,yes,careers_page,careers.brown-forman.com,
+717,2024,Advantage Solutions,no,,https://www.advantagesolutions.net,"The site refuses automated reading, or its rules ask not to"
+718,2024,ResMed,no,,https://www.resmed.com,"The site refuses automated reading, or its rules ask not to"
+719,2024,Splunk,yes,phenom,careers.cisco.com,Shares a site with Cisco
+720,2024,Plexus,yes,eightfold,plexus.eightfold.ai/plexus.com,
+721,2024,Hub Group,yes,oracle,hdat.fa.us2.oraclecloud.com/CX,
+722,2024,Lincoln Electric,yes,successfactors,jobs.lincolnelectric.com,
+723,2024,NCR Atleos,no,,https://www.ncratleos.com/careers,"Uses Workday, which refuses automated reading"
+724,2024,Calumet,no,,https://www.calumetspecialty.com,"The site refuses automated reading, or its rules ask not to"
+725,2024,Dycom Industries,yes,careers_page,dycomind.jobs.hr.cloud.sap,
+726,2024,Valmont Industries,yes,careers_page,valmont.jobs,
+727,2024,ATI,yes,phenom,careers.atimaterials.com,
+728,2024,Twilio,yes,greenhouse,twilio,
+729,2024,CNO Financial Group,yes,careers_page,careers.cnoinc.com,
+730,2024,Patterson-UTI Energy,no,,https://patenergy.com/careers,"The site refuses automated reading, or its rules ask not to"
+731,2024,Brinker International,no,,https://www.brinker.com,"The site refuses automated reading, or its rules ask not to"
+732,2024,Charles River Laboratories,yes,successfactors,careers.criver.com,
+733,2024,Hyster-Yale,no,,https://www.hyster-yale.com,"Uses Workday, which refuses automated reading"
+734,2024,Brighthouse Financial,yes,successfactors,jobs.brighthousefinancial.com,
+735,2024,Service Corp. International,yes,careers_page,jobs.sci-corp.com,
+736,2024,CrossAmerica Partners,no,,https://www.crossamericapartners.com/careers,No job list found that can be read
+737,2024,Cadence,no,,https://www.cadence.com,"Uses Workday, which refuses automated reading"
+738,2024,MillerKnoll,no,,https://www.millerknoll.com/about/careers,"Uses Workday, which refuses automated reading"
+739,2024,Realty Income,yes,careers_page,realtyincome.wd108.myworkdayjobs.com/realty_income_careers,
+740,2024,Middleby,no,,https://www.middleby.com/careers/,No job list found that can be read
+741,2024,M/I Homes,yes,workable,mi-homes,
+742,2024,Hologic,yes,oracle,ebwb.fa.us2.oraclecloud.com/CX,
+743,2024,Alliant Energy,no,,https://www.alliantenergy.com/careers,"Uses Workday, which refuses automated reading"
+744,2024,Generac,yes,phenom,www.generactalentalliance.com,
+745,2024,MSC Industrial Direct,no,,https://jobs.mscdirect.com,No job list found that can be read
+746,2024,Rocket Companies,yes,careers_page,careers.rocket.com,
+747,2024,Upbound Group,no,,https://www.upbound.com,No job list found that can be read
+748,2024,East West Bancorp,no,,https://www.eastwestbank.com/en/careers,No job list found that can be read
+749,2024,Hilton Grand Vacations,yes,oracle,efuq.fa.us6.oraclecloud.com/HiltonGrandVacations,
+750,2024,Grocery Outlet,no,,https://www.groceryoutlet.com/careers,No job list found that can be read
+751,2024,Dentsply Sirona,yes,successfactors,careers.dentsplysirona.com,
+752,2024,V2X,no,,https://www.gov2x.com,"The site refuses automated reading, or its rules ask not to"
+753,2024,Crocs,yes,careers_page,careers.crocs.com,
+754,2024,Spectrum Brands,no,,https://jobs.spectrum.com,No job list found that can be read
+755,2024,Visteon,no,,https://www.visteon.com,"The site refuses automated reading, or its rules ask not to"
+756,2024,Acuity Brands,yes,careers_page,careers.acuitybrands.com,
+757,2024,Greenbrier,yes,careers_page,careers.gbrx.com,
+758,2024,Webster Financial,no,,https://www.websterbank.com,"The site refuses automated reading, or its rules ask not to"
+759,2024,Cabot,yes,careers_page,cabotcorp.wd12.myworkdayjobs.com/Careers,
+760,2024,RXO,no,,https://www.rxo.com,"The site refuses automated reading, or its rules ask not to"
+761,2024,Chord Energy,no,,https://www.chordenergy.com/careers/,"Uses Workday, which refuses automated reading"
+762,2024,Popular,yes,successfactors,jobs.popular.com,
+763,2024,Garrett Motion,yes,oracle,ehth.fa.em2.oraclecloud.com/CX_2001,
+764,2024,Tutor Perini,yes,careers_page,tutorperini.wd12.myworkdayjobs.com/external,
+765,2024,Copart,yes,careers_page,copart.wd12.myworkdayjobs.com/Copart,
+766,2024,Toast,yes,greenhouse,toast,
+767,2024,Align Technology,yes,careers_page,jobs.aligntech.com,
+768,2024,A.O. Smith,yes,successfactors,jobs.aosmith.com,
+769,2024,TransUnion,no,,https://www.transunion.com,"Uses Workday, which refuses automated reading"
+770,2024,NCR Voyix,no,,https://www.ncrvoyix.com/about/careers,"Uses Workday, which refuses automated reading"
+771,2024,Akamai Technologies,no,,https://www.akamai.com,"The site refuses automated reading, or its rules ask not to"
+772,2024,Trimble,yes,careers_page,trimblecareers.trimble.com,
+773,2024,Medical Mutual of Ohio,no,,https://www.medmutual.com/About-Medical-Mutual/Jobs,No job list found that can be read
+774,2024,AMN Healthcare Services,no,,https://jobs.amnhealthcare.com,No job list found that can be read
+775,2024,Mettler-Toledo International,yes,careers_page,mt.avature.net,
+776,2024,ScanSource,no,,https://www.scansource.com/about/careers,No job list found that can be read
+777,2024,LCI Industries,no,,https://corporate.lippert.com/about/careers,No job list found that can be read
+778,2024,Cboe Global Markets,yes,phenom,careers.cboe.com,
+779,2024,Diebold Nixdorf,yes,oracle,eeug.fa.us6.oraclecloud.com/CX,
+780,2024,ChampionX,no,,https://www.championx.com,"Uses Workday, which refuses automated reading"
+781,2024,Corpay,no,,https://www.corpay.com/careers,"Uses Workday, which refuses automated reading"
+782,2024,iHeartMedia,no,,https://www.iheartmedia.com/careers,"Uses Workday, which refuses automated reading"
+783,2024,Travel + Leisure,no,,https://www.travelandleisureco.com/us/en/careers,No job list found that can be read
+784,2024,Dream Finders Homes,no,,https://careers.dreamfindershomes.com,No job list found that can be read
+785,2024,Boyd Gaming,yes,smartrecruiters,BoydGaming,
+786,2024,NLV Financial,yes,greenhouse,nationallifeinsurancecompany,
+787,2024,Ensign Group,no,,https://ensigngroup.net/careers/,"The site refuses automated reading, or its rules ask not to"
+788,2024,Sally Beauty,yes,oracle,eigx.fa.us6.oraclecloud.com/CX,
+789,2024,Conduent,yes,phenom + oracle,careers.conduent.com + egua.fa.us2.oraclecloud.com/CX_1,
+790,2024,Sylvamo,no,,https://www.sylvamo.com,"The site refuses automated reading, or its rules ask not to"
+791,2024,Tri Pointe Homes,no,,https://www.tripointehomes.com/careers,No job list found that can be read
+792,2024,EnerSys,yes,successfactors,jobs.enersys.com,
+793,2024,Incyte,no,,https://incyte.com/careers,No job list found that can be read
+794,2024,Century Communities,yes,greenhouse,centurycommunitiesinc,
+795,2024,Rithm Capital,no,,https://www.rithmcap.com/insights/beyond-unemployment-a-new-signal-for-non-qualified-mortgage-performance/,No job list found that can be read
+796,2024,Euronet Worldwide,no,,https://www.euronetworldwide.com,No job list found that can be read
+797,2024,Hawaiian Electric Industries,yes,successfactors,careers.hawaiianelectric.com,
+798,2024,DraftKings,no,,https://www.draftkings.com,"Uses Workday, which refuses automated reading"
+799,2024,IDEXX Laboratories,yes,phenom,careers.idexx.com,
+800,2024,MYR Group,no,,https://myrgroup.com/myr-group-electrical-construction-careers/,No job list found that can be read
+801,2024,Deckers Outdoor,no,,https://www.deckers.com/careers,"Uses Workday, which refuses automated reading"
+802,2024,DexCom,yes,careers_page,careers.dexcom.com,
+803,2024,MKS Instruments,no,,https://www.mks.com/careers,"Uses Workday, which refuses automated reading"
+804,2024,VICI Properties,no,,https://www.viciproperties.com,"The site refuses automated reading, or its rules ask not to"
+805,2024,Cooper Cos.,yes,oracle,hcjy.fa.us2.oraclecloud.com/CX_1,
+806,2024,Frontier Group,no,,https://www.flyfrontier.com/careers/,"Uses Workday, which refuses automated reading"
+807,2024,Qorvo,yes,successfactors,careers.qorvo.com,
+808,2024,Five Below,yes,phenom,careers.fivebelow.com,
+809,2024,TreeHouse Foods,no,,https://www.treehousefoods.com,"The site refuses automated reading, or its rules ask not to"
+810,2024,Scotts Miracle-Gro,no,,https://scottsmiraclegro.com/en-us/corporate/careers.html,"Uses Workday, which refuses automated reading"
+811,2024,Atlassian,no,,https://www.atlassian.com/company/careers,No job list found that can be read
+812,2024,Entegris,no,,https://www.entegris.com/careers,"Uses Workday, which refuses automated reading"
+813,2024,Atkore,no,,https://www.atkore.com/careers,No job list found that can be read
+814,2024,H.B. Fuller,yes,careers_page,jobs.hbfuller.com,
+815,2024,Granite Construction,no,,https://www.graniteconstruction.com,"The site refuses automated reading, or its rules ask not to"
+816,2024,Winnebago Industries,yes,adp,82c90207-af7d-495b-b437-aa9a4c72f4e8,
+817,2024,FTI Consulting,yes,careers_page,fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers,
+818,2024,AptarGroup,yes,successfactors,jobs.aptar.com,
+819,2024,Columbia Sportswear,no,,https://www.columbia.com,"The site refuses automated reading, or its rules ask not to"
+820,2024,Roku,yes,greenhouse,roku,
+821,2024,Civitas Resources,no,,https://www.civitasresources.com,No job list found that can be read
+822,2024,H&R Block,no,,https://careers.hrblock.com,No job list found that can be read
+823,2024,Alpha Metallurgical Resources,no,,https://www.alphametresources.com,"The site refuses automated reading, or its rules ask not to"
+824,2024,Patrick Industries,yes,careers_page,careers.patrickind.com,
+825,2024,Murphy Oil,no,,https://www.murphyoilcorp.com,"The site refuses automated reading, or its rules ask not to"
+826,2024,Synovus Financial,yes,phenom,careers.synovus.com,
+827,2024,Cracker Barrel Old Country Store,yes,careers_page,careers.crackerbarrel.com,
+828,2024,Cheesecake Factory,no,,https://www.cakecareers.com/,No job list found that can be read
+829,2024,CNX Resources,no,,https://www.cnx.com/careers/,No job list found that can be read
+830,2024,Chefs' Warehouse,no,,https://www.chefswarehouse.com/resources/careers/,No job list found that can be read
+831,2024,Donaldson,no,,https://donaldson.wd115.myworkdayjobs.com/DonaldsonCareers,"Uses Workday, which refuses automated reading"
+832,2024,Mueller Industries,no,,https://www.muellerindustries.com/careers,No job list found that can be read
+833,2024,MRC Global,no,,https://www.dnow.com/careers,"Uses Workday, which refuses automated reading"
+834,2024,Chart Industries,yes,phenom + successfactors,careers.bakerhughes.com + jobs.chartindustries.com,Shares a site with Baker Hughes
+835,2024,Alight,yes,phenom,careers.alight.com,
+836,2024,Vishay Intertechnology,no,,https://jobs.vishay.com/,"The site refuses automated reading, or its rules ask not to"
+837,2024,Range Resources,no,,https://www.rangeresources.com/careers/,No job list found that can be read
+838,2024,Valley National Bancorp,no,,https://www.valley.com/about/careers,No job list found that can be read
+839,2024,Match Group,yes,lever,matchgroup,
+840,2024,Gen Digital,yes,ashby,gen-digital,
+841,2024,Wintrust Financial,no,,https://www.wintrust.com/careers.html,"Uses Workday, which refuses automated reading"
+842,2024,Moog,no,,https://www.moog.com/careers.html,"Uses Workday, which refuses automated reading"
+843,2024,First Solar,yes,oracle,fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,
+844,2024,Central Garden & Pet,no,,https://www.central.com/careers/benefits,"The site refuses automated reading, or its rules ask not to"
+845,2024,Green Plains,yes,phenom,careers.gpreinc.com,
+846,2024,Werner Enterprises,yes,careers_page,careers.werner.com,
+847,2024,AppLovin,yes,greenhouse,applovin,
+848,2024,ITT,no,,https://www.itt.com/job-search,No job list found that can be read
+849,2024,Herc,no,,https://www.hercrentals.com,"The site refuses automated reading, or its rules ask not to"
+850,2024,Gray Television,no,,https://graymedia.com/careers/,No job list found that can be read
+851,2024,IDEX,yes,careers_page,idexcorporation.jobs,
+852,2024,Boston Properties,no,,https://www.bxp.com,"The site refuses automated reading, or its rules ask not to"
+853,2024,Pitney Bowes,no,,https://www.pitneybowes.com/us/careers.html,"Uses Workday, which refuses automated reading"
+854,2024,Steelcase,yes,smartrecruiters,SteelcaseInc,
+855,2024,Sun Communities,yes,successfactors,careers.suncommunities.com,
+856,2024,AdaptHealth,no,,https://adapthealth.com/pages/careers,No job list found that can be read
+857,2024,Vertex Energy,no,,https://recruiting.paylocity.com/recruiting/jobs/All/af82eaf4-de0a-47cd-a42d-2e3b0ddee7af/Vertex-Energy,No job list found that can be read
+858,2024,Genesis Energy,no,,https://www.genesisenergy.com/careers/job-openings,No job list found that can be read
+859,2024,Jackson Financial,no,,https://www.jackson.com/the-jackson-difference/careers.html,"Uses Workday, which refuses automated reading"
+860,2024,FirstCash,no,,https://www.firstcash.com,"The site refuses automated reading, or its rules ask not to"
+861,2024,Cal-Maine Foods,no,,https://www.calmainefoods.com,No job list found that can be read
+862,2024,Arch Resources,no,,https://www.archrsc.com/careers/,No job list found that can be read
+863,2024,Avient,yes,oracle,fa-eqzh-saasfaprod1.fa.ocs.oraclecloud.com/Avient,
+864,2024,Cano Health,no,,https://canohealth.com/careers/,"Uses Workday, which refuses automated reading"
+865,2024,BlueLinx,no,,https://bluelinxco.com/careers/,No job list found that can be read
+866,2024,Sinclair,no,,https://www.sinclair.com/careers,No job list found that can be read
+867,2024,BOK Financial,yes,successfactors,jobs.bokf.com,
+868,2024,Permian Resources,yes,careers_page,permianres.wd12.myworkdayjobs.com/Permian_Resources_Careers,
+869,2024,PACS Group,no,,https://pacscareers.com/,No job list found that can be read
+870,2024,Coinbase Global,no,,https://www.coinbase.com,"The site refuses automated reading, or its rules ask not to"
+871,2024,Western Midstream Partners,yes,successfactors,careers.westernmidstream.com,
+872,2024,Federated Mutual Insurance,no,,https://www.federatedinsurance.com/careers,No job list found that can be read
+873,2024,G-III Apparel Group,no,,https://www.giii.com/pages/work-with-us,No job list found that can be read
+874,2024,Vontier,yes,phenom,careers.vontier.com,
+875,2024,Matson,no,,https://www.matson.com,"The site refuses automated reading, or its rules ask not to"
+876,2024,Kirby,no,,https://kirby.com/pages/careers/,No job list found that can be read
+877,2024,Kaiser Aluminum,no,,https://www.kaiseraluminum.com/careers/,"Uses Workday, which refuses automated reading"
+878,2024,Vista Outdoor,no,,https://www.vistaoutdoor.com,No job list found that can be read
+879,2024,Designer Brands,no,,https://designerbrands.com/careers/,No job list found that can be read
+880,2024,Rollins,no,,https://www.rollins.com,No job list found that can be read
+881,2024,Advanced Drainage Systems,no,,https://www.adspipe.com/careers,No job list found that can be read
+882,2024,Cinemark,no,,https://careers.cinemark.com,"Uses Workday, which refuses automated reading"
+883,2024,CrowdStrike,no,,https://www.crowdstrike.com/en-us/careers/,"Uses Workday, which refuses automated reading"
+884,2024,Pinterest,yes,greenhouse,pinterest,
+885,2024,Instacart,yes,greenhouse,instacart,
+886,2024,Hillenbrand,no,,https://www.hillenbrand.com,"Uses Workday, which refuses automated reading"
+887,2024,Allison Transmission,no,,https://www.allisontransmission.com/careers,"Uses Workday, which refuses automated reading"
+888,2024,RH,no,,https://www.rh.com,"The site refuses automated reading, or its rules ask not to"
+889,2024,Brookdale Senior Living,yes,oracle,ibmwjb.fa.ocs.oraclecloud.com/CX_1,
+890,2024,QuidelOrtho,no,,https://www.quidelortho.com/global/en/careers/careers-home,"Uses Workday, which refuses automated reading"
+891,2024,Trinity Industries,no,,https://www.trin.net,"The site refuses automated reading, or its rules ask not to"
+892,2024,Teleflex,yes,successfactors,careers.teleflex.com,
+893,2024,HEICO,no,,https://careers.heico.com,"The site refuses automated reading, or its rules ask not to"
+894,2024,Bruker,no,,https://www.bruker.com/en/careers.html,No job list found that can be read
+895,2024,Carlyle Group,no,,https://www.carlyle.com,"The site refuses automated reading, or its rules ask not to"
+896,2024,Energizer,yes,careers_page,energizer.jobs,
+897,2024,Quad/Graphics,no,,https://www.quad.com,"The site refuses automated reading, or its rules ask not to"
+898,2024,Rackspace Technology,no,,https://www.rackspace.com,"Uses Workday, which refuses automated reading"
+899,2024,Waters,no,,https://www.waters.com,"The site refuses automated reading, or its rules ask not to"
+900,2024,West Pharmaceutical Services,yes,successfactors,careers.westpharma.com,
+901,2024,Carter's,yes,careers_page,careers.carters.com,
+902,2024,NeueHealth,yes,greenhouse + greenhouse + greenhouse,centrumhealth + premiermedical + neuehealth,
+903,2024,SkyWest,yes,careers_page,skywest.jobs,
+904,2024,Acadia Healthcare,yes,phenom,www.acadiacareers.com,
+905,2024,Revvity,yes,careers_page,jobs.revvity.com,
+906,2024,Portland General Electric,no,,https://portlandgeneral.com/about/careers,"Uses Workday, which refuses automated reading"
+907,2024,Woodward,no,,https://www.woodward.com/careers/,"Uses Workday, which refuses automated reading"
+908,2024,TEGNA,no,,https://www.tegna.com,"The site refuses automated reading, or its rules ask not to"
+909,2024,Sabre,no,,https://www.sabre.com/careers/,"Uses Workday, which refuses automated reading"
+910,2024,Light & Wonder,no,,https://www.lnw.com/careers,"Uses Workday, which refuses automated reading"
+911,2024,Vail Resorts,yes,successfactors,jobs.vailresortscareers.com,
+912,2024,Radius Recycling,no,,https://www.radiusrecycling.com/company/careers,No job list found that can be read
+913,2024,PennyMac Financial Services,no,,https://www.pennymacfinancial.com,"The site refuses automated reading, or its rules ask not to"
+914,2024,Saia,yes,careers_page,jobs.saia.com,
+915,2024,Equity Residential,yes,oracle,hcjm.fa.us2.oraclecloud.com/CX_1,
+916,2024,Helmerich & Payne,no,,https://www.hpinc.com,"The site refuses automated reading, or its rules ask not to"
+917,2024,Korn Ferry,yes,careers_page,interimjobs.kornferry.com,
+918,2024,PC Connection,no,,https://www.connection.com,"The site refuses automated reading, or its rules ask not to"
+919,2024,Curtiss-Wright,no,,https://curtisswright.com/careers,"Uses Workday, which refuses automated reading"
+920,2024,SLM,no,,https://www.salliemae.com/careers/,"Uses Workday, which refuses automated reading"
+921,2024,Benchmark Electronics,no,,https://www.bench.com/careers/jobs,No job list found that can be read
+922,2024,American National Group,yes,greenhouse,americanequityinvestmentlifeinsurancecompany,
+923,2024,Pure Storage,yes,greenhouse,purestorage,
+924,2024,Knife River,no,,https://www.kniferiver.com/careers/,No job list found that can be read
+925,2024,Caleres,no,,https://www.caleres.com/careers,No job list found that can be read
+926,2024,BrightView,no,,https://www.brightview.com,"The site refuses automated reading, or its rules ask not to"
+927,2024,Cooper-Standard,no,,https://careers.cooperstandard.com,No job list found that can be read
+928,2024,Primerica,no,,https://www.primerica.com/public/primerica-corporate-careers.html,"Uses Workday, which refuses automated reading"
+929,2024,F5,no,,https://www.f5.com/company/careers,"Uses Workday, which refuses automated reading"
+930,2024,Matador Resources,no,,https://www.matadorresources.com,"The site refuses automated reading, or its rules ask not to"
+931,2024,Snowflake,yes,ashby + phenom,snowflake + careers.snowflake.com,
+932,2024,Viasat,no,,https://www.viasat.com,No job list found that can be read
+933,2024,California Resources,no,,https://www.crc.com,"The site refuses automated reading, or its rules ask not to"
+934,2024,Peloton Interactive,no,,https://www.onepeloton.com,"The site refuses automated reading, or its rules ask not to"
+935,2024,Roblox,yes,greenhouse,roblox,
+936,2024,Installed Building Products,no,,https://www.installedbuildingproducts.com,"The site refuses automated reading, or its rules ask not to"
+937,2024,First National of Nebraska,yes,careers_page,firstnational.wd12.myworkdayjobs.com/fnbocareers,
+938,2024,Guess,no,,https://www.guess.com,"The site refuses automated reading, or its rules ask not to"
+939,2024,ESAB,no,,https://esabcorporation.com/careers/,"Uses Workday, which refuses automated reading"
+940,2024,Amica Mutual Insurance,no,,https://www.amica.com,"The site refuses automated reading, or its rules ask not to"
+941,2024,AvalonBay Communities,yes,careers_page,jobs.vivmarkresidential.com,
+942,2024,DocuSign,no,,https://www.docusign.com/lp/careers-update,No job list found that can be read
+943,2024,Titan Machinery,no,,https://www.titanmachinery.com/titan-careers,No job list found that can be read
+944,2024,ModivCare,no,,https://www.modivcare.com,"Uses Workday, which refuses automated reading"
+945,2024,Hovnanian Enterprises,no,,https://www.khov.com/careers/,No job list found that can be read
+946,2024,Etsy,yes,careers_page,careers.etsy.com,
+947,2024,Adams Resources & Energy,no,,https://www.adamsresources.com,No job list found that can be read
+948,2024,Surgery Partners,no,,https://www.surgerypartners.com,"The site refuses automated reading, or its rules ask not to"
+949,2024,Columbia Banking System,no,,https://www.columbiabankingsystem.com,"The site refuses automated reading, or its rules ask not to"
+950,2024,Verisk,yes,oracle,fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,
+951,2024,MasterBrand,yes,careers_page,masterbrand.wd12.myworkdayjobs.com/Careers,
+952,2024,Hawaiian,yes,careers_page,careers.alaskaair.com,Shares a site with Alaska Air Group
+953,2024,AMC Networks,no,,https://www.amcglobalmedia.com/careers/,"Uses Workday, which refuses automated reading"
+954,2024,SBA Communications,no,,https://www.sbasite.com/company/careers/,No job list found that can be read
+955,2024,Americold Realty Trust,yes,oracle,fa-ewwt-saasfaprod1.fa.ocs.oraclecloud.com/CX_6001,
+956,2024,NewMarket,no,,https://www.newmarket.com/careers/,No job list found that can be read
+957,2024,Park Hotels & Resorts,no,,https://parkhotelsandresorts.wd503.myworkdayjobs.com/Careers,"Uses Workday, which refuses automated reading"
+958,2024,Alexandria Real Estate Equities,no,,https://www.are.com/careers,No job list found that can be read
+959,2024,Griffon,no,,https://www.griffon.com,No job list found that can be read
+960,2024,Air Lease,no,,https://wn.com/Air_lease,No job list found that can be read
+961,2024,UL Solutions,no,,https://www.ul.com,"The site refuses automated reading, or its rules ask not to"
+962,2024,Teradyne,yes,successfactors,jobs.teradyne.com,
+963,2024,OGE Energy,yes,successfactors,jobs.oge.com,
+964,2024,Bio-Rad Laboratories,no,,https://www.bio-rad.com,"The site refuses automated reading, or its rules ask not to"
+965,2024,Spire,yes,successfactors,jobs.spireenergy.com,
+966,2024,Gannett,no,,https://www.gannett.com,"The site refuses automated reading, or its rules ask not to"
+967,2024,Stericycle,no,,https://careers.stericycle.com,No job list found that can be read
+968,2024,Cullen/Frost Bankers,yes,phenom,careers.frostbank.com,
+969,2024,Extra Space Storage,yes,careers_page,careers.extraspace.com,
+970,2024,REV Group,no,,https://revgroup.com/careers/,"Uses Workday, which refuses automated reading"
+971,2024,ProFrac,no,,https://www.pfholdingscorp.com/careers,No job list found that can be read
+972,2024,Nordson,yes,careers_page,nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers,
+973,2024,Summit Materials,no,,https://careers.quikrete.com/,No job list found that can be read
+974,2024,Valvoline,yes,careers_page,jobs.vioc.com,
+975,2024,Kontoor Brands,no,,https://www.kontoorbrands.com/careers,"Uses Workday, which refuses automated reading"
+976,2024,Skyline Champion,no,,https://www.skylinechampion.com,"The site refuses automated reading, or its rules ask not to"
+977,2024,Teladoc Health,yes,careers_page,teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring,
+978,2024,Louisiana-Pacific,yes,careers_page,jobs.lpcorp.com,
+979,2024,Universal,no,,https://www.universalcorp.com/careers/,No job list found that can be read
+980,2024,Consol Energy,no,,https://www.consolenergy.com/careers/,No job list found that can be read
+981,2024,Encore Wire,no,,https://www.encorewire.com/careers/benefits.html,"Uses Workday, which refuses automated reading"
+982,2024,Playtika,no,,https://www.playtika.com/careers/,No job list found that can be read
+983,2024,Alliance Resource Partners,no,,https://www.arlp.com,"The site refuses automated reading, or its rules ask not to"
+984,2024,Envista,yes,careers_page,careers.envistaco.com,
+985,2024,Shift4 Payments,no,,https://www.shift4.com,"The site refuses automated reading, or its rules ask not to"
+986,2024,Talen Energy,no,,https://www.talenenergy.com,"The site refuses automated reading, or its rules ask not to"
+987,2024,Carpenter Technology,no,,https://www.carpentertechnology.com/careers,"Uses Workday, which refuses automated reading"
+988,2024,WEX,yes,phenom,careers.wexinc.com,
+989,2024,Old National Bancorp,no,,https://www.oldnational.com/about-us/careers/,No job list found that can be read
+990,2024,AGNC Investment,no,,https://www.agnc.com,"The site refuses automated reading, or its rules ask not to"
+991,2024,Wabash National,no,,https://myjobs.adp.com/wabashcareers,No job list found that can be read
+992,2024,MSCI,yes,careers_page,careers.msci.com,
+993,2024,Stagwell,no,,https://www.stagwellglobal.com,"The site refuses automated reading, or its rules ask not to"
+994,2024,Mativ,yes,careers_page,careers.mativ.com,
+995,2024,Belden,yes,successfactors,careers.belden.com,
+996,2024,Allegiant Travel,no,,https://www.allegiant.com,"The site refuses automated reading, or its rules ask not to"
+997,2024,Dropbox,yes,greenhouse,dropbox,
+998,2024,Exact Sciences,yes,phenom,www.jobs.abbott,Shares a site with Abbott
+999,2024,BWX Technologies,yes,successfactors,careers.bwxt.com,
+1000,2024,Clear Channel Outdoor,no,,https://clearchanneloutdoor.com/careers/,"Uses Workday, which refuses automated reading"
+10,2022,AmerisourceBergen,yes,phenom,careers.cencora.com,Shares a site with Cencora
+111,2022,World Fuel Services,no,,https://www.worldfuel.com/careers/,"Uses Workday, which refuses automated reading"
+202,2022,Tenneco,yes,successfactors + successfactors,jobs.tenneco.com + jobs.driv.com,
+205,2022,DISH Network,yes,careers_page,echostar.directapply.one,Shares a site with EchoStar
+258,2022,Kellogg,yes,successfactors,jobs.kellanova.com,Shares a site with Kellanova
+261,2022,Reliance Steel & Aluminum,no,,https://www.rsac.com,No job list found that can be read
+318,2022,Alleghany,no,,https://www.alleghany.com,"The site refuses automated reading, or its rules ask not to"
+344,2022,DCP Midstream,no,,https://www.dcpmidstream.com,No job list found that can be read
+369,2022,Univar Solutions,yes,careers_page,careers.univarsolutions.com,
+381,2022,Bed Bath & Beyond,no,,https://www.bedbathandbeyond.com,No job list found that can be read
+396,2022,Activision Blizzard,yes,phenom,careers.activisionblizzard.com,
+424,2022,Zillow Group,no,,https://www.zillow.com/careers/,"Uses Workday, which refuses automated reading"
+444,2022,Fortune Brands Home & Security,no,,https://www.fbin.com/careers/,No job list found that can be read
+452,2022,Arconic,yes,oracle,hdnn.fa.us6.oraclecloud.com/CX,
+461,2022,TravelCenters of America,no,,https://travelcenters.csod.com/globalsso/gssosamldefault.aspx,No job list found that can be read
+466,2022,NCR,no,,https://www.ncrvoyix.com/about/careers,"Uses Workday, which refuses automated reading"
+477,2022,Veritiv,yes,phenom,careers.veritiv.com,
+524,2022,SVB Financial Group,no,,https://www.firstcitizens.com/about-us/careers,"Uses Workday, which refuses automated reading"
+539,2022,Cerner,yes,oracle,eeho.fa.us2.oraclecloud.com/jobsearch,Shares a site with Oracle
+575,2022,First Republic Bank,no,,https://www.firstrepublic.com,No job list found that can be read
+584,2022,Syneos Health,yes,careers_page,syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site,
+591,2022,Yellow,no,,https://myyellow.com/employment-verification/,No job list found that can be read
+597,2022,Twitter,yes,smartrecruiters,twitter2,
+600,2022,PerkinElmer,yes,careers_page,jobs.perkinelmer.com,
+610,2022,TPG,yes,greenhouse,tpgcareers,
+613,2022,R.R. Donnelley & Sons,yes,smartrecruiters,RRDonnelley,
+623,2022,Sanderson Farms,no,,https://www.sandersonfarms.com,"The site refuses automated reading, or its rules ask not to"
+642,2022,Rent-A-Center,no,,https://www.rentacenter.com,"The site refuses automated reading, or its rules ask not to"
+644,2022,Crestwood Equity Partners,no,,https://www.crestwoodlp.com,No job list found that can be read
+648,2022,U-Haul,no,,https://www.amerco.com,"The site refuses automated reading, or its rules ask not to"
+659,2022,Mattress Firm Group,no,,https://www.mattressfirm.com,"The site refuses automated reading, or its rules ask not to"
+687,2022,Atlas Air Worldwide,yes,greenhouse,atlasair,
+688,2022,Bright Health Group,yes,greenhouse + greenhouse + greenhouse,centrumhealth + premiermedical + neuehealth,Shares a site with NeueHealth
+700,2022,loanDepot,no,,https://www.loandepot.com,"The site refuses automated reading, or its rules ask not to"
+708,2022,Enovis,no,,https://enovis.com/careers,"Uses Workday, which refuses automated reading"
+710,2022,Meritor,no,,https://www.meritor.com,"The site refuses automated reading, or its rules ask not to"
+732,2022,Resolute Forest Products,no,,https://www.resolutefp.com,"The site refuses automated reading, or its rules ask not to"
+751,2022,Sprague Resources,no,,https://www.spragueenergy.com/careers/,No job list found that can be read
+767,2022,Crane,no,,https://www.crane.com/careers,"Uses Workday, which refuses automated reading"
+774,2022,Franchise Group,no,,https://worldjobs.io/franchise-jobs,No job list found that can be read
+777,2022,Mr. Cooper Group,no,,https://www.mrcoopergroup.com,"The site refuses automated reading, or its rules ask not to"
+783,2022,Evercore,no,,https://www.evercore.com,"The site refuses automated reading, or its rules ask not to"
+784,2022,Stewart Information Services,no,,https://www.stewart.com/en/about-stewart/careers,"Uses Workday, which refuses automated reading"
+789,2022,Renewable Energy Group,yes,careers_page,careers.chevron.com,Shares a site with Chevron
+797,2022,Citrix Systems,no,,https://www.citrix.com,No job list found that can be read
+805,2022,Vroom,no,,https://www.vroom.com,No job list found that can be read
+806,2022,Worthington Industries,yes,oracle,fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001,Shares a site with Worthington Enterprises
+808,2022,Xilinx,no,,https://www.xilinx.com,"The site refuses automated reading, or its rules ask not to"
+815,2022,Change Healthcare,no,,https://www.changehealthcare.com,"The site refuses automated reading, or its rules ask not to"
+823,2022,LGI Homes,no,,https://workforlgihomes.com/,No job list found that can be read
+827,2022,Hill-Rom,no,,https://www.hillrom.com,"The site refuses automated reading, or its rules ask not to"
+839,2022,Avaya,yes,successfactors,careers.avaya.com,
+840,2022,UWM,no,,https://uwmcareers.com/,No job list found that can be read
+854,2022,Newmark Group,no,,https://www.nmrk.com,"The site refuses automated reading, or its rules ask not to"
+859,2022,Magellan Midstream Partners,no,,https://www.oneok.com/careers,"Uses Workday, which refuses automated reading"
+867,2022,Annaly Capital Management,no,,https://www.annaly.com/careers,No job list found that can be read
+872,2022,Virtu Financial,yes,greenhouse,virtu,
+874,2022,Zynga,yes,greenhouse,zyngacareers,
+878,2022,Mutual of America Life Insurance,no,,https://www.mutualofamerica.com/careers,No job list found that can be read
+883,2022,Overstock.com,no,,https://www.overstock.com,"The site refuses automated reading, or its rules ask not to"
+890,2022,Schnitzer Steel Industries,no,,https://www.schnitzersteel.com,No job list found that can be read
+896,2022,McAfee,no,,https://www.mcafee.com,No job list found that can be read
+897,2022,Nu Skin Enterprises,no,,https://careers.nuskin.com/content/nuskin/storefront-redirect.html,No job list found that can be read
+899,2022,PROG,no,,https://www.progleasing.com/en/jobs/,"Uses Workday, which refuses automated reading"
+903,2022,Maxim Integrated Products,no,,https://www.maximintegrated.com,No job list found that can be read
+905,2022,SM Energy,yes,adp,9f109c68-c56e-485d-8d4a-be9962d924ef,
+914,2022,WeWork,no,,https://www.wework.com,"The site refuses automated reading, or its rules ask not to"
+915,2022,ManTech International,yes,avature,careers.mantech.com/en_US/careers,
+917,2022,NortonLifeLock,yes,ashby,gen-digital,Shares a site with Gen Digital
+925,2022,Knights of Columbus,yes,successfactors,careers.kofc.org,
+931,2022,Genesco,no,,https://careers.genesco.com,No job list found that can be read
+933,2022,Joann,no,,https://www.joann.com,No job list found that can be read
+934,2022,Wolverine World Wide,yes,careers_page,careers.wolverineworldwide.com,
+936,2022,Affiliated Managers Group,no,,https://www.amg.com,No job list found that can be read
+941,2022,Element Solutions,no,,https://careers.elementsolutionsinc.com,No job list found that can be read
+948,2022,Ohio National Mutual,no,,https://www.ohionational.com,No job list found that can be read
+949,2022,Stepan,yes,successfactors,jobs.stepan.com,
+950,2022,Valhi,no,,https://www.valhi.net,"The site refuses automated reading, or its rules ask not to"
+955,2022,Olympic Steel,no,,https://www.olysteel.com/employment,No job list found that can be read
+956,2022,Signature Bank,no,,https://www.signatureny.com,"The site refuses automated reading, or its rules ask not to"
+962,2022,E.W. Scripps,no,,https://ewscripps.com/careers,No job list found that can be read
+963,2022,TTEC,yes,careers_page,www.ttecjobs.com,
+966,2022,GEO Group,no,,https://www.geogroup.com/careers/hiring-heroes/,No job list found that can be read
+969,2022,Kar Auction Services,no,,https://www.karglobal.com,"The site refuses automated reading, or its rules ask not to"
+970,2022,TTM Technologies,no,,https://www.ttm.com/en/careers/join-ttm-north-america,"Uses Workday, which refuses automated reading"
+977,2022,LHC Group,yes,oracle,erzb.fa.us2.oraclecloud.com/cx_1,
+978,2022,Amedisys,no,,https://www.amedisys.com,No job list found that can be read
+979,2022,Century Aluminum,no,,https://www.centuryaluminum.com,"The site refuses automated reading, or its rules ask not to"
+981,2022,Aerojet Rocketdyne,no,,https://www.aerojetrocketdyne.com,No job list found that can be read
+982,2022,Sleep Number,yes,phenom,careers.sleepnumber.com,
+983,2022,HNI,no,,https://www.hnicorp.com/careers,No job list found that can be read
+985,2022,TrueBlue,yes,oracle,ehnn.fa.us2.oraclecloud.com/CX_3001,
+986,2022,Party City,no,,https://www.partycity.com/collections/career-occupation-costumes,No job list found that can be read
+987,2022,Dun & Bradstreet,yes,lever,dnb,
+989,2022,New Jersey Resources,no,,https://www.njresources.com/about/careers/index.aspx,No job list found that can be read
+990,2022,Acushnet,no,,https://www.acushnetholdingscorp.com,"The site refuses automated reading, or its rules ask not to"
+991,2022,Harsco,no,,https://www.harsco.com,"The site refuses automated reading, or its rules ask not to"
+992,2022,Beazer Homes USA,no,,https://careers.dreamfindershomes.com/,No job list found that can be read
+993,2022,Chemed,no,,https://www.chemed.com,"The site refuses automated reading, or its rules ask not to"
+996,2022,Vizio,no,,https://careers.walmart.com/us/en/home/vizio,"The site refuses automated reading, or its rules ask not to"
+997,2022,1-800-Flowers.com,no,,https://www.1800flowers.com,No job list found that can be read
+998,2022,Cowen,no,,https://www.tdsecurities.com/ca/en/careers,"Uses Workday, which refuses automated reading"
+999,2022,Ashland,yes,careers_page,ashland.wd12.myworkdayjobs.com/AshlandCareers1,

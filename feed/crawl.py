@@ -61,6 +61,17 @@ def read_board(web, b):
     if s == "careers_page": return read_careers(web, b)
     raise ValueError(s)
 
+LANGS = "fr de es ru ja zh pt it pl ko nl tr cs sv da fi hu ro th vi ar he el uk nb sk bg hr".split()
+def one_language(pages): # big sites list every job once per language. Keep one English page for each
+    out, seen = [], set()
+    for u, d in pages:
+        seg = [x.lower() for x in urlsplit(u).path.split("/") if x]
+        if any(x.split("-")[0].split("_")[0] in LANGS and re.fullmatch(r"[a-z]{2}([-_][a-z]{2})?", x) for x in seg[:3]): continue
+        m = re.search(r"/job/([A-Za-z]*-?[\dA-Fa-f][\w-]{4,})/", u + "/"); k = m.group(1).lower() if m else u
+        if k in seen: continue
+        seen.add(k); out.append((u, d))
+    return out
+
 def read_careers(web, b, limit=250):
     base = b["careers"]; root = "{0.scheme}://{0.netloc}".format(urlsplit(base)); robots = rp.RobotFileParser(); 
     try: robots.parse(web.get(root + "/robots.txt").text.splitlines())
@@ -74,7 +85,7 @@ def read_careers(web, b, limit=250):
         try: r = web.get(m); body = gzip.decompress(r.content) if m.endswith(".gz") and r.content[:2] == b"\x1f\x8b" else r.content
         except Gone: continue
         sub, pg = A.sitemap_urls(body); maps += [x for x in sub if re.search(r"job|career|position|en[-_]?us|sitemap", x, re.I)][:10]; pages += pg
-    pages.sort(key=lambda p: p[1] or "", reverse=True); out = []
+    pages.sort(key=lambda p: p[1] or "", reverse=True); pages = one_language(pages); out = []
     for u, _ in pages[:limit]:
         if not ok(u): continue
         if web_pause and web_pause > web.pause: time.sleep(web_pause - web.pause)
@@ -183,10 +194,10 @@ def publish(db, out, t, cfg):
     put("status.json", st, False); (out / "manifest.json").write_text(json.dumps(man, separators=(",", ":"))); return st
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--db", default="state.sqlite"); ap.add_argument("--out", default="site"); ap.add_argument("--only"); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("--db", default="state.sqlite"); ap.add_argument("--out", default="site"); ap.add_argument("--only"); ap.add_argument("--names", help="just these employers, separated by commas"); a = ap.parse_args()
     db = sqlite3.connect(a.db); db.executescript(SCHEMA); t = now(); cfg = json.loads((DATA / "config.json").read_text()); web = Web()
-    bs = [b for b in employers() if not a.only or b["system"] in a.only.split(",")]; before = db.execute("select count(*) from postings where closed_at is null").fetchone()[0]
-    crawl(db, web, bs, t)
+    bs = [b for b in employers() if (not a.only or b["system"] in a.only.split(",")) and (not a.names or b["name"] in a.names.split(","))]; before = db.execute("select count(*) from postings where closed_at is null").fetchone()[0]
+    crawl(db, web, bs, t, pool=16 if a.names else 8)
     try: usajobs(db, web, t)
     except Exception as e: print("usajobs:", type(e).__name__, e)
     db.execute("update postings set data=json_set(data,'$.body','') where closed_at is not null and closed_at<?", (iso(t - timedelta(days=30)),)); db.execute("delete from postings where closed_at<?", (iso(t - timedelta(days=200)),)); db.commit(); db.execute("vacuum")

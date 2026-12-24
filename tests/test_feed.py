@@ -22,6 +22,11 @@ def test_words():
 def test_job_types():
     for t, want in [('Account Manager', 'account-manager'), ('Customer Success Manager', 'customer-success'), ('Front Desk Receptionist', 'receptionist'), ('Nurse Recruiter', 'recruiter'), ('Sales Development Representative', 'sales-development-representative'), ('Executive Assistant to the CEO', 'executive-assistant'), ('Data Analyst, Sales', 'data-analyst')]: assert occupations(t)[0] == want, t
 
+def test_one_language():
+    from feed.crawl import one_language as f
+    u = "https://careers.x.com/"; got = [p for p, _ in f([(u + "us/en/job/R-296475/Director", ""), (u + "ca/fr/job/R-296475/Directeur", ""), (u + "global/en/job/R-296475/Director", ""), (u + "fr/ing/job/F26033824A54__fr", ""), (u + "job/phoenix/advisor/33727/100127296144", ""), (u + "job/phoenix/advisor/33727/100127296145", "")])]
+    assert got == [u + "us/en/job/R-296475/Director", u + "job/phoenix/advisor/33727/100127296144", u + "job/phoenix/advisor/33727/100127296145"]
+
 def test_places():
     assert [l["c"] for l in places("San Francisco, CA • New York, NY • United States")[0]] == ["San Francisco", "New York"]
     assert places("London, England")[0][0]["co"] is None and places("Tbilisi, Georgia")[0][0]["co"] is None
