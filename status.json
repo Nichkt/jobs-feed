@@ -1,1 +1,1 @@
-{"at":"2027-01-01T19:56:01Z","jobs":23319,"postings":31725,"boards_ok":140,"problems":[{"board":"careers_page:RTX","fails":2,"blocked_until":"2027-01-07T19:55:01Z","note":"Blocked: 403"},{"board":"careers_page:Abbott","fails":1,"blocked_until":null,"note":"count fell from 227 to 0; kept the old list"}]}
+{"at":"2027-01-02T06:33:17Z","jobs":22600,"postings":30912,"boards_ok":141,"problems":[{"board":"careers_page:RTX","fails":2,"blocked_until":"2027-01-07T19:55:01Z","note":"Blocked: 403"}]}
